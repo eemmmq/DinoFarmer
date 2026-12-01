@@ -1,0 +1,1212 @@
+split,image,mask
+train,train/img/Guangdong_116_24_02_15360_15360.png,train/lbl/Guangdong_116_24_02_15360_15360.png
+train,train/img/Guangdong_116_24_02_10752_33792.png,train/lbl/Guangdong_116_24_02_10752_33792.png
+train,train/img/Guangdong_116_24_02_28672_23040.png,train/lbl/Guangdong_116_24_02_28672_23040.png
+train,train/img/Guangdong_116_24_02_18944_43520.png,train/lbl/Guangdong_116_24_02_18944_43520.png
+train,train/img/Guangdong_116_24_02_16896_27648.png,train/lbl/Guangdong_116_24_02_16896_27648.png
+train,train/img/Guangdong_116_24_02_12800_27648.png,train/lbl/Guangdong_116_24_02_12800_27648.png
+train,train/img/Guangdong_116_24_02_1024_39936.png,train/lbl/Guangdong_116_24_02_1024_39936.png
+train,train/img/Guangdong_116_24_02_17408_3072.png,train/lbl/Guangdong_116_24_02_17408_3072.png
+train,train/img/Guangdong_116_24_02_26112_11776.png,train/lbl/Guangdong_116_24_02_26112_11776.png
+train,train/img/Guangdong_116_24_02_8192_34816.png,train/lbl/Guangdong_116_24_02_8192_34816.png
+train,train/img/Guangdong_116_24_02_15360_33280.png,train/lbl/Guangdong_116_24_02_15360_33280.png
+train,train/img/Guangdong_116_24_02_7168_17408.png,train/lbl/Guangdong_116_24_02_7168_17408.png
+train,train/img/Guangdong_116_24_02_10752_37888.png,train/lbl/Guangdong_116_24_02_10752_37888.png
+train,train/img/Guangdong_116_24_02_19968_1024.png,train/lbl/Guangdong_116_24_02_19968_1024.png
+train,train/img/Guangdong_116_24_02_6656_32256.png,train/lbl/Guangdong_116_24_02_6656_32256.png
+train,train/img/Guangdong_116_24_02_19968_27136.png,train/lbl/Guangdong_116_24_02_19968_27136.png
+train,train/img/Guangdong_116_24_02_9216_12800.png,train/lbl/Guangdong_116_24_02_9216_12800.png
+train,train/img/Guangdong_116_24_02_24064_22528.png,train/lbl/Guangdong_116_24_02_24064_22528.png
+train,train/img/Guangdong_116_24_02_16384_5632.png,train/lbl/Guangdong_116_24_02_16384_5632.png
+train,train/img/Guangdong_116_24_02_20480_42496.png,train/lbl/Guangdong_116_24_02_20480_42496.png
+train,train/img/Guangdong_116_24_02_7680_9728.png,train/lbl/Guangdong_116_24_02_7680_9728.png
+train,train/img/Guangdong_116_24_02_21504_38400.png,train/lbl/Guangdong_116_24_02_21504_38400.png
+train,train/img/Guangdong_116_24_02_28672_17920.png,train/lbl/Guangdong_116_24_02_28672_17920.png
+train,train/img/Guangdong_116_24_02_15360_39424.png,train/lbl/Guangdong_116_24_02_15360_39424.png
+train,train/img/Guangdong_116_24_02_24064_23552.png,train/lbl/Guangdong_116_24_02_24064_23552.png
+train,train/img/Guangdong_116_24_02_30208_23040.png,train/lbl/Guangdong_116_24_02_30208_23040.png
+train,train/img/Guangdong_116_24_02_11264_27648.png,train/lbl/Guangdong_116_24_02_11264_27648.png
+train,train/img/Guangdong_116_24_02_16896_19968.png,train/lbl/Guangdong_116_24_02_16896_19968.png
+train,train/img/Guangdong_116_24_02_1024_24064.png,train/lbl/Guangdong_116_24_02_1024_24064.png
+train,train/img/Guangdong_116_24_02_6656_33280.png,train/lbl/Guangdong_116_24_02_6656_33280.png
+train,train/img/Guangdong_116_24_02_11776_40960.png,train/lbl/Guangdong_116_24_02_11776_40960.png
+train,train/img/Guangdong_116_24_02_20480_36864.png,train/lbl/Guangdong_116_24_02_20480_36864.png
+train,train/img/Guangdong_116_24_02_10752_16896.png,train/lbl/Guangdong_116_24_02_10752_16896.png
+train,train/img/Guangdong_116_24_02_0_38400.png,train/lbl/Guangdong_116_24_02_0_38400.png
+train,train/img/Guangdong_116_24_02_20992_9728.png,train/lbl/Guangdong_116_24_02_20992_9728.png
+train,train/img/Guangdong_116_24_02_9728_11264.png,train/lbl/Guangdong_116_24_02_9728_11264.png
+train,train/img/Guangdong_116_24_02_27136_5120.png,train/lbl/Guangdong_116_24_02_27136_5120.png
+train,train/img/Guangdong_116_24_02_13312_17920.png,train/lbl/Guangdong_116_24_02_13312_17920.png
+train,train/img/Guangdong_116_24_02_14336_2048.png,train/lbl/Guangdong_116_24_02_14336_2048.png
+train,train/img/Guangdong_116_24_02_13824_14848.png,train/lbl/Guangdong_116_24_02_13824_14848.png
+train,train/img/Guangdong_116_24_02_23040_18944.png,train/lbl/Guangdong_116_24_02_23040_18944.png
+train,train/img/Guangdong_116_24_02_16896_6144.png,train/lbl/Guangdong_116_24_02_16896_6144.png
+train,train/img/Guangdong_116_24_02_9216_13824.png,train/lbl/Guangdong_116_24_02_9216_13824.png
+train,train/img/Guangdong_116_24_02_5120_36864.png,train/lbl/Guangdong_116_24_02_5120_36864.png
+train,train/img/Guangdong_116_24_02_22016_30720.png,train/lbl/Guangdong_116_24_02_22016_30720.png
+train,train/img/Guangdong_116_24_02_1536_42496.png,train/lbl/Guangdong_116_24_02_1536_42496.png
+train,train/img/Guangdong_116_24_02_17920_19456.png,train/lbl/Guangdong_116_24_02_17920_19456.png
+train,train/img/Guangdong_116_24_02_11776_33280.png,train/lbl/Guangdong_116_24_02_11776_33280.png
+train,train/img/Guangdong_116_24_02_19968_1536.png,train/lbl/Guangdong_116_24_02_19968_1536.png
+train,train/img/Guangdong_116_24_02_18944_44544.png,train/lbl/Guangdong_116_24_02_18944_44544.png
+train,train/img/Guangdong_116_24_02_14336_14848.png,train/lbl/Guangdong_116_24_02_14336_14848.png
+train,train/img/Guangdong_116_24_02_25600_26624.png,train/lbl/Guangdong_116_24_02_25600_26624.png
+train,train/img/Guangdong_116_24_02_14336_8704.png,train/lbl/Guangdong_116_24_02_14336_8704.png
+train,train/img/Guangdong_116_24_02_8192_42496.png,train/lbl/Guangdong_116_24_02_8192_42496.png
+train,train/img/Guangdong_116_24_02_5120_2560.png,train/lbl/Guangdong_116_24_02_5120_2560.png
+train,train/img/Guangdong_116_24_02_8704_13312.png,train/lbl/Guangdong_116_24_02_8704_13312.png
+train,train/img/Guangdong_116_24_02_3072_36352.png,train/lbl/Guangdong_116_24_02_3072_36352.png
+train,train/img/Guangdong_116_24_02_20480_31232.png,train/lbl/Guangdong_116_24_02_20480_31232.png
+train,train/img/Guangdong_116_24_02_27136_20480.png,train/lbl/Guangdong_116_24_02_27136_20480.png
+train,train/img/Guangdong_116_24_02_25088_38400.png,train/lbl/Guangdong_116_24_02_25088_38400.png
+train,train/img/Guangdong_116_24_02_11264_14848.png,train/lbl/Guangdong_116_24_02_11264_14848.png
+train,train/img/Guangdong_116_24_02_18432_23040.png,train/lbl/Guangdong_116_24_02_18432_23040.png
+train,train/img/Guangdong_116_24_02_28160_19456.png,train/lbl/Guangdong_116_24_02_28160_19456.png
+train,train/img/Guangdong_116_24_02_30208_2560.png,train/lbl/Guangdong_116_24_02_30208_2560.png
+train,train/img/Guangdong_116_24_02_10752_17920.png,train/lbl/Guangdong_116_24_02_10752_17920.png
+train,train/img/Guangdong_116_24_02_9216_8192.png,train/lbl/Guangdong_116_24_02_9216_8192.png
+train,train/img/Guangdong_116_24_02_19456_28672.png,train/lbl/Guangdong_116_24_02_19456_28672.png
+train,train/img/Guangdong_116_24_02_512_34816.png,train/lbl/Guangdong_116_24_02_512_34816.png
+train,train/img/Guangdong_116_24_02_10752_29696.png,train/lbl/Guangdong_116_24_02_10752_29696.png
+train,train/img/Guangdong_116_24_02_9728_15872.png,train/lbl/Guangdong_116_24_02_9728_15872.png
+train,train/img/Guangdong_116_24_02_21504_7168.png,train/lbl/Guangdong_116_24_02_21504_7168.png
+train,train/img/Guangdong_116_24_02_23040_10752.png,train/lbl/Guangdong_116_24_02_23040_10752.png
+train,train/img/Guangdong_116_24_02_10240_16384.png,train/lbl/Guangdong_116_24_02_10240_16384.png
+train,train/img/Guangdong_116_24_02_13824_16896.png,train/lbl/Guangdong_116_24_02_13824_16896.png
+train,train/img/Guangdong_116_24_02_16384_42496.png,train/lbl/Guangdong_116_24_02_16384_42496.png
+train,train/img/Guangdong_116_24_02_10240_38912.png,train/lbl/Guangdong_116_24_02_10240_38912.png
+train,train/img/Guangdong_116_24_02_10240_23040.png,train/lbl/Guangdong_116_24_02_10240_23040.png
+train,train/img/Guangdong_116_24_02_28160_20992.png,train/lbl/Guangdong_116_24_02_28160_20992.png
+train,train/img/Guangdong_116_24_02_1024_35328.png,train/lbl/Guangdong_116_24_02_1024_35328.png
+train,train/img/Guangdong_116_24_02_22528_26112.png,train/lbl/Guangdong_116_24_02_22528_26112.png
+train,train/img/Guangdong_116_24_02_11776_29184.png,train/lbl/Guangdong_116_24_02_11776_29184.png
+train,train/img/Guangdong_116_24_02_20992_31232.png,train/lbl/Guangdong_116_24_02_20992_31232.png
+train,train/img/Guangdong_116_24_02_16384_40448.png,train/lbl/Guangdong_116_24_02_16384_40448.png
+train,train/img/Guangdong_116_24_02_22016_24064.png,train/lbl/Guangdong_116_24_02_22016_24064.png
+train,train/img/Guangdong_116_24_02_0_26112.png,train/lbl/Guangdong_116_24_02_0_26112.png
+train,train/img/Guangdong_116_24_02_1536_36864.png,train/lbl/Guangdong_116_24_02_1536_36864.png
+train,train/img/Guangdong_116_24_02_20480_14336.png,train/lbl/Guangdong_116_24_02_20480_14336.png
+train,train/img/Guangdong_116_24_02_5632_17408.png,train/lbl/Guangdong_116_24_02_5632_17408.png
+train,train/img/Guangdong_116_24_02_3584_2560.png,train/lbl/Guangdong_116_24_02_3584_2560.png
+train,train/img/Guangdong_116_24_02_13824_35328.png,train/lbl/Guangdong_116_24_02_13824_35328.png
+train,train/img/Guangdong_116_24_02_12800_14336.png,train/lbl/Guangdong_116_24_02_12800_14336.png
+train,train/img/Guangdong_116_24_02_1024_39424.png,train/lbl/Guangdong_116_24_02_1024_39424.png
+train,train/img/Guangdong_116_24_02_1024_43520.png,train/lbl/Guangdong_116_24_02_1024_43520.png
+train,train/img/Guangdong_116_24_02_24576_12800.png,train/lbl/Guangdong_116_24_02_24576_12800.png
+train,train/img/Guangdong_116_24_02_16384_2048.png,train/lbl/Guangdong_116_24_02_16384_2048.png
+train,train/img/Guangdong_116_24_02_11264_14336.png,train/lbl/Guangdong_116_24_02_11264_14336.png
+train,train/img/Guangdong_116_24_02_20480_22016.png,train/lbl/Guangdong_116_24_02_20480_22016.png
+train,train/img/Guangdong_116_24_02_16384_20992.png,train/lbl/Guangdong_116_24_02_16384_20992.png
+train,train/img/Guangdong_116_24_02_512_25088.png,train/lbl/Guangdong_116_24_02_512_25088.png
+train,train/img/Guangdong_116_24_02_30720_23552.png,train/lbl/Guangdong_116_24_02_30720_23552.png
+train,train/img/Guangdong_116_24_02_17408_41984.png,train/lbl/Guangdong_116_24_02_17408_41984.png
+train,train/img/Guangdong_116_24_02_19968_22016.png,train/lbl/Guangdong_116_24_02_19968_22016.png
+train,train/img/Guangdong_116_24_02_8192_17408.png,train/lbl/Guangdong_116_24_02_8192_17408.png
+train,train/img/Guangdong_116_24_02_22016_38400.png,train/lbl/Guangdong_116_24_02_22016_38400.png
+train,train/img/Guangdong_116_24_02_16384_4608.png,train/lbl/Guangdong_116_24_02_16384_4608.png
+train,train/img/Guangdong_116_24_02_30208_24064.png,train/lbl/Guangdong_116_24_02_30208_24064.png
+train,train/img/Guangdong_116_24_02_10752_10240.png,train/lbl/Guangdong_116_24_02_10752_10240.png
+train,train/img/Guangdong_116_24_02_5120_37376.png,train/lbl/Guangdong_116_24_02_5120_37376.png
+train,train/img/Guangdong_116_24_02_10752_10752.png,train/lbl/Guangdong_116_24_02_10752_10752.png
+train,train/img/Guangdong_116_24_02_512_27136.png,train/lbl/Guangdong_116_24_02_512_27136.png
+train,train/img/Guangdong_116_24_02_0_39424.png,train/lbl/Guangdong_116_24_02_0_39424.png
+train,train/img/Guangdong_116_24_02_15872_37376.png,train/lbl/Guangdong_116_24_02_15872_37376.png
+train,train/img/Guangdong_116_24_02_6144_23040.png,train/lbl/Guangdong_116_24_02_6144_23040.png
+train,train/img/Guangdong_116_24_02_9216_31744.png,train/lbl/Guangdong_116_24_02_9216_31744.png
+train,train/img/Guangdong_116_24_02_14848_8192.png,train/lbl/Guangdong_116_24_02_14848_8192.png
+train,train/img/Guangdong_116_24_02_23040_33792.png,train/lbl/Guangdong_116_24_02_23040_33792.png
+train,train/img/Guangdong_116_24_02_9728_34816.png,train/lbl/Guangdong_116_24_02_9728_34816.png
+train,train/img/Guangdong_116_24_02_28672_24064.png,train/lbl/Guangdong_116_24_02_28672_24064.png
+train,train/img/Guangdong_116_24_02_512_26624.png,train/lbl/Guangdong_116_24_02_512_26624.png
+train,train/img/Guangdong_116_24_02_16896_12800.png,train/lbl/Guangdong_116_24_02_16896_12800.png
+train,train/img/Guangdong_116_24_02_6656_38400.png,train/lbl/Guangdong_116_24_02_6656_38400.png
+train,train/img/Guangdong_116_24_02_22528_41984.png,train/lbl/Guangdong_116_24_02_22528_41984.png
+train,train/img/Guangdong_116_24_02_8704_4096.png,train/lbl/Guangdong_116_24_02_8704_4096.png
+train,train/img/Guangdong_116_24_02_29696_9216.png,train/lbl/Guangdong_116_24_02_29696_9216.png
+train,train/img/Guangdong_116_24_02_6656_6144.png,train/lbl/Guangdong_116_24_02_6656_6144.png
+train,train/img/Guangdong_116_24_02_6144_14848.png,train/lbl/Guangdong_116_24_02_6144_14848.png
+train,train/img/Guangdong_116_24_02_14848_35328.png,train/lbl/Guangdong_116_24_02_14848_35328.png
+train,train/img/Guangdong_116_24_02_0_25600.png,train/lbl/Guangdong_116_24_02_0_25600.png
+train,train/img/Guangdong_116_24_02_7168_15872.png,train/lbl/Guangdong_116_24_02_7168_15872.png
+train,train/img/Guangdong_116_24_02_21504_6656.png,train/lbl/Guangdong_116_24_02_21504_6656.png
+train,train/img/Guangdong_116_24_02_2560_22528.png,train/lbl/Guangdong_116_24_02_2560_22528.png
+train,train/img/Guangdong_116_24_02_18432_4096.png,train/lbl/Guangdong_116_24_02_18432_4096.png
+train,train/img/Guangdong_116_24_02_1536_44032.png,train/lbl/Guangdong_116_24_02_1536_44032.png
+train,train/img/Guangdong_116_24_02_6656_11776.png,train/lbl/Guangdong_116_24_02_6656_11776.png
+train,train/img/Guangdong_116_24_02_4096_2048.png,train/lbl/Guangdong_116_24_02_4096_2048.png
+train,train/img/Guangdong_116_24_02_5632_36352.png,train/lbl/Guangdong_116_24_02_5632_36352.png
+train,train/img/Guangdong_116_24_02_23040_41472.png,train/lbl/Guangdong_116_24_02_23040_41472.png
+train,train/img/Guangdong_116_24_02_27136_25600.png,train/lbl/Guangdong_116_24_02_27136_25600.png
+train,train/img/Guangdong_116_24_02_512_39424.png,train/lbl/Guangdong_116_24_02_512_39424.png
+train,train/img/Guangdong_116_24_02_23552_23552.png,train/lbl/Guangdong_116_24_02_23552_23552.png
+train,train/img/Guangdong_116_24_02_2048_43008.png,train/lbl/Guangdong_116_24_02_2048_43008.png
+train,train/img/Guangdong_116_24_02_26112_19456.png,train/lbl/Guangdong_116_24_02_26112_19456.png
+train,train/img/Guangdong_116_24_02_23552_18944.png,train/lbl/Guangdong_116_24_02_23552_18944.png
+train,train/img/Guangdong_116_24_02_4608_2048.png,train/lbl/Guangdong_116_24_02_4608_2048.png
+train,train/img/Guangdong_116_24_02_14848_24576.png,train/lbl/Guangdong_116_24_02_14848_24576.png
+train,train/img/Guangdong_116_24_02_23040_9216.png,train/lbl/Guangdong_116_24_02_23040_9216.png
+train,train/img/Guangdong_116_24_02_8704_5120.png,train/lbl/Guangdong_116_24_02_8704_5120.png
+train,train/img/Guangdong_116_24_02_13824_39424.png,train/lbl/Guangdong_116_24_02_13824_39424.png
+train,train/img/Guangdong_116_24_02_8704_33280.png,train/lbl/Guangdong_116_24_02_8704_33280.png
+train,train/img/Guangdong_116_24_02_15360_35328.png,train/lbl/Guangdong_116_24_02_15360_35328.png
+train,train/img/Guangdong_116_24_02_7168_9216.png,train/lbl/Guangdong_116_24_02_7168_9216.png
+train,train/img/Guangdong_116_24_02_16384_39936.png,train/lbl/Guangdong_116_24_02_16384_39936.png
+train,train/img/Guangdong_116_24_02_11264_17408.png,train/lbl/Guangdong_116_24_02_11264_17408.png
+train,train/img/Guangdong_116_24_02_27136_33792.png,train/lbl/Guangdong_116_24_02_27136_33792.png
+train,train/img/Guangdong_116_24_02_1024_35840.png,train/lbl/Guangdong_116_24_02_1024_35840.png
+train,train/img/Guangdong_116_24_02_11264_40960.png,train/lbl/Guangdong_116_24_02_11264_40960.png
+train,train/img/Guangdong_116_24_02_21504_3072.png,train/lbl/Guangdong_116_24_02_21504_3072.png
+train,train/img/Guangdong_116_24_02_10240_17920.png,train/lbl/Guangdong_116_24_02_10240_17920.png
+train,train/img/Guangdong_116_24_02_10752_13824.png,train/lbl/Guangdong_116_24_02_10752_13824.png
+train,train/img/Guangdong_116_24_02_16384_41984.png,train/lbl/Guangdong_116_24_02_16384_41984.png
+train,train/img/Guangdong_116_24_02_10240_5632.png,train/lbl/Guangdong_116_24_02_10240_5632.png
+train,train/img/Guangdong_116_24_02_15872_35840.png,train/lbl/Guangdong_116_24_02_15872_35840.png
+train,train/img/Guangdong_116_24_02_16384_36352.png,train/lbl/Guangdong_116_24_02_16384_36352.png
+train,train/img/Guangdong_116_24_02_9216_18944.png,train/lbl/Guangdong_116_24_02_9216_18944.png
+train,train/img/Guangdong_116_24_02_6656_6656.png,train/lbl/Guangdong_116_24_02_6656_6656.png
+train,train/img/Guangdong_116_24_02_17408_28160.png,train/lbl/Guangdong_116_24_02_17408_28160.png
+train,train/img/Guangdong_116_24_02_21504_26112.png,train/lbl/Guangdong_116_24_02_21504_26112.png
+train,train/img/Guangdong_116_24_02_28672_23552.png,train/lbl/Guangdong_116_24_02_28672_23552.png
+train,train/img/Guangdong_116_24_02_15872_35328.png,train/lbl/Guangdong_116_24_02_15872_35328.png
+train,train/img/Guangdong_116_24_02_19456_14848.png,train/lbl/Guangdong_116_24_02_19456_14848.png
+train,train/img/Guangdong_116_24_02_20480_15360.png,train/lbl/Guangdong_116_24_02_20480_15360.png
+train,train/img/Guangdong_116_24_02_26624_37376.png,train/lbl/Guangdong_116_24_02_26624_37376.png
+train,train/img/Guangdong_116_24_02_8192_11264.png,train/lbl/Guangdong_116_24_02_8192_11264.png
+train,train/img/Guangdong_116_24_02_19456_6656.png,train/lbl/Guangdong_116_24_02_19456_6656.png
+train,train/img/Guangdong_116_24_02_512_40448.png,train/lbl/Guangdong_116_24_02_512_40448.png
+train,train/img/Guangdong_116_24_02_13824_3584.png,train/lbl/Guangdong_116_24_02_13824_3584.png
+train,train/img/Guangdong_116_24_02_9728_14848.png,train/lbl/Guangdong_116_24_02_9728_14848.png
+train,train/img/Guangdong_116_24_02_9728_10752.png,train/lbl/Guangdong_116_24_02_9728_10752.png
+train,train/img/Guangdong_116_24_02_17920_41472.png,train/lbl/Guangdong_116_24_02_17920_41472.png
+train,train/img/Guangdong_116_24_02_8704_18432.png,train/lbl/Guangdong_116_24_02_8704_18432.png
+train,train/img/Guangdong_116_24_02_18432_39936.png,train/lbl/Guangdong_116_24_02_18432_39936.png
+train,train/img/Guangdong_116_24_02_1024_40448.png,train/lbl/Guangdong_116_24_02_1024_40448.png
+train,train/img/Guangdong_116_24_02_17408_2048.png,train/lbl/Guangdong_116_24_02_17408_2048.png
+train,train/img/Guangdong_116_24_02_8704_39424.png,train/lbl/Guangdong_116_24_02_8704_39424.png
+train,train/img/Guangdong_116_24_02_10752_5632.png,train/lbl/Guangdong_116_24_02_10752_5632.png
+train,train/img/Guangdong_116_24_02_25088_45056.png,train/lbl/Guangdong_116_24_02_25088_45056.png
+train,train/img/Guangdong_116_24_02_5632_3584.png,train/lbl/Guangdong_116_24_02_5632_3584.png
+train,train/img/Guangdong_116_24_02_21504_14848.png,train/lbl/Guangdong_116_24_02_21504_14848.png
+train,train/img/Guangdong_116_24_02_27136_19968.png,train/lbl/Guangdong_116_24_02_27136_19968.png
+train,train/img/Guangdong_116_24_02_2048_23552.png,train/lbl/Guangdong_116_24_02_2048_23552.png
+train,train/img/Guangdong_116_24_02_27648_11264.png,train/lbl/Guangdong_116_24_02_27648_11264.png
+train,train/img/Guangdong_116_24_02_20992_32256.png,train/lbl/Guangdong_116_24_02_20992_32256.png
+train,train/img/Guangdong_116_24_02_25088_37888.png,train/lbl/Guangdong_116_24_02_25088_37888.png
+train,train/img/Guangdong_116_24_02_3584_2048.png,train/lbl/Guangdong_116_24_02_3584_2048.png
+train,train/img/Guangdong_116_24_02_8192_43008.png,train/lbl/Guangdong_116_24_02_8192_43008.png
+train,train/img/Guangdong_116_24_02_6656_36864.png,train/lbl/Guangdong_116_24_02_6656_36864.png
+train,train/img/Guangdong_116_24_02_3072_1024.png,train/lbl/Guangdong_116_24_02_3072_1024.png
+train,train/img/Guangdong_116_24_02_21504_23552.png,train/lbl/Guangdong_116_24_02_21504_23552.png
+train,train/img/Guangdong_116_24_02_15872_21504.png,train/lbl/Guangdong_116_24_02_15872_21504.png
+train,train/img/Guangdong_116_24_02_20992_3072.png,train/lbl/Guangdong_116_24_02_20992_3072.png
+train,train/img/Guangdong_116_24_02_13312_16896.png,train/lbl/Guangdong_116_24_02_13312_16896.png
+train,train/img/Guangdong_116_24_02_7680_12800.png,train/lbl/Guangdong_116_24_02_7680_12800.png
+train,train/img/Guangdong_116_24_02_15360_34304.png,train/lbl/Guangdong_116_24_02_15360_34304.png
+train,train/img/Guangdong_116_24_02_11264_23552.png,train/lbl/Guangdong_116_24_02_11264_23552.png
+train,train/img/Guangdong_116_24_02_16896_43008.png,train/lbl/Guangdong_116_24_02_16896_43008.png
+train,train/img/Guangdong_116_24_02_22016_26112.png,train/lbl/Guangdong_116_24_02_22016_26112.png
+train,train/img/Guangdong_116_24_02_7168_42496.png,train/lbl/Guangdong_116_24_02_7168_42496.png
+train,train/img/Guangdong_116_24_02_21504_25088.png,train/lbl/Guangdong_116_24_02_21504_25088.png
+train,train/img/Guangdong_116_24_02_28672_17408.png,train/lbl/Guangdong_116_24_02_28672_17408.png
+train,train/img/Guangdong_116_24_02_25088_5632.png,train/lbl/Guangdong_116_24_02_25088_5632.png
+train,train/img/Guangdong_116_24_02_14848_8704.png,train/lbl/Guangdong_116_24_02_14848_8704.png
+train,train/img/Guangdong_116_24_02_19456_20480.png,train/lbl/Guangdong_116_24_02_19456_20480.png
+train,train/img/Guangdong_116_24_02_2048_35840.png,train/lbl/Guangdong_116_24_02_2048_35840.png
+train,train/img/Guangdong_116_24_02_5632_3072.png,train/lbl/Guangdong_116_24_02_5632_3072.png
+train,train/img/Guangdong_116_24_02_11776_32256.png,train/lbl/Guangdong_116_24_02_11776_32256.png
+train,train/img/Guangdong_116_24_02_24576_37888.png,train/lbl/Guangdong_116_24_02_24576_37888.png
+train,train/img/Guangdong_116_24_02_4608_22016.png,train/lbl/Guangdong_116_24_02_4608_22016.png
+train,train/img/Guangdong_116_24_02_15872_34304.png,train/lbl/Guangdong_116_24_02_15872_34304.png
+train,train/img/Guangdong_116_24_02_26112_3072.png,train/lbl/Guangdong_116_24_02_26112_3072.png
+train,train/img/Guangdong_116_24_02_23040_43008.png,train/lbl/Guangdong_116_24_02_23040_43008.png
+train,train/img/Guangdong_116_24_02_10240_22528.png,train/lbl/Guangdong_116_24_02_10240_22528.png
+train,train/img/Guangdong_116_24_02_12800_24064.png,train/lbl/Guangdong_116_24_02_12800_24064.png
+train,train/img/Guangdong_116_24_02_14848_29184.png,train/lbl/Guangdong_116_24_02_14848_29184.png
+train,train/img/Guangdong_116_24_02_25088_6144.png,train/lbl/Guangdong_116_24_02_25088_6144.png
+train,train/img/Guangdong_116_24_02_26112_5632.png,train/lbl/Guangdong_116_24_02_26112_5632.png
+train,train/img/Guangdong_116_24_02_21504_16384.png,train/lbl/Guangdong_116_24_02_21504_16384.png
+train,train/img/Guangdong_116_24_02_17408_15360.png,train/lbl/Guangdong_116_24_02_17408_15360.png
+train,train/img/Guangdong_116_24_02_24064_19968.png,train/lbl/Guangdong_116_24_02_24064_19968.png
+train,train/img/Guangdong_116_24_02_21504_30720.png,train/lbl/Guangdong_116_24_02_21504_30720.png
+train,train/img/Guangdong_116_24_02_1024_5632.png,train/lbl/Guangdong_116_24_02_1024_5632.png
+train,train/img/Guangdong_116_24_02_27136_22528.png,train/lbl/Guangdong_116_24_02_27136_22528.png
+train,train/img/Guangdong_116_24_02_6656_39936.png,train/lbl/Guangdong_116_24_02_6656_39936.png
+train,train/img/Guangdong_116_24_02_14848_34304.png,train/lbl/Guangdong_116_24_02_14848_34304.png
+train,train/img/Guangdong_116_24_02_7168_39936.png,train/lbl/Guangdong_116_24_02_7168_39936.png
+train,train/img/Guangdong_116_24_02_19456_36864.png,train/lbl/Guangdong_116_24_02_19456_36864.png
+train,train/img/Guangdong_116_24_02_14336_25600.png,train/lbl/Guangdong_116_24_02_14336_25600.png
+train,train/img/Guangdong_116_24_02_14848_14848.png,train/lbl/Guangdong_116_24_02_14848_14848.png
+train,train/img/Guangdong_116_24_02_22016_35840.png,train/lbl/Guangdong_116_24_02_22016_35840.png
+train,train/img/Guangdong_116_24_02_22016_29696.png,train/lbl/Guangdong_116_24_02_22016_29696.png
+train,train/img/Guangdong_116_24_02_17408_20992.png,train/lbl/Guangdong_116_24_02_17408_20992.png
+train,train/img/Guangdong_116_24_02_23552_11264.png,train/lbl/Guangdong_116_24_02_23552_11264.png
+train,train/img/Guangdong_116_24_02_8704_35328.png,train/lbl/Guangdong_116_24_02_8704_35328.png
+train,train/img/Guangdong_116_24_02_14848_29696.png,train/lbl/Guangdong_116_24_02_14848_29696.png
+train,train/img/Guangdong_116_24_02_27648_9728.png,train/lbl/Guangdong_116_24_02_27648_9728.png
+train,train/img/Guangdong_116_24_02_18944_35840.png,train/lbl/Guangdong_116_24_02_18944_35840.png
+train,train/img/Guangdong_116_24_02_10752_13312.png,train/lbl/Guangdong_116_24_02_10752_13312.png
+train,train/img/Guangdong_116_24_02_10752_9728.png,train/lbl/Guangdong_116_24_02_10752_9728.png
+train,train/img/Guangdong_116_24_02_10240_34304.png,train/lbl/Guangdong_116_24_02_10240_34304.png
+train,train/img/Guangdong_116_24_02_6144_40960.png,train/lbl/Guangdong_116_24_02_6144_40960.png
+train,train/img/Guangdong_116_24_02_14848_43008.png,train/lbl/Guangdong_116_24_02_14848_43008.png
+train,train/img/Guangdong_116_24_02_13824_24064.png,train/lbl/Guangdong_116_24_02_13824_24064.png
+train,train/img/Guangdong_116_24_02_19968_2048.png,train/lbl/Guangdong_116_24_02_19968_2048.png
+train,train/img/Guangdong_116_24_02_24576_11776.png,train/lbl/Guangdong_116_24_02_24576_11776.png
+train,train/img/Guangdong_116_24_02_17920_2048.png,train/lbl/Guangdong_116_24_02_17920_2048.png
+train,train/img/Guangdong_116_24_02_10752_17408.png,train/lbl/Guangdong_116_24_02_10752_17408.png
+train,train/img/Guangdong_116_24_02_10752_30720.png,train/lbl/Guangdong_116_24_02_10752_30720.png
+train,train/img/Guangdong_116_24_02_17408_12288.png,train/lbl/Guangdong_116_24_02_17408_12288.png
+train,train/img/Guangdong_116_24_02_10752_28672.png,train/lbl/Guangdong_116_24_02_10752_28672.png
+train,train/img/Guangdong_116_24_02_18944_41472.png,train/lbl/Guangdong_116_24_02_18944_41472.png
+train,train/img/Guangdong_116_24_02_19456_40448.png,train/lbl/Guangdong_116_24_02_19456_40448.png
+train,train/img/Guangdong_116_24_02_28672_16384.png,train/lbl/Guangdong_116_24_02_28672_16384.png
+train,train/img/Guangdong_116_24_02_22528_28672.png,train/lbl/Guangdong_116_24_02_22528_28672.png
+train,train/img/Guangdong_116_24_02_17920_14848.png,train/lbl/Guangdong_116_24_02_17920_14848.png
+train,train/img/Guangdong_116_24_02_25088_11776.png,train/lbl/Guangdong_116_24_02_25088_11776.png
+train,train/img/Guangdong_116_24_02_16896_20480.png,train/lbl/Guangdong_116_24_02_16896_20480.png
+train,train/img/Guangdong_116_24_02_0_27136.png,train/lbl/Guangdong_116_24_02_0_27136.png
+train,train/img/Guangdong_116_24_02_15872_38400.png,train/lbl/Guangdong_116_24_02_15872_38400.png
+train,train/img/Guangdong_116_24_02_22016_37888.png,train/lbl/Guangdong_116_24_02_22016_37888.png
+train,train/img/Guangdong_116_24_02_11264_16384.png,train/lbl/Guangdong_116_24_02_11264_16384.png
+train,train/img/Guangdong_116_24_02_11264_12288.png,train/lbl/Guangdong_116_24_02_11264_12288.png
+train,train/img/Guangdong_116_24_02_5120_23040.png,train/lbl/Guangdong_116_24_02_5120_23040.png
+train,train/img/Guangdong_116_24_02_20992_11264.png,train/lbl/Guangdong_116_24_02_20992_11264.png
+train,train/img/Guangdong_116_24_02_16384_10752.png,train/lbl/Guangdong_116_24_02_16384_10752.png
+train,train/img/Guangdong_116_24_02_19456_20992.png,train/lbl/Guangdong_116_24_02_19456_20992.png
+train,train/img/Guangdong_116_24_02_7680_6144.png,train/lbl/Guangdong_116_24_02_7680_6144.png
+train,train/img/Guangdong_116_24_02_15360_9216.png,train/lbl/Guangdong_116_24_02_15360_9216.png
+train,train/img/Guangdong_116_24_02_15360_15872.png,train/lbl/Guangdong_116_24_02_15360_15872.png
+train,train/img/Guangdong_116_24_02_20992_24064.png,train/lbl/Guangdong_116_24_02_20992_24064.png
+train,train/img/Guangdong_116_24_02_26624_9216.png,train/lbl/Guangdong_116_24_02_26624_9216.png
+train,train/img/Guangdong_116_24_02_21504_37888.png,train/lbl/Guangdong_116_24_02_21504_37888.png
+train,train/img/Guangdong_116_24_02_24576_24576.png,train/lbl/Guangdong_116_24_02_24576_24576.png
+train,train/img/Guangdong_116_24_02_8192_14336.png,train/lbl/Guangdong_116_24_02_8192_14336.png
+train,train/img/Guangdong_116_24_02_24064_21504.png,train/lbl/Guangdong_116_24_02_24064_21504.png
+train,train/img/Guangdong_116_24_02_11264_39424.png,train/lbl/Guangdong_116_24_02_11264_39424.png
+train,train/img/Guangdong_116_24_02_19456_41472.png,train/lbl/Guangdong_116_24_02_19456_41472.png
+train,train/img/Guangdong_116_24_02_14848_31232.png,train/lbl/Guangdong_116_24_02_14848_31232.png
+train,train/img/Guangdong_116_24_02_19456_39936.png,train/lbl/Guangdong_116_24_02_19456_39936.png
+train,train/img/Guangdong_116_24_02_1536_35840.png,train/lbl/Guangdong_116_24_02_1536_35840.png
+train,train/img/Guangdong_116_24_02_7168_15360.png,train/lbl/Guangdong_116_24_02_7168_15360.png
+train,train/img/Guangdong_116_24_02_0_37888.png,train/lbl/Guangdong_116_24_02_0_37888.png
+train,train/img/Guangdong_116_24_02_18432_14336.png,train/lbl/Guangdong_116_24_02_18432_14336.png
+train,train/img/Guangdong_116_24_02_13824_10240.png,train/lbl/Guangdong_116_24_02_13824_10240.png
+train,train/img/Guangdong_116_24_02_25600_18944.png,train/lbl/Guangdong_116_24_02_25600_18944.png
+train,train/img/Guangdong_116_24_02_10752_23552.png,train/lbl/Guangdong_116_24_02_10752_23552.png
+train,train/img/Guangdong_116_24_02_30208_19968.png,train/lbl/Guangdong_116_24_02_30208_19968.png
+train,train/img/Guangdong_116_24_02_22016_11264.png,train/lbl/Guangdong_116_24_02_22016_11264.png
+train,train/img/Guangdong_116_24_02_2560_40960.png,train/lbl/Guangdong_116_24_02_2560_40960.png
+train,train/img/Guangdong_116_24_02_14848_17408.png,train/lbl/Guangdong_116_24_02_14848_17408.png
+train,train/img/Guangdong_116_24_02_17408_19456.png,train/lbl/Guangdong_116_24_02_17408_19456.png
+train,train/img/Guangdong_116_24_02_13824_41472.png,train/lbl/Guangdong_116_24_02_13824_41472.png
+train,train/img/Guangdong_116_24_02_30208_32256.png,train/lbl/Guangdong_116_24_02_30208_32256.png
+train,train/img/Guangdong_116_24_02_19456_22016.png,train/lbl/Guangdong_116_24_02_19456_22016.png
+train,train/img/Guangdong_116_24_02_21504_15872.png,train/lbl/Guangdong_116_24_02_21504_15872.png
+train,train/img/Guangdong_116_24_02_14336_41472.png,train/lbl/Guangdong_116_24_02_14336_41472.png
+train,train/img/Guangdong_116_24_02_7680_16896.png,train/lbl/Guangdong_116_24_02_7680_16896.png
+train,train/img/Guangdong_116_24_02_8192_15360.png,train/lbl/Guangdong_116_24_02_8192_15360.png
+train,train/img/Guangdong_116_24_02_18944_19968.png,train/lbl/Guangdong_116_24_02_18944_19968.png
+train,train/img/Guangdong_116_24_02_7168_22528.png,train/lbl/Guangdong_116_24_02_7168_22528.png
+train,train/img/Guangdong_116_24_02_12800_38912.png,train/lbl/Guangdong_116_24_02_12800_38912.png
+train,train/img/Guangdong_116_24_02_9216_4096.png,train/lbl/Guangdong_116_24_02_9216_4096.png
+train,train/img/Guangdong_116_24_02_20480_20480.png,train/lbl/Guangdong_116_24_02_20480_20480.png
+train,train/img/Guangdong_116_24_02_23040_44544.png,train/lbl/Guangdong_116_24_02_23040_44544.png
+train,train/img/Guangdong_116_24_02_6144_38400.png,train/lbl/Guangdong_116_24_02_6144_38400.png
+train,train/img/Guangdong_116_24_02_17920_42496.png,train/lbl/Guangdong_116_24_02_17920_42496.png
+train,train/img/Guangdong_116_24_02_18432_41984.png,train/lbl/Guangdong_116_24_02_18432_41984.png
+train,train/img/Guangdong_116_24_02_19456_44032.png,train/lbl/Guangdong_116_24_02_19456_44032.png
+train,train/img/Guangdong_116_24_02_0_28160.png,train/lbl/Guangdong_116_24_02_0_28160.png
+train,train/img/Guangdong_116_24_02_12288_45568.png,train/lbl/Guangdong_116_24_02_12288_45568.png
+train,train/img/Guangdong_116_24_02_17408_16384.png,train/lbl/Guangdong_116_24_02_17408_16384.png
+train,train/img/Guangdong_116_24_02_7680_39936.png,train/lbl/Guangdong_116_24_02_7680_39936.png
+train,train/img/Guangdong_116_24_02_14336_34304.png,train/lbl/Guangdong_116_24_02_14336_34304.png
+train,train/img/Guangdong_116_24_02_16384_4096.png,train/lbl/Guangdong_116_24_02_16384_4096.png
+train,train/img/Guangdong_116_24_02_22016_16896.png,train/lbl/Guangdong_116_24_02_22016_16896.png
+train,train/img/Guangdong_116_24_02_23040_7680.png,train/lbl/Guangdong_116_24_02_23040_7680.png
+train,train/img/Guangdong_116_24_02_512_38912.png,train/lbl/Guangdong_116_24_02_512_38912.png
+train,train/img/Guangdong_116_24_02_2048_24064.png,train/lbl/Guangdong_116_24_02_2048_24064.png
+train,train/img/Guangdong_116_24_02_24064_24064.png,train/lbl/Guangdong_116_24_02_24064_24064.png
+train,train/img/Guangdong_116_24_02_22016_15360.png,train/lbl/Guangdong_116_24_02_22016_15360.png
+train,train/img/Guangdong_116_24_02_18432_46080.png,train/lbl/Guangdong_116_24_02_18432_46080.png
+train,train/img/Guangdong_116_24_02_24576_24064.png,train/lbl/Guangdong_116_24_02_24576_24064.png
+train,train/img/Guangdong_116_24_02_9216_40448.png,train/lbl/Guangdong_116_24_02_9216_40448.png
+train,train/img/Guangdong_116_24_02_24064_42496.png,train/lbl/Guangdong_116_24_02_24064_42496.png
+train,train/img/Guangdong_116_24_02_24576_38400.png,train/lbl/Guangdong_116_24_02_24576_38400.png
+train,train/img/Guangdong_116_24_02_23040_43520.png,train/lbl/Guangdong_116_24_02_23040_43520.png
+train,train/img/Guangdong_116_24_02_25088_45568.png,train/lbl/Guangdong_116_24_02_25088_45568.png
+train,train/img/Guangdong_116_24_02_29696_18432.png,train/lbl/Guangdong_116_24_02_29696_18432.png
+train,train/img/Guangdong_116_24_02_27648_22016.png,train/lbl/Guangdong_116_24_02_27648_22016.png
+train,train/img/Guangdong_116_24_02_12800_17920.png,train/lbl/Guangdong_116_24_02_12800_17920.png
+train,train/img/Guangdong_116_24_02_14336_41984.png,train/lbl/Guangdong_116_24_02_14336_41984.png
+train,train/img/Guangdong_116_24_02_2048_22016.png,train/lbl/Guangdong_116_24_02_2048_22016.png
+train,train/img/Guangdong_116_24_02_3584_1536.png,train/lbl/Guangdong_116_24_02_3584_1536.png
+train,train/img/Guangdong_116_24_02_14336_13824.png,train/lbl/Guangdong_116_24_02_14336_13824.png
+train,train/img/Guangdong_116_24_02_6144_3072.png,train/lbl/Guangdong_116_24_02_6144_3072.png
+train,train/img/Guangdong_116_24_02_10752_22528.png,train/lbl/Guangdong_116_24_02_10752_22528.png
+train,train/img/Guangdong_116_24_02_12288_18432.png,train/lbl/Guangdong_116_24_02_12288_18432.png
+train,train/img/Guangdong_116_24_02_15872_29696.png,train/lbl/Guangdong_116_24_02_15872_29696.png
+train,train/img/Guangdong_116_24_02_22528_45056.png,train/lbl/Guangdong_116_24_02_22528_45056.png
+train,train/img/Guangdong_116_24_02_29696_18944.png,train/lbl/Guangdong_116_24_02_29696_18944.png
+train,train/img/Guangdong_116_24_02_6144_15360.png,train/lbl/Guangdong_116_24_02_6144_15360.png
+train,train/img/Guangdong_116_24_02_18944_22016.png,train/lbl/Guangdong_116_24_02_18944_22016.png
+train,train/img/Guangdong_116_24_02_10240_512.png,train/lbl/Guangdong_116_24_02_10240_512.png
+train,train/img/Guangdong_116_24_02_7680_34816.png,train/lbl/Guangdong_116_24_02_7680_34816.png
+train,train/img/Guangdong_116_24_02_11776_2560.png,train/lbl/Guangdong_116_24_02_11776_2560.png
+train,train/img/Guangdong_116_24_02_23552_42496.png,train/lbl/Guangdong_116_24_02_23552_42496.png
+train,train/img/Guangdong_116_24_02_15872_39424.png,train/lbl/Guangdong_116_24_02_15872_39424.png
+train,train/img/Guangdong_116_24_02_20992_6656.png,train/lbl/Guangdong_116_24_02_20992_6656.png
+train,train/img/Guangdong_116_24_02_25600_2560.png,train/lbl/Guangdong_116_24_02_25600_2560.png
+train,train/img/Guangdong_116_24_02_8704_22016.png,train/lbl/Guangdong_116_24_02_8704_22016.png
+train,train/img/Guangdong_116_24_02_6656_2048.png,train/lbl/Guangdong_116_24_02_6656_2048.png
+train,train/img/Guangdong_116_24_02_4608_34816.png,train/lbl/Guangdong_116_24_02_4608_34816.png
+train,train/img/Guangdong_116_24_02_0_24576.png,train/lbl/Guangdong_116_24_02_0_24576.png
+train,train/img/Guangdong_116_24_02_17408_19968.png,train/lbl/Guangdong_116_24_02_17408_19968.png
+train,train/img/Guangdong_116_24_02_17920_20480.png,train/lbl/Guangdong_116_24_02_17920_20480.png
+train,train/img/Guangdong_116_24_02_16384_14848.png,train/lbl/Guangdong_116_24_02_16384_14848.png
+train,train/img/Guangdong_116_24_02_7680_31744.png,train/lbl/Guangdong_116_24_02_7680_31744.png
+train,train/img/Guangdong_116_24_02_23552_19456.png,train/lbl/Guangdong_116_24_02_23552_19456.png
+train,train/img/Guangdong_116_24_02_18944_28160.png,train/lbl/Guangdong_116_24_02_18944_28160.png
+train,train/img/Guangdong_116_24_02_23040_25088.png,train/lbl/Guangdong_116_24_02_23040_25088.png
+train,train/img/Guangdong_116_24_02_9216_39424.png,train/lbl/Guangdong_116_24_02_9216_39424.png
+train,train/img/Guangdong_116_24_02_27136_10240.png,train/lbl/Guangdong_116_24_02_27136_10240.png
+train,train/img/Guangdong_116_24_02_12800_32768.png,train/lbl/Guangdong_116_24_02_12800_32768.png
+train,train/img/Guangdong_116_24_02_11776_13312.png,train/lbl/Guangdong_116_24_02_11776_13312.png
+train,train/img/Guangdong_116_24_02_20480_3072.png,train/lbl/Guangdong_116_24_02_20480_3072.png
+train,train/img/Guangdong_116_24_02_9216_14848.png,train/lbl/Guangdong_116_24_02_9216_14848.png
+train,train/img/Guangdong_116_24_02_23552_44032.png,train/lbl/Guangdong_116_24_02_23552_44032.png
+train,train/img/Guangdong_116_24_02_8704_34816.png,train/lbl/Guangdong_116_24_02_8704_34816.png
+train,train/img/Guangdong_116_24_02_10752_39936.png,train/lbl/Guangdong_116_24_02_10752_39936.png
+train,train/img/Guangdong_116_24_02_9216_7168.png,train/lbl/Guangdong_116_24_02_9216_7168.png
+train,train/img/Guangdong_116_24_02_12800_7680.png,train/lbl/Guangdong_116_24_02_12800_7680.png
+train,train/img/Guangdong_116_24_02_17408_2560.png,train/lbl/Guangdong_116_24_02_17408_2560.png
+train,train/img/Guangdong_116_24_02_15360_33792.png,train/lbl/Guangdong_116_24_02_15360_33792.png
+train,train/img/Guangdong_116_24_02_29696_3584.png,train/lbl/Guangdong_116_24_02_29696_3584.png
+train,train/img/Guangdong_116_24_02_8704_15360.png,train/lbl/Guangdong_116_24_02_8704_15360.png
+train,train/img/Guangdong_116_24_02_10752_12288.png,train/lbl/Guangdong_116_24_02_10752_12288.png
+train,train/img/Guangdong_116_24_02_1536_39936.png,train/lbl/Guangdong_116_24_02_1536_39936.png
+train,train/img/Guangdong_116_24_02_11776_17408.png,train/lbl/Guangdong_116_24_02_11776_17408.png
+train,train/img/Guangdong_116_24_02_15872_28672.png,train/lbl/Guangdong_116_24_02_15872_28672.png
+train,train/img/Guangdong_116_24_02_9216_22016.png,train/lbl/Guangdong_116_24_02_9216_22016.png
+train,train/img/Guangdong_116_24_02_16384_39424.png,train/lbl/Guangdong_116_24_02_16384_39424.png
+train,train/img/Guangdong_116_24_02_12288_15360.png,train/lbl/Guangdong_116_24_02_12288_15360.png
+train,train/img/Guangdong_116_24_02_512_23552.png,train/lbl/Guangdong_116_24_02_512_23552.png
+train,train/img/Guangdong_116_24_02_4096_22016.png,train/lbl/Guangdong_116_24_02_4096_22016.png
+train,train/img/Guangdong_116_24_02_26624_19968.png,train/lbl/Guangdong_116_24_02_26624_19968.png
+train,train/img/Guangdong_116_24_02_11776_28672.png,train/lbl/Guangdong_116_24_02_11776_28672.png
+train,train/img/Guangdong_116_24_02_2048_38912.png,train/lbl/Guangdong_116_24_02_2048_38912.png
+train,train/img/Guangdong_116_24_02_6656_14336.png,train/lbl/Guangdong_116_24_02_6656_14336.png
+train,train/img/Guangdong_116_24_02_12800_19456.png,train/lbl/Guangdong_116_24_02_12800_19456.png
+train,train/img/Guangdong_116_24_02_10240_19968.png,train/lbl/Guangdong_116_24_02_10240_19968.png
+train,train/img/Guangdong_116_24_02_24064_20480.png,train/lbl/Guangdong_116_24_02_24064_20480.png
+train,train/img/Guangdong_116_24_02_13312_4096.png,train/lbl/Guangdong_116_24_02_13312_4096.png
+train,train/img/Guangdong_116_24_02_20480_13824.png,train/lbl/Guangdong_116_24_02_20480_13824.png
+train,train/img/Guangdong_116_24_02_26624_13824.png,train/lbl/Guangdong_116_24_02_26624_13824.png
+train,train/img/Guangdong_116_24_02_19456_0.png,train/lbl/Guangdong_116_24_02_19456_0.png
+train,train/img/Guangdong_116_24_02_9216_4608.png,train/lbl/Guangdong_116_24_02_9216_4608.png
+train,train/img/Guangdong_116_24_02_12800_28160.png,train/lbl/Guangdong_116_24_02_12800_28160.png
+train,train/img/Guangdong_116_24_02_22016_27648.png,train/lbl/Guangdong_116_24_02_22016_27648.png
+train,train/img/Guangdong_116_24_02_11776_35328.png,train/lbl/Guangdong_116_24_02_11776_35328.png
+train,train/img/Guangdong_116_24_02_12800_33280.png,train/lbl/Guangdong_116_24_02_12800_33280.png
+train,train/img/Guangdong_116_24_02_0_27648.png,train/lbl/Guangdong_116_24_02_0_27648.png
+train,train/img/Guangdong_116_24_02_8704_14848.png,train/lbl/Guangdong_116_24_02_8704_14848.png
+train,train/img/Guangdong_116_24_02_22016_15872.png,train/lbl/Guangdong_116_24_02_22016_15872.png
+train,train/img/Guangdong_116_24_02_27136_19456.png,train/lbl/Guangdong_116_24_02_27136_19456.png
+train,train/img/Guangdong_116_24_02_4608_37888.png,train/lbl/Guangdong_116_24_02_4608_37888.png
+train,train/img/Guangdong_116_24_02_10752_14848.png,train/lbl/Guangdong_116_24_02_10752_14848.png
+train,train/img/Guangdong_116_24_02_6144_42496.png,train/lbl/Guangdong_116_24_02_6144_42496.png
+train,train/img/Guangdong_116_24_02_27648_20992.png,train/lbl/Guangdong_116_24_02_27648_20992.png
+train,train/img/Guangdong_116_24_02_14848_16896.png,train/lbl/Guangdong_116_24_02_14848_16896.png
+train,train/img/Guangdong_116_24_02_12288_16384.png,train/lbl/Guangdong_116_24_02_12288_16384.png
+train,train/img/Guangdong_116_24_02_5632_23552.png,train/lbl/Guangdong_116_24_02_5632_23552.png
+train,train/img/Guangdong_116_24_02_14848_14336.png,train/lbl/Guangdong_116_24_02_14848_14336.png
+train,train/img/Guangdong_116_24_02_14336_24576.png,train/lbl/Guangdong_116_24_02_14336_24576.png
+train,train/img/Guangdong_116_24_02_14336_16896.png,train/lbl/Guangdong_116_24_02_14336_16896.png
+train,train/img/Guangdong_116_24_02_27648_10752.png,train/lbl/Guangdong_116_24_02_27648_10752.png
+train,train/img/Guangdong_116_24_02_11776_24576.png,train/lbl/Guangdong_116_24_02_11776_24576.png
+train,train/img/Guangdong_116_24_02_9728_8192.png,train/lbl/Guangdong_116_24_02_9728_8192.png
+train,train/img/Guangdong_116_24_02_2048_40960.png,train/lbl/Guangdong_116_24_02_2048_40960.png
+train,train/img/Guangdong_116_24_02_27136_26624.png,train/lbl/Guangdong_116_24_02_27136_26624.png
+train,train/img/Guangdong_116_24_02_18944_21504.png,train/lbl/Guangdong_116_24_02_18944_21504.png
+train,train/img/Guangdong_116_24_02_13312_19968.png,train/lbl/Guangdong_116_24_02_13312_19968.png
+train,train/img/Guangdong_116_24_02_10240_39936.png,train/lbl/Guangdong_116_24_02_10240_39936.png
+train,train/img/Guangdong_116_24_02_26624_3584.png,train/lbl/Guangdong_116_24_02_26624_3584.png
+train,train/img/Guangdong_116_24_02_11264_18432.png,train/lbl/Guangdong_116_24_02_11264_18432.png
+train,train/img/Guangdong_116_24_02_6144_12288.png,train/lbl/Guangdong_116_24_02_6144_12288.png
+train,train/img/Guangdong_116_24_02_1024_38400.png,train/lbl/Guangdong_116_24_02_1024_38400.png
+train,train/img/Guangdong_116_24_02_2048_37888.png,train/lbl/Guangdong_116_24_02_2048_37888.png
+train,train/img/Guangdong_116_24_02_28672_26112.png,train/lbl/Guangdong_116_24_02_28672_26112.png
+train,train/img/Guangdong_116_24_02_24064_22016.png,train/lbl/Guangdong_116_24_02_24064_22016.png
+train,train/img/Guangdong_116_24_02_20480_22528.png,train/lbl/Guangdong_116_24_02_20480_22528.png
+train,train/img/Guangdong_116_24_02_19968_27648.png,train/lbl/Guangdong_116_24_02_19968_27648.png
+train,train/img/Guangdong_116_24_02_9216_17408.png,train/lbl/Guangdong_116_24_02_9216_17408.png
+train,train/img/Guangdong_116_24_02_19456_13824.png,train/lbl/Guangdong_116_24_02_19456_13824.png
+train,train/img/Guangdong_116_24_02_10240_17408.png,train/lbl/Guangdong_116_24_02_10240_17408.png
+train,train/img/Guangdong_116_24_02_20992_23040.png,train/lbl/Guangdong_116_24_02_20992_23040.png
+train,train/img/Guangdong_116_24_02_21504_15360.png,train/lbl/Guangdong_116_24_02_21504_15360.png
+train,train/img/Guangdong_116_24_02_23040_23040.png,train/lbl/Guangdong_116_24_02_23040_23040.png
+train,train/img/Guangdong_116_24_02_2560_40448.png,train/lbl/Guangdong_116_24_02_2560_40448.png
+train,train/img/Guangdong_116_24_02_28672_20992.png,train/lbl/Guangdong_116_24_02_28672_20992.png
+train,train/img/Guangdong_116_24_02_9216_22528.png,train/lbl/Guangdong_116_24_02_9216_22528.png
+train,train/img/Guangdong_116_24_02_16896_15360.png,train/lbl/Guangdong_116_24_02_16896_15360.png
+train,train/img/Guangdong_116_24_02_1024_25088.png,train/lbl/Guangdong_116_24_02_1024_25088.png
+train,train/img/Guangdong_116_24_02_17920_26112.png,train/lbl/Guangdong_116_24_02_17920_26112.png
+train,train/img/Guangdong_116_24_02_9216_38912.png,train/lbl/Guangdong_116_24_02_9216_38912.png
+train,train/img/Guangdong_116_24_02_9216_16384.png,train/lbl/Guangdong_116_24_02_9216_16384.png
+train,train/img/Guangdong_116_24_02_26112_27136.png,train/lbl/Guangdong_116_24_02_26112_27136.png
+train,train/img/Guangdong_116_24_02_9216_19968.png,train/lbl/Guangdong_116_24_02_9216_19968.png
+train,train/img/Guangdong_116_24_02_15360_14848.png,train/lbl/Guangdong_116_24_02_15360_14848.png
+train,train/img/Guangdong_116_24_02_23040_42496.png,train/lbl/Guangdong_116_24_02_23040_42496.png
+train,train/img/Guangdong_116_24_02_9216_37376.png,train/lbl/Guangdong_116_24_02_9216_37376.png
+train,train/img/Guangdong_116_24_02_9728_18944.png,train/lbl/Guangdong_116_24_02_9728_18944.png
+train,train/img/Guangdong_116_24_02_19456_28160.png,train/lbl/Guangdong_116_24_02_19456_28160.png
+train,train/img/Guangdong_116_24_02_18432_12800.png,train/lbl/Guangdong_116_24_02_18432_12800.png
+train,train/img/Guangdong_116_24_02_12800_38400.png,train/lbl/Guangdong_116_24_02_12800_38400.png
+train,train/img/Guangdong_116_24_02_10240_10752.png,train/lbl/Guangdong_116_24_02_10240_10752.png
+train,train/img/Guangdong_116_24_02_27136_13312.png,train/lbl/Guangdong_116_24_02_27136_13312.png
+train,train/img/Guangdong_116_24_02_28672_19968.png,train/lbl/Guangdong_116_24_02_28672_19968.png
+train,train/img/Guangdong_116_24_02_1024_4096.png,train/lbl/Guangdong_116_24_02_1024_4096.png
+train,train/img/Guangdong_116_24_02_15360_30720.png,train/lbl/Guangdong_116_24_02_15360_30720.png
+train,train/img/Guangdong_116_24_02_8192_40448.png,train/lbl/Guangdong_116_24_02_8192_40448.png
+train,train/img/Guangdong_116_24_02_15360_35840.png,train/lbl/Guangdong_116_24_02_15360_35840.png
+train,train/img/Guangdong_116_24_02_17408_40960.png,train/lbl/Guangdong_116_24_02_17408_40960.png
+train,train/img/Guangdong_116_24_02_7680_3584.png,train/lbl/Guangdong_116_24_02_7680_3584.png
+train,train/img/Guangdong_116_24_02_24064_9728.png,train/lbl/Guangdong_116_24_02_24064_9728.png
+train,train/img/Guangdong_116_24_02_23552_18432.png,train/lbl/Guangdong_116_24_02_23552_18432.png
+train,train/img/Guangdong_116_24_02_25600_27136.png,train/lbl/Guangdong_116_24_02_25600_27136.png
+train,train/img/Guangdong_116_24_02_9728_13312.png,train/lbl/Guangdong_116_24_02_9728_13312.png
+train,train/img/Guangdong_116_24_02_19456_512.png,train/lbl/Guangdong_116_24_02_19456_512.png
+train,train/img/Guangdong_116_24_02_17920_44032.png,train/lbl/Guangdong_116_24_02_17920_44032.png
+train,train/img/Guangdong_116_24_02_26112_32256.png,train/lbl/Guangdong_116_24_02_26112_32256.png
+train,train/img/Guangdong_116_24_02_27648_26112.png,train/lbl/Guangdong_116_24_02_27648_26112.png
+train,train/img/Guangdong_116_24_02_17408_6144.png,train/lbl/Guangdong_116_24_02_17408_6144.png
+train,train/img/Guangdong_116_24_02_18432_45568.png,train/lbl/Guangdong_116_24_02_18432_45568.png
+train,train/img/Guangdong_116_24_02_10752_15872.png,train/lbl/Guangdong_116_24_02_10752_15872.png
+train,train/img/Guangdong_116_24_02_8192_22016.png,train/lbl/Guangdong_116_24_02_8192_22016.png
+train,train/img/Guangdong_116_24_02_2048_38400.png,train/lbl/Guangdong_116_24_02_2048_38400.png
+train,train/img/Guangdong_116_24_02_24064_19456.png,train/lbl/Guangdong_116_24_02_24064_19456.png
+train,train/img/Guangdong_116_24_02_11264_28160.png,train/lbl/Guangdong_116_24_02_11264_28160.png
+train,train/img/Guangdong_116_24_02_18944_13824.png,train/lbl/Guangdong_116_24_02_18944_13824.png
+train,train/img/Guangdong_116_24_02_10752_38400.png,train/lbl/Guangdong_116_24_02_10752_38400.png
+train,train/img/Guangdong_116_24_02_9216_16896.png,train/lbl/Guangdong_116_24_02_9216_16896.png
+train,train/img/Guangdong_116_24_02_7680_43520.png,train/lbl/Guangdong_116_24_02_7680_43520.png
+train,train/img/Guangdong_116_24_02_25600_23040.png,train/lbl/Guangdong_116_24_02_25600_23040.png
+train,train/img/Guangdong_116_24_02_25600_40960.png,train/lbl/Guangdong_116_24_02_25600_40960.png
+train,train/img/Guangdong_116_24_02_0_38912.png,train/lbl/Guangdong_116_24_02_0_38912.png
+train,train/img/Guangdong_116_24_02_18432_13312.png,train/lbl/Guangdong_116_24_02_18432_13312.png
+train,train/img/Guangdong_116_24_02_23040_32768.png,train/lbl/Guangdong_116_24_02_23040_32768.png
+train,train/img/Guangdong_116_24_02_10240_40448.png,train/lbl/Guangdong_116_24_02_10240_40448.png
+train,train/img/Guangdong_116_24_02_12800_27136.png,train/lbl/Guangdong_116_24_02_12800_27136.png
+train,train/img/Guangdong_116_24_02_18944_12288.png,train/lbl/Guangdong_116_24_02_18944_12288.png
+train,train/img/Guangdong_116_24_02_4608_37376.png,train/lbl/Guangdong_116_24_02_4608_37376.png
+train,train/img/Guangdong_116_24_02_18944_38912.png,train/lbl/Guangdong_116_24_02_18944_38912.png
+train,train/img/Guangdong_116_24_02_22016_16384.png,train/lbl/Guangdong_116_24_02_22016_16384.png
+train,train/img/Guangdong_116_24_02_8192_31744.png,train/lbl/Guangdong_116_24_02_8192_31744.png
+train,train/img/Guangdong_116_24_02_9728_17408.png,train/lbl/Guangdong_116_24_02_9728_17408.png
+train,train/img/Guangdong_116_24_02_28672_14848.png,train/lbl/Guangdong_116_24_02_28672_14848.png
+train,train/img/Guangdong_116_24_02_3584_35840.png,train/lbl/Guangdong_116_24_02_3584_35840.png
+train,train/img/Guangdong_116_24_02_14848_37376.png,train/lbl/Guangdong_116_24_02_14848_37376.png
+train,train/img/Guangdong_116_24_02_16896_12288.png,train/lbl/Guangdong_116_24_02_16896_12288.png
+train,train/img/Guangdong_116_24_02_0_41984.png,train/lbl/Guangdong_116_24_02_0_41984.png
+train,train/img/Guangdong_116_24_02_26112_18944.png,train/lbl/Guangdong_116_24_02_26112_18944.png
+train,train/img/Guangdong_116_24_02_16384_37376.png,train/lbl/Guangdong_116_24_02_16384_37376.png
+train,train/img/Guangdong_116_24_02_9728_11776.png,train/lbl/Guangdong_116_24_02_9728_11776.png
+train,train/img/Guangdong_116_24_02_14336_30720.png,train/lbl/Guangdong_116_24_02_14336_30720.png
+train,train/img/Guangdong_116_24_02_12800_45056.png,train/lbl/Guangdong_116_24_02_12800_45056.png
+train,train/img/Guangdong_116_24_02_11264_13312.png,train/lbl/Guangdong_116_24_02_11264_13312.png
+train,train/img/Guangdong_116_24_02_20992_39936.png,train/lbl/Guangdong_116_24_02_20992_39936.png
+train,train/img/Guangdong_116_24_02_10240_15360.png,train/lbl/Guangdong_116_24_02_10240_15360.png
+train,train/img/Guangdong_116_24_02_17408_15872.png,train/lbl/Guangdong_116_24_02_17408_15872.png
+train,train/img/Guangdong_116_24_02_27648_24064.png,train/lbl/Guangdong_116_24_02_27648_24064.png
+train,train/img/Guangdong_116_24_02_7680_34304.png,train/lbl/Guangdong_116_24_02_7680_34304.png
+train,train/img/Guangdong_116_24_02_7168_14848.png,train/lbl/Guangdong_116_24_02_7168_14848.png
+train,train/img/Guangdong_116_24_02_16896_18432.png,train/lbl/Guangdong_116_24_02_16896_18432.png
+train,train/img/Guangdong_116_24_02_18944_45056.png,train/lbl/Guangdong_116_24_02_18944_45056.png
+train,train/img/Guangdong_116_24_02_25600_3072.png,train/lbl/Guangdong_116_24_02_25600_3072.png
+train,train/img/Guangdong_116_24_02_7168_13824.png,train/lbl/Guangdong_116_24_02_7168_13824.png
+train,train/img/Guangdong_116_24_02_13824_20480.png,train/lbl/Guangdong_116_24_02_13824_20480.png
+train,train/img/Guangdong_116_24_02_6656_2560.png,train/lbl/Guangdong_116_24_02_6656_2560.png
+train,train/img/Guangdong_116_24_02_10752_9216.png,train/lbl/Guangdong_116_24_02_10752_9216.png
+train,train/img/Guangdong_116_24_02_23552_9216.png,train/lbl/Guangdong_116_24_02_23552_9216.png
+train,train/img/Guangdong_116_24_02_10752_11264.png,train/lbl/Guangdong_116_24_02_10752_11264.png
+train,train/img/Guangdong_116_24_02_6144_16896.png,train/lbl/Guangdong_116_24_02_6144_16896.png
+train,train/img/Guangdong_116_24_02_1536_24576.png,train/lbl/Guangdong_116_24_02_1536_24576.png
+train,train/img/Guangdong_116_24_02_6144_22528.png,train/lbl/Guangdong_116_24_02_6144_22528.png
+train,train/img/Guangdong_116_24_02_19456_12288.png,train/lbl/Guangdong_116_24_02_19456_12288.png
+train,train/img/Guangdong_116_24_02_12288_34304.png,train/lbl/Guangdong_116_24_02_12288_34304.png
+train,train/img/Guangdong_116_24_02_10752_16384.png,train/lbl/Guangdong_116_24_02_10752_16384.png
+train,train/img/Guangdong_116_24_02_3584_22016.png,train/lbl/Guangdong_116_24_02_3584_22016.png
+train,train/img/Guangdong_116_24_02_23040_22528.png,train/lbl/Guangdong_116_24_02_23040_22528.png
+train,train/img/Guangdong_116_24_02_19456_36352.png,train/lbl/Guangdong_116_24_02_19456_36352.png
+train,train/img/Guangdong_116_24_02_13312_27648.png,train/lbl/Guangdong_116_24_02_13312_27648.png
+train,train/img/Guangdong_116_24_02_15360_20480.png,train/lbl/Guangdong_116_24_02_15360_20480.png
+train,train/img/Guangdong_116_24_02_14848_15360.png,train/lbl/Guangdong_116_24_02_14848_15360.png
+train,train/img/Guangdong_116_24_02_20480_31744.png,train/lbl/Guangdong_116_24_02_20480_31744.png
+train,train/img/Guangdong_116_24_02_22016_38912.png,train/lbl/Guangdong_116_24_02_22016_38912.png
+train,train/img/Guangdong_116_24_02_11264_33792.png,train/lbl/Guangdong_116_24_02_11264_33792.png
+train,train/img/Guangdong_116_24_02_6656_14848.png,train/lbl/Guangdong_116_24_02_6656_14848.png
+train,train/img/Guangdong_116_24_02_20992_15360.png,train/lbl/Guangdong_116_24_02_20992_15360.png
+train,train/img/Guangdong_116_24_02_23552_44544.png,train/lbl/Guangdong_116_24_02_23552_44544.png
+train,train/img/Guangdong_116_24_02_512_25600.png,train/lbl/Guangdong_116_24_02_512_25600.png
+train,train/img/Guangdong_116_24_02_11776_13824.png,train/lbl/Guangdong_116_24_02_11776_13824.png
+train,train/img/Guangdong_116_24_02_11264_33280.png,train/lbl/Guangdong_116_24_02_11264_33280.png
+train,train/img/Guangdong_116_24_02_19968_42496.png,train/lbl/Guangdong_116_24_02_19968_42496.png
+train,train/img/Guangdong_116_24_02_28672_20480.png,train/lbl/Guangdong_116_24_02_28672_20480.png
+train,train/img/Guangdong_116_24_02_1024_38912.png,train/lbl/Guangdong_116_24_02_1024_38912.png
+train,train/img/Guangdong_116_24_02_23552_43520.png,train/lbl/Guangdong_116_24_02_23552_43520.png
+train,train/img/Guangdong_116_24_02_28160_17920.png,train/lbl/Guangdong_116_24_02_28160_17920.png
+train,train/img/Guangdong_116_24_02_8704_6656.png,train/lbl/Guangdong_116_24_02_8704_6656.png
+train,train/img/Guangdong_116_24_02_17408_41472.png,train/lbl/Guangdong_116_24_02_17408_41472.png
+train,train/img/Guangdong_116_24_02_15360_18944.png,train/lbl/Guangdong_116_24_02_15360_18944.png
+train,train/img/Guangdong_116_24_02_10240_9216.png,train/lbl/Guangdong_116_24_02_10240_9216.png
+train,train/img/Guangdong_116_24_02_16896_42496.png,train/lbl/Guangdong_116_24_02_16896_42496.png
+train,train/img/Guangdong_116_24_02_13312_46080.png,train/lbl/Guangdong_116_24_02_13312_46080.png
+train,train/img/Guangdong_116_24_02_11264_15360.png,train/lbl/Guangdong_116_24_02_11264_15360.png
+train,train/img/Guangdong_116_24_02_7168_14336.png,train/lbl/Guangdong_116_24_02_7168_14336.png
+train,train/img/Guangdong_116_24_02_28672_19456.png,train/lbl/Guangdong_116_24_02_28672_19456.png
+train,train/img/Guangdong_116_24_02_4608_35840.png,train/lbl/Guangdong_116_24_02_4608_35840.png
+train,train/img/Guangdong_116_24_02_15360_14336.png,train/lbl/Guangdong_116_24_02_15360_14336.png
+train,train/img/Guangdong_116_24_02_8704_4608.png,train/lbl/Guangdong_116_24_02_8704_4608.png
+train,train/img/Guangdong_116_24_02_19456_25600.png,train/lbl/Guangdong_116_24_02_19456_25600.png
+train,train/img/Guangdong_116_24_02_28160_18944.png,train/lbl/Guangdong_116_24_02_28160_18944.png
+train,train/img/Guangdong_116_24_02_15872_33792.png,train/lbl/Guangdong_116_24_02_15872_33792.png
+train,train/img/Guangdong_116_24_02_16896_19456.png,train/lbl/Guangdong_116_24_02_16896_19456.png
+train,train/img/Guangdong_116_24_02_25600_11264.png,train/lbl/Guangdong_116_24_02_25600_11264.png
+train,train/img/Guangdong_116_24_02_15872_44544.png,train/lbl/Guangdong_116_24_02_15872_44544.png
+train,train/img/Guangdong_116_24_02_12288_18944.png,train/lbl/Guangdong_116_24_02_12288_18944.png
+train,train/img/Guangdong_116_24_02_11264_6656.png,train/lbl/Guangdong_116_24_02_11264_6656.png
+train,train/img/Guangdong_116_24_02_9728_9216.png,train/lbl/Guangdong_116_24_02_9728_9216.png
+train,train/img/Guangdong_116_24_02_6656_23040.png,train/lbl/Guangdong_116_24_02_6656_23040.png
+train,train/img/Guangdong_116_24_02_1024_24576.png,train/lbl/Guangdong_116_24_02_1024_24576.png
+train,train/img/Guangdong_116_24_02_17408_10752.png,train/lbl/Guangdong_116_24_02_17408_10752.png
+train,train/img/Guangdong_116_24_02_9216_2560.png,train/lbl/Guangdong_116_24_02_9216_2560.png
+train,train/img/Guangdong_116_24_02_12288_11776.png,train/lbl/Guangdong_116_24_02_12288_11776.png
+train,train/img/Guangdong_116_24_02_19968_36352.png,train/lbl/Guangdong_116_24_02_19968_36352.png
+train,train/img/Guangdong_116_24_02_18432_14848.png,train/lbl/Guangdong_116_24_02_18432_14848.png
+train,train/img/Guangdong_116_24_02_26112_11264.png,train/lbl/Guangdong_116_24_02_26112_11264.png
+train,train/img/Guangdong_116_24_02_16384_2560.png,train/lbl/Guangdong_116_24_02_16384_2560.png
+train,train/img/Guangdong_116_24_02_10240_11264.png,train/lbl/Guangdong_116_24_02_10240_11264.png
+train,train/img/Guangdong_116_24_02_6144_36864.png,train/lbl/Guangdong_116_24_02_6144_36864.png
+train,train/img/Guangdong_116_24_02_5632_22528.png,train/lbl/Guangdong_116_24_02_5632_22528.png
+train,train/img/Guangdong_116_24_02_6144_3584.png,train/lbl/Guangdong_116_24_02_6144_3584.png
+train,train/img/Guangdong_116_24_02_18432_38912.png,train/lbl/Guangdong_116_24_02_18432_38912.png
+train,train/img/Guangdong_116_24_02_21504_39424.png,train/lbl/Guangdong_116_24_02_21504_39424.png
+train,train/img/Guangdong_116_24_02_2560_41472.png,train/lbl/Guangdong_116_24_02_2560_41472.png
+train,train/img/Guangdong_116_24_02_10240_38400.png,train/lbl/Guangdong_116_24_02_10240_38400.png
+train,train/img/Guangdong_116_24_02_12800_34816.png,train/lbl/Guangdong_116_24_02_12800_34816.png
+train,train/img/Guangdong_116_24_02_14848_20480.png,train/lbl/Guangdong_116_24_02_14848_20480.png
+train,train/img/Guangdong_116_24_02_6656_4096.png,train/lbl/Guangdong_116_24_02_6656_4096.png
+train,train/img/Guangdong_116_24_02_27648_25088.png,train/lbl/Guangdong_116_24_02_27648_25088.png
+train,train/img/Guangdong_116_24_02_4608_35328.png,train/lbl/Guangdong_116_24_02_4608_35328.png
+train,train/img/Guangdong_116_24_02_7680_31232.png,train/lbl/Guangdong_116_24_02_7680_31232.png
+train,train/img/Guangdong_116_24_02_12288_34816.png,train/lbl/Guangdong_116_24_02_12288_34816.png
+train,train/img/Guangdong_116_24_02_24576_43520.png,train/lbl/Guangdong_116_24_02_24576_43520.png
+train,train/img/Guangdong_116_24_02_1536_37888.png,train/lbl/Guangdong_116_24_02_1536_37888.png
+train,train/img/Guangdong_116_24_02_24064_46080.png,train/lbl/Guangdong_116_24_02_24064_46080.png
+train,train/img/Guangdong_116_24_02_25600_16896.png,train/lbl/Guangdong_116_24_02_25600_16896.png
+train,train/img/Guangdong_116_24_02_22528_40448.png,train/lbl/Guangdong_116_24_02_22528_40448.png
+train,train/img/Guangdong_116_24_02_4096_9728.png,train/lbl/Guangdong_116_24_02_4096_9728.png
+train,train/img/Guangdong_116_24_02_0_44032.png,train/lbl/Guangdong_116_24_02_0_44032.png
+train,train/img/Guangdong_116_24_02_11776_14336.png,train/lbl/Guangdong_116_24_02_11776_14336.png
+train,train/img/Guangdong_116_24_02_16384_34304.png,train/lbl/Guangdong_116_24_02_16384_34304.png
+train,train/img/Guangdong_116_24_02_14848_34816.png,train/lbl/Guangdong_116_24_02_14848_34816.png
+train,train/img/Guangdong_116_24_02_27648_10240.png,train/lbl/Guangdong_116_24_02_27648_10240.png
+train,train/img/Guangdong_116_24_02_9728_19456.png,train/lbl/Guangdong_116_24_02_9728_19456.png
+train,train/img/Guangdong_116_24_02_13312_31744.png,train/lbl/Guangdong_116_24_02_13312_31744.png
+train,train/img/Guangdong_116_24_02_11264_32256.png,train/lbl/Guangdong_116_24_02_11264_32256.png
+train,train/img/Guangdong_116_24_02_2560_36864.png,train/lbl/Guangdong_116_24_02_2560_36864.png
+train,train/img/Guangdong_116_24_02_23552_45056.png,train/lbl/Guangdong_116_24_02_23552_45056.png
+train,train/img/Guangdong_116_24_02_12800_45568.png,train/lbl/Guangdong_116_24_02_12800_45568.png
+train,train/img/Guangdong_116_24_02_15872_29184.png,train/lbl/Guangdong_116_24_02_15872_29184.png
+train,train/img/Guangdong_116_24_02_5120_12288.png,train/lbl/Guangdong_116_24_02_5120_12288.png
+train,train/img/Guangdong_116_24_02_30208_17920.png,train/lbl/Guangdong_116_24_02_30208_17920.png
+train,train/img/Guangdong_116_24_02_30720_6656.png,train/lbl/Guangdong_116_24_02_30720_6656.png
+train,train/img/Guangdong_116_24_02_28672_1536.png,train/lbl/Guangdong_116_24_02_28672_1536.png
+train,train/img/Guangdong_116_24_02_8704_16896.png,train/lbl/Guangdong_116_24_02_8704_16896.png
+train,train/img/Guangdong_116_24_02_20992_30720.png,train/lbl/Guangdong_116_24_02_20992_30720.png
+train,train/img/Guangdong_116_24_02_17408_43008.png,train/lbl/Guangdong_116_24_02_17408_43008.png
+train,train/img/Guangdong_116_24_02_10240_6656.png,train/lbl/Guangdong_116_24_02_10240_6656.png
+train,train/img/Guangdong_116_24_02_8704_41472.png,train/lbl/Guangdong_116_24_02_8704_41472.png
+train,train/img/Guangdong_116_24_02_12800_13824.png,train/lbl/Guangdong_116_24_02_12800_13824.png
+train,train/img/Guangdong_116_24_02_4608_11264.png,train/lbl/Guangdong_116_24_02_4608_11264.png
+train,train/img/Guangdong_116_24_02_12800_31232.png,train/lbl/Guangdong_116_24_02_12800_31232.png
+train,train/img/Guangdong_116_24_02_0_42496.png,train/lbl/Guangdong_116_24_02_0_42496.png
+train,train/img/Guangdong_116_24_02_20992_14848.png,train/lbl/Guangdong_116_24_02_20992_14848.png
+train,train/img/Guangdong_116_24_02_1024_23552.png,train/lbl/Guangdong_116_24_02_1024_23552.png
+train,train/img/Guangdong_116_24_02_13312_33280.png,train/lbl/Guangdong_116_24_02_13312_33280.png
+train,train/img/Guangdong_116_24_02_7168_21504.png,train/lbl/Guangdong_116_24_02_7168_21504.png
+train,train/img/Guangdong_116_24_02_20992_26112.png,train/lbl/Guangdong_116_24_02_20992_26112.png
+train,train/img/Guangdong_116_24_02_28160_24576.png,train/lbl/Guangdong_116_24_02_28160_24576.png
+train,train/img/Guangdong_116_24_02_30720_18432.png,train/lbl/Guangdong_116_24_02_30720_18432.png
+train,train/img/Guangdong_116_24_02_20480_19968.png,train/lbl/Guangdong_116_24_02_20480_19968.png
+train,train/img/Guangdong_116_24_02_1536_23552.png,train/lbl/Guangdong_116_24_02_1536_23552.png
+train,train/img/Guangdong_116_24_02_30720_14336.png,train/lbl/Guangdong_116_24_02_30720_14336.png
+train,train/img/Guangdong_116_24_02_27136_26112.png,train/lbl/Guangdong_116_24_02_27136_26112.png
+train,train/img/Guangdong_116_24_02_14336_4096.png,train/lbl/Guangdong_116_24_02_14336_4096.png
+train,train/img/Guangdong_116_24_02_10240_18944.png,train/lbl/Guangdong_116_24_02_10240_18944.png
+train,train/img/Guangdong_116_24_02_8704_33792.png,train/lbl/Guangdong_116_24_02_8704_33792.png
+train,train/img/Guangdong_116_24_02_19456_15360.png,train/lbl/Guangdong_116_24_02_19456_15360.png
+train,train/img/Guangdong_116_24_02_9728_12288.png,train/lbl/Guangdong_116_24_02_9728_12288.png
+train,train/img/Guangdong_116_24_02_17408_27648.png,train/lbl/Guangdong_116_24_02_17408_27648.png
+train,train/img/Guangdong_116_24_02_14336_46080.png,train/lbl/Guangdong_116_24_02_14336_46080.png
+train,train/img/Guangdong_116_24_02_10240_37888.png,train/lbl/Guangdong_116_24_02_10240_37888.png
+train,train/img/Guangdong_116_24_02_25600_31232.png,train/lbl/Guangdong_116_24_02_25600_31232.png
+train,train/img/Guangdong_116_24_02_9728_22016.png,train/lbl/Guangdong_116_24_02_9728_22016.png
+train,train/img/Guangdong_116_24_02_17408_44544.png,train/lbl/Guangdong_116_24_02_17408_44544.png
+train,train/img/Guangdong_116_24_02_19968_32768.png,train/lbl/Guangdong_116_24_02_19968_32768.png
+train,train/img/Guangdong_116_24_02_9728_8704.png,train/lbl/Guangdong_116_24_02_9728_8704.png
+train,train/img/Guangdong_116_24_02_26112_13824.png,train/lbl/Guangdong_116_24_02_26112_13824.png
+train,train/img/Guangdong_116_24_02_9216_15360.png,train/lbl/Guangdong_116_24_02_9216_15360.png
+train,train/img/Guangdong_116_24_02_9728_39936.png,train/lbl/Guangdong_116_24_02_9728_39936.png
+train,train/img/Guangdong_116_24_02_6144_11776.png,train/lbl/Guangdong_116_24_02_6144_11776.png
+train,train/img/Guangdong_116_24_02_13312_41984.png,train/lbl/Guangdong_116_24_02_13312_41984.png
+train,train/img/Guangdong_116_24_02_7680_15360.png,train/lbl/Guangdong_116_24_02_7680_15360.png
+train,train/img/Guangdong_116_24_02_7680_38912.png,train/lbl/Guangdong_116_24_02_7680_38912.png
+train,train/img/Guangdong_116_24_02_2048_4096.png,train/lbl/Guangdong_116_24_02_2048_4096.png
+train,train/img/Guangdong_116_24_02_9728_31232.png,train/lbl/Guangdong_116_24_02_9728_31232.png
+train,train/img/Guangdong_116_24_02_7168_10752.png,train/lbl/Guangdong_116_24_02_7168_10752.png
+train,train/img/Guangdong_116_24_02_23040_19968.png,train/lbl/Guangdong_116_24_02_23040_19968.png
+train,train/img/Guangdong_116_24_02_12800_16384.png,train/lbl/Guangdong_116_24_02_12800_16384.png
+train,train/img/Guangdong_116_24_02_2560_5632.png,train/lbl/Guangdong_116_24_02_2560_5632.png
+train,train/img/Guangdong_116_24_02_8704_12288.png,train/lbl/Guangdong_116_24_02_8704_12288.png
+train,train/img/Guangdong_116_24_02_12800_17408.png,train/lbl/Guangdong_116_24_02_12800_17408.png
+train,train/img/Guangdong_116_24_02_26624_6656.png,train/lbl/Guangdong_116_24_02_26624_6656.png
+train,train/img/Guangdong_116_24_02_29184_18432.png,train/lbl/Guangdong_116_24_02_29184_18432.png
+train,train/img/Guangdong_116_24_02_12288_32256.png,train/lbl/Guangdong_116_24_02_12288_32256.png
+train,train/img/Guangdong_116_24_02_28160_25088.png,train/lbl/Guangdong_116_24_02_28160_25088.png
+train,train/img/Guangdong_116_24_02_28672_512.png,train/lbl/Guangdong_116_24_02_28672_512.png
+train,train/img/Guangdong_116_24_02_7680_13824.png,train/lbl/Guangdong_116_24_02_7680_13824.png
+train,train/img/Guangdong_116_24_02_11264_24064.png,train/lbl/Guangdong_116_24_02_11264_24064.png
+train,train/img/Guangdong_116_24_02_14336_40960.png,train/lbl/Guangdong_116_24_02_14336_40960.png
+train,train/img/Guangdong_116_24_02_28672_16896.png,train/lbl/Guangdong_116_24_02_28672_16896.png
+train,train/img/Guangdong_116_24_02_11264_15872.png,train/lbl/Guangdong_116_24_02_11264_15872.png
+train,train/img/Guangdong_116_24_02_18944_20992.png,train/lbl/Guangdong_116_24_02_18944_20992.png
+train,train/img/Guangdong_116_24_02_18944_18944.png,train/lbl/Guangdong_116_24_02_18944_18944.png
+train,train/img/Guangdong_116_24_02_4608_22528.png,train/lbl/Guangdong_116_24_02_4608_22528.png
+train,train/img/Guangdong_116_24_02_23040_41984.png,train/lbl/Guangdong_116_24_02_23040_41984.png
+train,train/img/Guangdong_116_24_02_512_39936.png,train/lbl/Guangdong_116_24_02_512_39936.png
+train,train/img/Guangdong_116_24_02_25600_46080.png,train/lbl/Guangdong_116_24_02_25600_46080.png
+train,train/img/Guangdong_116_24_02_11264_40448.png,train/lbl/Guangdong_116_24_02_11264_40448.png
+train,train/img/Guangdong_116_24_02_1024_34816.png,train/lbl/Guangdong_116_24_02_1024_34816.png
+train,train/img/Guangdong_116_24_02_12288_31744.png,train/lbl/Guangdong_116_24_02_12288_31744.png
+train,train/img/Guangdong_116_24_02_18432_20992.png,train/lbl/Guangdong_116_24_02_18432_20992.png
+train,train/img/Guangdong_116_24_02_9728_4096.png,train/lbl/Guangdong_116_24_02_9728_4096.png
+train,train/img/Guangdong_116_24_02_13824_34304.png,train/lbl/Guangdong_116_24_02_13824_34304.png
+train,train/img/Guangdong_116_24_02_25600_11776.png,train/lbl/Guangdong_116_24_02_25600_11776.png
+train,train/img/Guangdong_116_24_02_7168_3584.png,train/lbl/Guangdong_116_24_02_7168_3584.png
+train,train/img/Guangdong_116_24_02_5120_22528.png,train/lbl/Guangdong_116_24_02_5120_22528.png
+train,train/img/Guangdong_116_24_02_0_28672.png,train/lbl/Guangdong_116_24_02_0_28672.png
+train,train/img/Guangdong_116_24_02_6144_34304.png,train/lbl/Guangdong_116_24_02_6144_34304.png
+train,train/img/Guangdong_116_24_02_10240_37376.png,train/lbl/Guangdong_116_24_02_10240_37376.png
+train,train/img/Guangdong_116_24_02_19456_41984.png,train/lbl/Guangdong_116_24_02_19456_41984.png
+train,train/img/Guangdong_116_24_02_25088_44544.png,train/lbl/Guangdong_116_24_02_25088_44544.png
+train,train/img/Guangdong_116_24_02_14848_33792.png,train/lbl/Guangdong_116_24_02_14848_33792.png
+train,train/img/Guangdong_116_24_02_15872_33280.png,train/lbl/Guangdong_116_24_02_15872_33280.png
+train,train/img/Guangdong_116_24_02_4608_1536.png,train/lbl/Guangdong_116_24_02_4608_1536.png
+train,train/img/Guangdong_116_24_02_22528_44032.png,train/lbl/Guangdong_116_24_02_22528_44032.png
+train,train/img/Guangdong_116_24_02_24064_45056.png,train/lbl/Guangdong_116_24_02_24064_45056.png
+train,train/img/Guangdong_116_24_02_9216_17920.png,train/lbl/Guangdong_116_24_02_9216_17920.png
+train,train/img/Guangdong_116_24_02_30720_17920.png,train/lbl/Guangdong_116_24_02_30720_17920.png
+train,train/img/Guangdong_116_24_02_15360_10752.png,train/lbl/Guangdong_116_24_02_15360_10752.png
+train,train/img/Guangdong_116_24_02_23552_8704.png,train/lbl/Guangdong_116_24_02_23552_8704.png
+train,train/img/Guangdong_116_24_02_15872_20480.png,train/lbl/Guangdong_116_24_02_15872_20480.png
+train,train/img/Guangdong_116_24_02_18944_10752.png,train/lbl/Guangdong_116_24_02_18944_10752.png
+train,train/img/Guangdong_116_24_02_12288_31232.png,train/lbl/Guangdong_116_24_02_12288_31232.png
+train,train/img/Guangdong_116_24_02_8704_3072.png,train/lbl/Guangdong_116_24_02_8704_3072.png
+train,train/img/Guangdong_116_24_02_24576_45568.png,train/lbl/Guangdong_116_24_02_24576_45568.png
+train,train/img/Guangdong_116_24_02_8192_6656.png,train/lbl/Guangdong_116_24_02_8192_6656.png
+train,train/img/Guangdong_116_24_02_22016_29184.png,train/lbl/Guangdong_116_24_02_22016_29184.png
+train,train/img/Guangdong_116_24_02_5632_23040.png,train/lbl/Guangdong_116_24_02_5632_23040.png
+train,train/img/Guangdong_116_24_02_20480_32768.png,train/lbl/Guangdong_116_24_02_20480_32768.png
+train,train/img/Guangdong_116_24_02_27136_18432.png,train/lbl/Guangdong_116_24_02_27136_18432.png
+train,train/img/Guangdong_116_24_02_12288_17920.png,train/lbl/Guangdong_116_24_02_12288_17920.png
+train,train/img/Guangdong_116_24_02_12288_16896.png,train/lbl/Guangdong_116_24_02_12288_16896.png
+train,train/img/Guangdong_116_24_02_30720_19968.png,train/lbl/Guangdong_116_24_02_30720_19968.png
+train,train/img/Guangdong_116_24_02_9216_35840.png,train/lbl/Guangdong_116_24_02_9216_35840.png
+train,train/img/Guangdong_116_24_02_4096_3072.png,train/lbl/Guangdong_116_24_02_4096_3072.png
+train,train/img/Guangdong_116_24_02_8192_3584.png,train/lbl/Guangdong_116_24_02_8192_3584.png
+train,train/img/Guangdong_116_24_02_25600_12288.png,train/lbl/Guangdong_116_24_02_25600_12288.png
+train,train/img/Guangdong_116_24_02_29184_3584.png,train/lbl/Guangdong_116_24_02_29184_3584.png
+train,train/img/Guangdong_116_24_02_16896_41472.png,train/lbl/Guangdong_116_24_02_16896_41472.png
+train,train/img/Guangdong_116_24_02_19968_15872.png,train/lbl/Guangdong_116_24_02_19968_15872.png
+train,train/img/Guangdong_116_24_02_16384_37888.png,train/lbl/Guangdong_116_24_02_16384_37888.png
+train,train/img/Guangdong_116_24_02_13312_26624.png,train/lbl/Guangdong_116_24_02_13312_26624.png
+train,train/img/Guangdong_116_24_02_11264_512.png,train/lbl/Guangdong_116_24_02_11264_512.png
+train,train/img/Guangdong_116_24_02_7680_14848.png,train/lbl/Guangdong_116_24_02_7680_14848.png
+train,train/img/Guangdong_116_24_02_23552_6656.png,train/lbl/Guangdong_116_24_02_23552_6656.png
+train,train/img/Guangdong_116_24_02_12288_14336.png,train/lbl/Guangdong_116_24_02_12288_14336.png
+train,train/img/Guangdong_116_24_02_28672_15360.png,train/lbl/Guangdong_116_24_02_28672_15360.png
+train,train/img/Guangdong_116_24_02_9728_16384.png,train/lbl/Guangdong_116_24_02_9728_16384.png
+train,train/img/Guangdong_116_24_02_13824_14336.png,train/lbl/Guangdong_116_24_02_13824_14336.png
+train,train/img/Guangdong_116_24_02_23552_7680.png,train/lbl/Guangdong_116_24_02_23552_7680.png
+train,train/img/Guangdong_116_24_02_15360_36352.png,train/lbl/Guangdong_116_24_02_15360_36352.png
+train,train/img/Guangdong_116_24_02_1536_41984.png,train/lbl/Guangdong_116_24_02_1536_41984.png
+train,train/img/Guangdong_116_24_02_7168_11264.png,train/lbl/Guangdong_116_24_02_7168_11264.png
+train,train/img/Guangdong_116_24_02_18432_18432.png,train/lbl/Guangdong_116_24_02_18432_18432.png
+train,train/img/Guangdong_116_24_02_11264_45056.png,train/lbl/Guangdong_116_24_02_11264_45056.png
+train,train/img/Guangdong_116_24_02_13312_17408.png,train/lbl/Guangdong_116_24_02_13312_17408.png
+train,train/img/Guangdong_116_24_02_13824_19968.png,train/lbl/Guangdong_116_24_02_13824_19968.png
+train,train/img/Guangdong_116_24_02_19456_19968.png,train/lbl/Guangdong_116_24_02_19456_19968.png
+train,train/img/Guangdong_116_24_02_14848_20992.png,train/lbl/Guangdong_116_24_02_14848_20992.png
+train,train/img/Guangdong_116_24_02_18944_11264.png,train/lbl/Guangdong_116_24_02_18944_11264.png
+train,train/img/Guangdong_116_24_02_512_27648.png,train/lbl/Guangdong_116_24_02_512_27648.png
+train,train/img/Guangdong_116_24_02_5120_28160.png,train/lbl/Guangdong_116_24_02_5120_28160.png
+train,train/img/Guangdong_116_24_02_8704_36352.png,train/lbl/Guangdong_116_24_02_8704_36352.png
+train,train/img/Guangdong_116_24_02_5120_35840.png,train/lbl/Guangdong_116_24_02_5120_35840.png
+train,train/img/Guangdong_116_24_02_8192_5120.png,train/lbl/Guangdong_116_24_02_8192_5120.png
+train,train/img/Guangdong_116_24_02_11776_15360.png,train/lbl/Guangdong_116_24_02_11776_15360.png
+train,train/img/Guangdong_116_24_02_24576_43008.png,train/lbl/Guangdong_116_24_02_24576_43008.png
+train,train/img/Guangdong_116_24_02_18432_20480.png,train/lbl/Guangdong_116_24_02_18432_20480.png
+train,train/img/Guangdong_116_24_02_512_44032.png,train/lbl/Guangdong_116_24_02_512_44032.png
+train,train/img/Guangdong_116_24_02_5120_39936.png,train/lbl/Guangdong_116_24_02_5120_39936.png
+train,train/img/Guangdong_116_24_02_27648_9216.png,train/lbl/Guangdong_116_24_02_27648_9216.png
+train,train/img/Guangdong_116_24_02_9216_1024.png,train/lbl/Guangdong_116_24_02_9216_1024.png
+train,train/img/Guangdong_116_24_02_14336_20992.png,train/lbl/Guangdong_116_24_02_14336_20992.png
+train,train/img/Guangdong_116_24_02_24576_46080.png,train/lbl/Guangdong_116_24_02_24576_46080.png
+train,train/img/Guangdong_116_24_02_9216_13312.png,train/lbl/Guangdong_116_24_02_9216_13312.png
+train,train/img/Guangdong_116_24_02_4608_29184.png,train/lbl/Guangdong_116_24_02_4608_29184.png
+train,train/img/Guangdong_116_24_02_6144_29184.png,train/lbl/Guangdong_116_24_02_6144_29184.png
+train,train/img/Guangdong_116_24_02_9216_15872.png,train/lbl/Guangdong_116_24_02_9216_15872.png
+train,train/img/Guangdong_116_24_02_24064_45568.png,train/lbl/Guangdong_116_24_02_24064_45568.png
+train,train/img/Guangdong_116_24_02_7168_16384.png,train/lbl/Guangdong_116_24_02_7168_16384.png
+train,train/img/Guangdong_116_24_02_5120_20992.png,train/lbl/Guangdong_116_24_02_5120_20992.png
+train,train/img/Guangdong_116_24_02_17920_38400.png,train/lbl/Guangdong_116_24_02_17920_38400.png
+train,train/img/Guangdong_116_24_02_9728_34304.png,train/lbl/Guangdong_116_24_02_9728_34304.png
+train,train/img/Guangdong_116_24_02_3584_9728.png,train/lbl/Guangdong_116_24_02_3584_9728.png
+train,train/img/Guangdong_116_24_02_20992_12288.png,train/lbl/Guangdong_116_24_02_20992_12288.png
+train,train/img/Guangdong_116_24_02_15360_18432.png,train/lbl/Guangdong_116_24_02_15360_18432.png
+train,train/img/Guangdong_116_24_02_6656_15360.png,train/lbl/Guangdong_116_24_02_6656_15360.png
+train,train/img/Guangdong_116_24_02_19456_21504.png,train/lbl/Guangdong_116_24_02_19456_21504.png
+train,train/img/Guangdong_116_24_02_2048_27136.png,train/lbl/Guangdong_116_24_02_2048_27136.png
+train,train/img/Guangdong_116_24_02_4608_43520.png,train/lbl/Guangdong_116_24_02_4608_43520.png
+train,train/img/Guangdong_116_24_02_11264_2560.png,train/lbl/Guangdong_116_24_02_11264_2560.png
+train,train/img/Guangdong_116_24_02_26112_26624.png,train/lbl/Guangdong_116_24_02_26112_26624.png
+train,train/img/Guangdong_116_24_02_14848_10240.png,train/lbl/Guangdong_116_24_02_14848_10240.png
+train,train/img/Guangdong_116_24_02_7680_6656.png,train/lbl/Guangdong_116_24_02_7680_6656.png
+train,train/img/Guangdong_116_24_02_23552_46080.png,train/lbl/Guangdong_116_24_02_23552_46080.png
+train,train/img/Guangdong_116_24_02_25600_45568.png,train/lbl/Guangdong_116_24_02_25600_45568.png
+train,train/img/Guangdong_116_24_02_17408_44032.png,train/lbl/Guangdong_116_24_02_17408_44032.png
+train,train/img/Guangdong_116_24_02_4608_36352.png,train/lbl/Guangdong_116_24_02_4608_36352.png
+train,train/img/Guangdong_116_24_02_25600_22016.png,train/lbl/Guangdong_116_24_02_25600_22016.png
+train,train/img/Guangdong_116_24_02_7168_33280.png,train/lbl/Guangdong_116_24_02_7168_33280.png
+train,train/img/Guangdong_116_24_02_14848_13312.png,train/lbl/Guangdong_116_24_02_14848_13312.png
+train,train/img/Guangdong_116_24_02_4608_21504.png,train/lbl/Guangdong_116_24_02_4608_21504.png
+train,train/img/Guangdong_116_24_02_5632_11776.png,train/lbl/Guangdong_116_24_02_5632_11776.png
+train,train/img/Guangdong_116_24_02_2560_38912.png,train/lbl/Guangdong_116_24_02_2560_38912.png
+train,train/img/Guangdong_116_24_02_16384_18944.png,train/lbl/Guangdong_116_24_02_16384_18944.png
+train,train/img/Guangdong_116_24_02_25088_27136.png,train/lbl/Guangdong_116_24_02_25088_27136.png
+train,train/img/Guangdong_116_24_02_18432_41472.png,train/lbl/Guangdong_116_24_02_18432_41472.png
+train,train/img/Guangdong_116_24_02_8704_17920.png,train/lbl/Guangdong_116_24_02_8704_17920.png
+train,train/img/Guangdong_116_24_02_27136_14848.png,train/lbl/Guangdong_116_24_02_27136_14848.png
+train,train/img/Guangdong_116_24_02_17408_18944.png,train/lbl/Guangdong_116_24_02_17408_18944.png
+train,train/img/Guangdong_116_24_02_14848_42496.png,train/lbl/Guangdong_116_24_02_14848_42496.png
+train,train/img/Guangdong_116_24_02_28160_23040.png,train/lbl/Guangdong_116_24_02_28160_23040.png
+train,train/img/Guangdong_116_24_02_24064_8704.png,train/lbl/Guangdong_116_24_02_24064_8704.png
+train,train/img/Guangdong_116_24_02_24576_22528.png,train/lbl/Guangdong_116_24_02_24576_22528.png
+train,train/img/Guangdong_116_24_02_1536_23040.png,train/lbl/Guangdong_116_24_02_1536_23040.png
+train,train/img/Guangdong_116_24_02_17920_13312.png,train/lbl/Guangdong_116_24_02_17920_13312.png
+train,train/img/Guangdong_116_24_02_17920_28160.png,train/lbl/Guangdong_116_24_02_17920_28160.png
+train,train/img/Guangdong_116_24_02_14336_34816.png,train/lbl/Guangdong_116_24_02_14336_34816.png
+train,train/img/Guangdong_116_24_02_9728_14336.png,train/lbl/Guangdong_116_24_02_9728_14336.png
+train,train/img/Guangdong_116_24_02_6144_43008.png,train/lbl/Guangdong_116_24_02_6144_43008.png
+train,train/img/Guangdong_116_24_02_19968_37376.png,train/lbl/Guangdong_116_24_02_19968_37376.png
+train,train/img/Guangdong_116_24_02_16896_3584.png,train/lbl/Guangdong_116_24_02_16896_3584.png
+train,train/img/Guangdong_116_24_02_2048_41984.png,train/lbl/Guangdong_116_24_02_2048_41984.png
+train,train/img/Guangdong_116_24_02_24576_44544.png,train/lbl/Guangdong_116_24_02_24576_44544.png
+train,train/img/Guangdong_116_24_02_9728_6144.png,train/lbl/Guangdong_116_24_02_9728_6144.png
+train,train/img/Guangdong_116_24_02_3072_39424.png,train/lbl/Guangdong_116_24_02_3072_39424.png
+train,train/img/Guangdong_116_24_02_9216_3072.png,train/lbl/Guangdong_116_24_02_9216_3072.png
+train,train/img/Guangdong_116_24_02_8704_3584.png,train/lbl/Guangdong_116_24_02_8704_3584.png
+train,train/img/Guangdong_116_24_02_24064_23040.png,train/lbl/Guangdong_116_24_02_24064_23040.png
+train,train/img/Guangdong_116_24_02_7680_15872.png,train/lbl/Guangdong_116_24_02_7680_15872.png
+train,train/img/Guangdong_116_24_02_8192_6144.png,train/lbl/Guangdong_116_24_02_8192_6144.png
+train,train/img/Guangdong_116_24_02_25088_12800.png,train/lbl/Guangdong_116_24_02_25088_12800.png
+train,train/img/Guangdong_116_24_02_7168_5120.png,train/lbl/Guangdong_116_24_02_7168_5120.png
+train,train/img/Guangdong_116_24_02_22016_37376.png,train/lbl/Guangdong_116_24_02_22016_37376.png
+train,train/img/Guangdong_116_24_02_2560_6144.png,train/lbl/Guangdong_116_24_02_2560_6144.png
+train,train/img/Guangdong_116_24_02_23040_18432.png,train/lbl/Guangdong_116_24_02_23040_18432.png
+train,train/img/Guangdong_116_24_02_3072_34304.png,train/lbl/Guangdong_116_24_02_3072_34304.png
+train,train/img/Guangdong_116_24_02_10752_31232.png,train/lbl/Guangdong_116_24_02_10752_31232.png
+train,train/img/Guangdong_116_24_02_14848_19456.png,train/lbl/Guangdong_116_24_02_14848_19456.png
+train,train/img/Guangdong_116_24_02_26624_14336.png,train/lbl/Guangdong_116_24_02_26624_14336.png
+train,train/img/Guangdong_116_24_02_8192_12288.png,train/lbl/Guangdong_116_24_02_8192_12288.png
+train,train/img/Guangdong_116_24_02_12800_14848.png,train/lbl/Guangdong_116_24_02_12800_14848.png
+train,train/img/Guangdong_116_24_02_21504_14336.png,train/lbl/Guangdong_116_24_02_21504_14336.png
+train,train/img/Guangdong_116_24_02_10240_36352.png,train/lbl/Guangdong_116_24_02_10240_36352.png
+train,train/img/Guangdong_116_24_02_22016_10240.png,train/lbl/Guangdong_116_24_02_22016_10240.png
+train,train/img/Guangdong_116_24_02_12800_3072.png,train/lbl/Guangdong_116_24_02_12800_3072.png
+train,train/img/Guangdong_116_24_02_25088_46080.png,train/lbl/Guangdong_116_24_02_25088_46080.png
+train,train/img/Guangdong_116_24_02_8192_8704.png,train/lbl/Guangdong_116_24_02_8192_8704.png
+train,train/img/Guangdong_116_24_02_7680_23040.png,train/lbl/Guangdong_116_24_02_7680_23040.png
+train,train/img/Guangdong_116_24_02_7168_5632.png,train/lbl/Guangdong_116_24_02_7168_5632.png
+train,train/img/Guangdong_116_24_02_20480_26624.png,train/lbl/Guangdong_116_24_02_20480_26624.png
+train,train/img/Guangdong_116_24_02_27648_25600.png,train/lbl/Guangdong_116_24_02_27648_25600.png
+train,train/img/Guangdong_116_24_02_11264_11264.png,train/lbl/Guangdong_116_24_02_11264_11264.png
+train,train/img/Guangdong_116_24_02_22528_10752.png,train/lbl/Guangdong_116_24_02_22528_10752.png
+train,train/img/Guangdong_116_24_02_14848_18432.png,train/lbl/Guangdong_116_24_02_14848_18432.png
+train,train/img/Guangdong_116_24_02_28160_20480.png,train/lbl/Guangdong_116_24_02_28160_20480.png
+train,train/img/Guangdong_116_24_02_5632_20992.png,train/lbl/Guangdong_116_24_02_5632_20992.png
+train,train/img/Guangdong_116_24_02_22528_7680.png,train/lbl/Guangdong_116_24_02_22528_7680.png
+train,train/img/Guangdong_116_24_02_26112_19968.png,train/lbl/Guangdong_116_24_02_26112_19968.png
+train,train/img/Guangdong_116_24_02_19968_13824.png,train/lbl/Guangdong_116_24_02_19968_13824.png
+train,train/img/Guangdong_116_24_02_6656_10752.png,train/lbl/Guangdong_116_24_02_6656_10752.png
+train,train/img/Guangdong_116_24_02_22016_33792.png,train/lbl/Guangdong_116_24_02_22016_33792.png
+train,train/img/Guangdong_116_24_02_512_42496.png,train/lbl/Guangdong_116_24_02_512_42496.png
+train,train/img/Guangdong_116_24_02_8192_16896.png,train/lbl/Guangdong_116_24_02_8192_16896.png
+train,train/img/Guangdong_116_24_02_13824_27136.png,train/lbl/Guangdong_116_24_02_13824_27136.png
+train,train/img/Guangdong_116_24_02_17920_43520.png,train/lbl/Guangdong_116_24_02_17920_43520.png
+train,train/img/Guangdong_116_24_02_3072_22528.png,train/lbl/Guangdong_116_24_02_3072_22528.png
+train,train/img/Guangdong_116_24_02_5632_38400.png,train/lbl/Guangdong_116_24_02_5632_38400.png
+train,train/img/Guangdong_116_24_02_18432_13824.png,train/lbl/Guangdong_116_24_02_18432_13824.png
+train,train/img/Guangdong_116_24_02_29184_11264.png,train/lbl/Guangdong_116_24_02_29184_11264.png
+train,train/img/Guangdong_116_24_02_7680_12288.png,train/lbl/Guangdong_116_24_02_7680_12288.png
+train,train/img/Guangdong_116_24_02_14336_19456.png,train/lbl/Guangdong_116_24_02_14336_19456.png
+train,train/img/Guangdong_116_24_02_0_26624.png,train/lbl/Guangdong_116_24_02_0_26624.png
+train,train/img/Guangdong_116_24_02_29184_20992.png,train/lbl/Guangdong_116_24_02_29184_20992.png
+train,train/img/Guangdong_116_24_02_24576_5120.png,train/lbl/Guangdong_116_24_02_24576_5120.png
+train,train/img/Guangdong_116_24_02_8704_17408.png,train/lbl/Guangdong_116_24_02_8704_17408.png
+train,train/img/Guangdong_116_24_02_24064_10240.png,train/lbl/Guangdong_116_24_02_24064_10240.png
+train,train/img/Guangdong_116_24_02_28160_16384.png,train/lbl/Guangdong_116_24_02_28160_16384.png
+train,train/img/Guangdong_116_24_02_22016_17408.png,train/lbl/Guangdong_116_24_02_22016_17408.png
+train,train/img/Guangdong_116_24_02_27648_17920.png,train/lbl/Guangdong_116_24_02_27648_17920.png
+train,train/img/Guangdong_116_24_02_9216_14336.png,train/lbl/Guangdong_116_24_02_9216_14336.png
+train,train/img/Guangdong_116_24_02_26112_10240.png,train/lbl/Guangdong_116_24_02_26112_10240.png
+train,train/img/Guangdong_116_24_02_11264_12800.png,train/lbl/Guangdong_116_24_02_11264_12800.png
+train,train/img/Guangdong_116_24_02_3584_36864.png,train/lbl/Guangdong_116_24_02_3584_36864.png
+train,train/img/Guangdong_116_24_02_27648_20480.png,train/lbl/Guangdong_116_24_02_27648_20480.png
+train,train/img/Guangdong_116_24_02_22528_6144.png,train/lbl/Guangdong_116_24_02_22528_6144.png
+train,train/img/Guangdong_116_24_02_18432_27648.png,train/lbl/Guangdong_116_24_02_18432_27648.png
+train,train/img/Guangdong_116_24_02_2048_39424.png,train/lbl/Guangdong_116_24_02_2048_39424.png
+train,train/img/Guangdong_116_24_02_10240_9728.png,train/lbl/Guangdong_116_24_02_10240_9728.png
+train,train/img/Guangdong_116_24_02_10240_32768.png,train/lbl/Guangdong_116_24_02_10240_32768.png
+train,train/img/Guangdong_116_24_02_7168_6144.png,train/lbl/Guangdong_116_24_02_7168_6144.png
+train,train/img/Guangdong_116_24_02_30208_11776.png,train/lbl/Guangdong_116_24_02_30208_11776.png
+train,train/img/Guangdong_116_24_02_5120_32768.png,train/lbl/Guangdong_116_24_02_5120_32768.png
+train,train/img/Guangdong_116_24_02_13824_17920.png,train/lbl/Guangdong_116_24_02_13824_17920.png
+train,train/img/Guangdong_116_24_02_11776_27648.png,train/lbl/Guangdong_116_24_02_11776_27648.png
+train,train/img/Guangdong_116_24_02_10240_19456.png,train/lbl/Guangdong_116_24_02_10240_19456.png
+train,train/img/Guangdong_116_24_02_8192_21504.png,train/lbl/Guangdong_116_24_02_8192_21504.png
+train,train/img/Guangdong_116_24_02_14336_8192.png,train/lbl/Guangdong_116_24_02_14336_8192.png
+train,train/img/Guangdong_116_24_02_20480_36352.png,train/lbl/Guangdong_116_24_02_20480_36352.png
+train,train/img/Guangdong_116_24_02_29696_13312.png,train/lbl/Guangdong_116_24_02_29696_13312.png
+train,train/img/Guangdong_116_24_02_17920_17920.png,train/lbl/Guangdong_116_24_02_17920_17920.png
+train,train/img/Guangdong_116_24_02_1536_38400.png,train/lbl/Guangdong_116_24_02_1536_38400.png
+train,train/img/Guangdong_116_24_02_18944_14336.png,train/lbl/Guangdong_116_24_02_18944_14336.png
+train,train/img/Guangdong_116_24_02_2560_23040.png,train/lbl/Guangdong_116_24_02_2560_23040.png
+train,train/img/Guangdong_116_24_02_17920_43008.png,train/lbl/Guangdong_116_24_02_17920_43008.png
+train,train/img/Guangdong_116_24_02_23040_46080.png,train/lbl/Guangdong_116_24_02_23040_46080.png
+train,train/img/Guangdong_116_24_02_2048_37376.png,train/lbl/Guangdong_116_24_02_2048_37376.png
+train,train/img/Guangdong_116_24_02_11776_32768.png,train/lbl/Guangdong_116_24_02_11776_32768.png
+train,train/img/Guangdong_116_24_02_1024_40960.png,train/lbl/Guangdong_116_24_02_1024_40960.png
+train,train/img/Guangdong_116_24_02_19968_36864.png,train/lbl/Guangdong_116_24_02_19968_36864.png
+train,train/img/Guangdong_116_24_02_25088_24064.png,train/lbl/Guangdong_116_24_02_25088_24064.png
+train,train/img/Guangdong_116_24_02_11776_14848.png,train/lbl/Guangdong_116_24_02_11776_14848.png
+train,train/img/Guangdong_116_24_02_9728_39424.png,train/lbl/Guangdong_116_24_02_9728_39424.png
+train,train/img/Guangdong_116_24_02_20992_33280.png,train/lbl/Guangdong_116_24_02_20992_33280.png
+train,train/img/Guangdong_116_24_02_5120_28672.png,train/lbl/Guangdong_116_24_02_5120_28672.png
+train,train/img/Guangdong_116_24_02_9728_17920.png,train/lbl/Guangdong_116_24_02_9728_17920.png
+train,train/img/Guangdong_116_24_02_1024_5120.png,train/lbl/Guangdong_116_24_02_1024_5120.png
+train,train/img/Guangdong_116_24_02_4096_36352.png,train/lbl/Guangdong_116_24_02_4096_36352.png
+train,train/img/Guangdong_116_24_02_0_40448.png,train/lbl/Guangdong_116_24_02_0_40448.png
+train,train/img/Guangdong_116_24_02_12288_8704.png,train/lbl/Guangdong_116_24_02_12288_8704.png
+train,train/img/Guangdong_116_24_02_10240_39424.png,train/lbl/Guangdong_116_24_02_10240_39424.png
+train,train/img/Guangdong_116_24_02_20480_43008.png,train/lbl/Guangdong_116_24_02_20480_43008.png
+train,train/img/Guangdong_116_24_02_17920_18944.png,train/lbl/Guangdong_116_24_02_17920_18944.png
+train,train/img/Guangdong_116_24_02_13312_27136.png,train/lbl/Guangdong_116_24_02_13312_27136.png
+train,train/img/Guangdong_116_24_02_28672_25600.png,train/lbl/Guangdong_116_24_02_28672_25600.png
+train,train/img/Guangdong_116_24_02_14336_18432.png,train/lbl/Guangdong_116_24_02_14336_18432.png
+train,train/img/Guangdong_116_24_02_7168_22016.png,train/lbl/Guangdong_116_24_02_7168_22016.png
+train,train/img/Guangdong_116_24_02_30720_24064.png,train/lbl/Guangdong_116_24_02_30720_24064.png
+train,train/img/Guangdong_116_24_02_1024_25600.png,train/lbl/Guangdong_116_24_02_1024_25600.png
+train,train/img/Guangdong_116_24_02_6144_20992.png,train/lbl/Guangdong_116_24_02_6144_20992.png
+train,train/img/Guangdong_116_24_02_16896_13312.png,train/lbl/Guangdong_116_24_02_16896_13312.png
+train,train/img/Guangdong_116_24_02_28160_39936.png,train/lbl/Guangdong_116_24_02_28160_39936.png
+train,train/img/Guangdong_116_24_02_27136_37376.png,train/lbl/Guangdong_116_24_02_27136_37376.png
+train,train/img/Guangdong_116_24_02_27648_17408.png,train/lbl/Guangdong_116_24_02_27648_17408.png
+train,train/img/Guangdong_116_24_02_1536_43008.png,train/lbl/Guangdong_116_24_02_1536_43008.png
+train,train/img/Guangdong_116_24_02_26624_20480.png,train/lbl/Guangdong_116_24_02_26624_20480.png
+train,train/img/Guangdong_116_24_02_14848_32256.png,train/lbl/Guangdong_116_24_02_14848_32256.png
+train,train/img/Guangdong_116_24_02_27648_18944.png,train/lbl/Guangdong_116_24_02_27648_18944.png
+train,train/img/Guangdong_116_24_02_19968_14336.png,train/lbl/Guangdong_116_24_02_19968_14336.png
+train,train/img/Guangdong_116_24_02_19456_46080.png,train/lbl/Guangdong_116_24_02_19456_46080.png
+train,train/img/Guangdong_116_24_02_15360_19968.png,train/lbl/Guangdong_116_24_02_15360_19968.png
+train,train/img/Guangdong_116_24_02_4608_11776.png,train/lbl/Guangdong_116_24_02_4608_11776.png
+train,train/img/Guangdong_116_24_02_5632_20480.png,train/lbl/Guangdong_116_24_02_5632_20480.png
+train,train/img/Guangdong_116_24_02_15360_19456.png,train/lbl/Guangdong_116_24_02_15360_19456.png
+train,train/img/Guangdong_116_24_02_9728_12800.png,train/lbl/Guangdong_116_24_02_9728_12800.png
+train,train/img/Guangdong_116_24_02_13824_18432.png,train/lbl/Guangdong_116_24_02_13824_18432.png
+train,train/img/Guangdong_116_24_02_12800_16896.png,train/lbl/Guangdong_116_24_02_12800_16896.png
+train,train/img/Guangdong_116_24_02_22016_36352.png,train/lbl/Guangdong_116_24_02_22016_36352.png
+train,train/img/Guangdong_116_24_02_27648_21504.png,train/lbl/Guangdong_116_24_02_27648_21504.png
+train,train/img/Guangdong_116_24_02_18432_19968.png,train/lbl/Guangdong_116_24_02_18432_19968.png
+train,train/img/Guangdong_116_24_02_26624_21504.png,train/lbl/Guangdong_116_24_02_26624_21504.png
+train,train/img/Guangdong_116_24_02_20480_11776.png,train/lbl/Guangdong_116_24_02_20480_11776.png
+train,train/img/Guangdong_116_24_02_4608_23040.png,train/lbl/Guangdong_116_24_02_4608_23040.png
+train,train/img/Guangdong_116_24_02_29184_8704.png,train/lbl/Guangdong_116_24_02_29184_8704.png
+train,train/img/Guangdong_116_24_02_11264_16896.png,train/lbl/Guangdong_116_24_02_11264_16896.png
+train,train/img/Guangdong_116_24_02_22528_25088.png,train/lbl/Guangdong_116_24_02_22528_25088.png
+train,train/img/Guangdong_116_24_02_17920_41984.png,train/lbl/Guangdong_116_24_02_17920_41984.png
+train,train/img/Guangdong_116_24_02_0_25088.png,train/lbl/Guangdong_116_24_02_0_25088.png
+train,train/img/Guangdong_116_24_02_9216_5120.png,train/lbl/Guangdong_116_24_02_9216_5120.png
+train,train/img/Guangdong_116_24_02_9728_4608.png,train/lbl/Guangdong_116_24_02_9728_4608.png
+train,train/img/Guangdong_116_24_02_22016_43008.png,train/lbl/Guangdong_116_24_02_22016_43008.png
+train,train/img/Guangdong_116_24_02_7680_11264.png,train/lbl/Guangdong_116_24_02_7680_11264.png
+train,train/img/Guangdong_116_24_02_10752_23040.png,train/lbl/Guangdong_116_24_02_10752_23040.png
+train,train/img/Guangdong_116_24_02_13824_26624.png,train/lbl/Guangdong_116_24_02_13824_26624.png
+train,train/img/Guangdong_116_24_02_10240_35328.png,train/lbl/Guangdong_116_24_02_10240_35328.png
+train,train/img/Guangdong_116_24_02_7680_32256.png,train/lbl/Guangdong_116_24_02_7680_32256.png
+train,train/img/Guangdong_116_24_02_29696_2048.png,train/lbl/Guangdong_116_24_02_29696_2048.png
+train,train/img/Guangdong_116_24_02_20992_11776.png,train/lbl/Guangdong_116_24_02_20992_11776.png
+train,train/img/Guangdong_116_24_02_18944_40448.png,train/lbl/Guangdong_116_24_02_18944_40448.png
+train,train/img/Guangdong_116_24_02_19456_45056.png,train/lbl/Guangdong_116_24_02_19456_45056.png
+train,train/img/Guangdong_116_24_02_9728_33280.png,train/lbl/Guangdong_116_24_02_9728_33280.png
+train,train/img/Guangdong_116_24_02_17408_29696.png,train/lbl/Guangdong_116_24_02_17408_29696.png
+train,train/img/Guangdong_116_24_02_10752_512.png,train/lbl/Guangdong_116_24_02_10752_512.png
+train,train/img/Guangdong_116_24_02_16896_15872.png,train/lbl/Guangdong_116_24_02_16896_15872.png
+train,train/img/Guangdong_116_24_02_6656_18432.png,train/lbl/Guangdong_116_24_02_6656_18432.png
+train,train/img/Guangdong_116_24_02_22528_17408.png,train/lbl/Guangdong_116_24_02_22528_17408.png
+train,train/img/Guangdong_116_24_02_16896_2560.png,train/lbl/Guangdong_116_24_02_16896_2560.png
+train,train/img/Guangdong_116_24_02_29696_23040.png,train/lbl/Guangdong_116_24_02_29696_23040.png
+train,train/img/Guangdong_116_24_02_9216_33792.png,train/lbl/Guangdong_116_24_02_9216_33792.png
+train,train/img/Guangdong_116_24_02_14848_18944.png,train/lbl/Guangdong_116_24_02_14848_18944.png
+train,train/img/Guangdong_116_24_02_0_39936.png,train/lbl/Guangdong_116_24_02_0_39936.png
+train,train/img/Guangdong_116_24_02_16384_11776.png,train/lbl/Guangdong_116_24_02_16384_11776.png
+train,train/img/Guangdong_116_24_02_23552_21504.png,train/lbl/Guangdong_116_24_02_23552_21504.png
+train,train/img/Guangdong_116_24_02_17920_40960.png,train/lbl/Guangdong_116_24_02_17920_40960.png
+train,train/img/Guangdong_116_24_02_12800_26624.png,train/lbl/Guangdong_116_24_02_12800_26624.png
+train,train/img/Guangdong_116_24_02_5120_35328.png,train/lbl/Guangdong_116_24_02_5120_35328.png
+train,train/img/Guangdong_116_24_02_10240_11776.png,train/lbl/Guangdong_116_24_02_10240_11776.png
+train,train/img/Guangdong_116_24_02_25088_22528.png,train/lbl/Guangdong_116_24_02_25088_22528.png
+train,train/img/Guangdong_116_24_02_5120_19968.png,train/lbl/Guangdong_116_24_02_5120_19968.png
+train,train/img/Guangdong_116_24_02_22016_46080.png,train/lbl/Guangdong_116_24_02_22016_46080.png
+train,train/img/Guangdong_116_24_02_9728_13824.png,train/lbl/Guangdong_116_24_02_9728_13824.png
+train,train/img/Guangdong_116_24_02_26112_12800.png,train/lbl/Guangdong_116_24_02_26112_12800.png
+train,train/img/Guangdong_116_24_02_8192_13312.png,train/lbl/Guangdong_116_24_02_8192_13312.png
+train,train/img/Guangdong_116_24_02_13312_31232.png,train/lbl/Guangdong_116_24_02_13312_31232.png
+train,train/img/Guangdong_116_24_02_8704_12800.png,train/lbl/Guangdong_116_24_02_8704_12800.png
+train,train/img/Guangdong_116_24_02_26624_17408.png,train/lbl/Guangdong_116_24_02_26624_17408.png
+train,train/img/Guangdong_116_24_02_20992_14336.png,train/lbl/Guangdong_116_24_02_20992_14336.png
+train,train/img/Guangdong_116_24_02_19968_43520.png,train/lbl/Guangdong_116_24_02_19968_43520.png
+train,train/img/Guangdong_116_24_02_512_40960.png,train/lbl/Guangdong_116_24_02_512_40960.png
+train,train/img/Guangdong_116_24_02_28160_25600.png,train/lbl/Guangdong_116_24_02_28160_25600.png
+train,train/img/Guangdong_116_24_02_14848_33280.png,train/lbl/Guangdong_116_24_02_14848_33280.png
+train,train/img/Guangdong_116_24_02_10240_13824.png,train/lbl/Guangdong_116_24_02_10240_13824.png
+train,train/img/Guangdong_116_24_02_19968_12800.png,train/lbl/Guangdong_116_24_02_19968_12800.png
+train,train/img/Guangdong_116_24_02_15360_34816.png,train/lbl/Guangdong_116_24_02_15360_34816.png
+train,train/img/Guangdong_116_24_02_8192_11776.png,train/lbl/Guangdong_116_24_02_8192_11776.png
+train,train/img/Guangdong_116_24_02_17920_3072.png,train/lbl/Guangdong_116_24_02_17920_3072.png
+train,train/img/Guangdong_116_24_02_3584_8192.png,train/lbl/Guangdong_116_24_02_3584_8192.png
+train,train/img/Guangdong_116_24_02_16896_2048.png,train/lbl/Guangdong_116_24_02_16896_2048.png
+train,train/img/Guangdong_116_24_02_29184_23040.png,train/lbl/Guangdong_116_24_02_29184_23040.png
+train,train/img/Guangdong_116_24_02_11776_16896.png,train/lbl/Guangdong_116_24_02_11776_16896.png
+train,train/img/Guangdong_116_24_02_5632_43008.png,train/lbl/Guangdong_116_24_02_5632_43008.png
+train,train/img/Guangdong_116_24_02_10752_34304.png,train/lbl/Guangdong_116_24_02_10752_34304.png
+train,train/img/Guangdong_116_24_02_16384_41472.png,train/lbl/Guangdong_116_24_02_16384_41472.png
+train,train/img/Guangdong_116_24_02_19968_2560.png,train/lbl/Guangdong_116_24_02_19968_2560.png
+train,train/img/Guangdong_116_24_02_11264_42496.png,train/lbl/Guangdong_116_24_02_11264_42496.png
+train,train/img/Guangdong_116_24_02_9728_30720.png,train/lbl/Guangdong_116_24_02_9728_30720.png
+train,train/img/Guangdong_116_24_02_5632_12800.png,train/lbl/Guangdong_116_24_02_5632_12800.png
+val,train/img/Guangdong_116_24_02_23040_11264.png,train/lbl/Guangdong_116_24_02_23040_11264.png
+val,train/img/Guangdong_116_24_02_15872_43520.png,train/lbl/Guangdong_116_24_02_15872_43520.png
+val,train/img/Guangdong_116_24_02_10752_12800.png,train/lbl/Guangdong_116_24_02_10752_12800.png
+val,train/img/Guangdong_116_24_02_2560_9728.png,train/lbl/Guangdong_116_24_02_2560_9728.png
+val,train/img/Guangdong_116_24_02_6656_15872.png,train/lbl/Guangdong_116_24_02_6656_15872.png
+val,train/img/Guangdong_116_24_02_7168_11776.png,train/lbl/Guangdong_116_24_02_7168_11776.png
+val,train/img/Guangdong_116_24_02_15872_36352.png,train/lbl/Guangdong_116_24_02_15872_36352.png
+val,train/img/Guangdong_116_24_02_25600_12800.png,train/lbl/Guangdong_116_24_02_25600_12800.png
+val,train/img/Guangdong_116_24_02_12800_34304.png,train/lbl/Guangdong_116_24_02_12800_34304.png
+val,train/img/Guangdong_116_24_02_13312_34816.png,train/lbl/Guangdong_116_24_02_13312_34816.png
+val,train/img/Guangdong_116_24_02_17408_10240.png,train/lbl/Guangdong_116_24_02_17408_10240.png
+val,train/img/Guangdong_116_24_02_9216_19456.png,train/lbl/Guangdong_116_24_02_9216_19456.png
+val,train/img/Guangdong_116_24_02_11264_2048.png,train/lbl/Guangdong_116_24_02_11264_2048.png
+val,train/img/Guangdong_116_24_02_22016_39936.png,train/lbl/Guangdong_116_24_02_22016_39936.png
+val,train/img/Guangdong_116_24_02_1536_39424.png,train/lbl/Guangdong_116_24_02_1536_39424.png
+val,train/img/Guangdong_116_24_02_11264_11776.png,train/lbl/Guangdong_116_24_02_11264_11776.png
+val,train/img/Guangdong_116_24_02_25088_10752.png,train/lbl/Guangdong_116_24_02_25088_10752.png
+val,train/img/Guangdong_116_24_02_7680_5120.png,train/lbl/Guangdong_116_24_02_7680_5120.png
+val,train/img/Guangdong_116_24_02_12800_40960.png,train/lbl/Guangdong_116_24_02_12800_40960.png
+val,train/img/Guangdong_116_24_02_6144_39936.png,train/lbl/Guangdong_116_24_02_6144_39936.png
+val,train/img/Guangdong_116_24_02_14848_19968.png,train/lbl/Guangdong_116_24_02_14848_19968.png
+val,train/img/Guangdong_116_24_02_23040_6656.png,train/lbl/Guangdong_116_24_02_23040_6656.png
+val,train/img/Guangdong_116_24_02_24576_10240.png,train/lbl/Guangdong_116_24_02_24576_10240.png
+val,train/img/Guangdong_116_24_02_26624_10240.png,train/lbl/Guangdong_116_24_02_26624_10240.png
+val,train/img/Guangdong_116_24_02_7680_9216.png,train/lbl/Guangdong_116_24_02_7680_9216.png
+val,train/img/Guangdong_116_24_02_14336_17920.png,train/lbl/Guangdong_116_24_02_14336_17920.png
+val,train/img/Guangdong_116_24_02_10240_30720.png,train/lbl/Guangdong_116_24_02_10240_30720.png
+val,train/img/Guangdong_116_24_02_23040_45568.png,train/lbl/Guangdong_116_24_02_23040_45568.png
+val,train/img/Guangdong_116_24_02_11264_17920.png,train/lbl/Guangdong_116_24_02_11264_17920.png
+val,train/img/Guangdong_116_24_02_19968_6144.png,train/lbl/Guangdong_116_24_02_19968_6144.png
+val,train/img/Guangdong_116_24_02_4096_34304.png,train/lbl/Guangdong_116_24_02_4096_34304.png
+val,train/img/Guangdong_116_24_02_6144_17920.png,train/lbl/Guangdong_116_24_02_6144_17920.png
+val,train/img/Guangdong_116_24_02_22528_25600.png,train/lbl/Guangdong_116_24_02_22528_25600.png
+val,train/img/Guangdong_116_24_02_1536_41472.png,train/lbl/Guangdong_116_24_02_1536_41472.png
+val,train/img/Guangdong_116_24_02_21504_24064.png,train/lbl/Guangdong_116_24_02_21504_24064.png
+val,train/img/Guangdong_116_24_02_6656_3584.png,train/lbl/Guangdong_116_24_02_6656_3584.png
+val,train/img/Guangdong_116_24_02_24064_8192.png,train/lbl/Guangdong_116_24_02_24064_8192.png
+val,train/img/Guangdong_116_24_02_5120_22016.png,train/lbl/Guangdong_116_24_02_5120_22016.png
+val,train/img/Guangdong_116_24_02_18432_22528.png,train/lbl/Guangdong_116_24_02_18432_22528.png
+val,train/img/Guangdong_116_24_02_3584_22528.png,train/lbl/Guangdong_116_24_02_3584_22528.png
+val,train/img/Guangdong_116_24_02_18944_46080.png,train/lbl/Guangdong_116_24_02_18944_46080.png
+val,train/img/Guangdong_116_24_02_9728_5632.png,train/lbl/Guangdong_116_24_02_9728_5632.png
+val,train/img/Guangdong_116_24_02_17408_42496.png,train/lbl/Guangdong_116_24_02_17408_42496.png
+val,train/img/Guangdong_116_24_02_14848_2048.png,train/lbl/Guangdong_116_24_02_14848_2048.png
+val,train/img/Guangdong_116_24_02_1536_38912.png,train/lbl/Guangdong_116_24_02_1536_38912.png
+val,train/img/Guangdong_116_24_02_19456_40960.png,train/lbl/Guangdong_116_24_02_19456_40960.png
+val,train/img/Guangdong_116_24_02_4096_34816.png,train/lbl/Guangdong_116_24_02_4096_34816.png
+val,train/img/Guangdong_116_24_02_9728_6656.png,train/lbl/Guangdong_116_24_02_9728_6656.png
+val,train/img/Guangdong_116_24_02_14848_16384.png,train/lbl/Guangdong_116_24_02_14848_16384.png
+val,train/img/Guangdong_116_24_02_16384_29184.png,train/lbl/Guangdong_116_24_02_16384_29184.png
+val,train/img/Guangdong_116_24_02_15872_20992.png,train/lbl/Guangdong_116_24_02_15872_20992.png
+val,train/img/Guangdong_116_24_02_28160_1536.png,train/lbl/Guangdong_116_24_02_28160_1536.png
+val,train/img/Guangdong_116_24_02_18432_12288.png,train/lbl/Guangdong_116_24_02_18432_12288.png
+test,test/South China Areas/img/Guangdong_116_24_02_0_24064.png,test/South China Areas/lbl/Guangdong_116_24_02_0_24064.png
+test,test/South China Areas/img/Guangdong_116_24_02_0_40960.png,test/South China Areas/lbl/Guangdong_116_24_02_0_40960.png
+test,test/South China Areas/img/Guangdong_116_24_02_0_43008.png,test/South China Areas/lbl/Guangdong_116_24_02_0_43008.png
+test,test/South China Areas/img/Guangdong_116_24_02_10240_12288.png,test/South China Areas/lbl/Guangdong_116_24_02_10240_12288.png
+test,test/South China Areas/img/Guangdong_116_24_02_10240_14336.png,test/South China Areas/lbl/Guangdong_116_24_02_10240_14336.png
+test,test/South China Areas/img/Guangdong_116_24_02_10240_14848.png,test/South China Areas/lbl/Guangdong_116_24_02_10240_14848.png
+test,test/South China Areas/img/Guangdong_116_24_02_10240_6144.png,test/South China Areas/lbl/Guangdong_116_24_02_10240_6144.png
+test,test/South China Areas/img/Guangdong_116_24_02_10240_8704.png,test/South China Areas/lbl/Guangdong_116_24_02_10240_8704.png
+test,test/South China Areas/img/Guangdong_116_24_02_1024_4608.png,test/South China Areas/lbl/Guangdong_116_24_02_1024_4608.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_15360.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_15360.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_18432.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_18432.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_19456.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_19456.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_19968.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_19968.png
+test,test/South China Areas/img/Guangdong_116_24_02_10752_33280.png,test/South China Areas/lbl/Guangdong_116_24_02_10752_33280.png
+test,test/South China Areas/img/Guangdong_116_24_02_11264_1024.png,test/South China Areas/lbl/Guangdong_116_24_02_11264_1024.png
+test,test/South China Areas/img/Guangdong_116_24_02_11264_38912.png,test/South China Areas/lbl/Guangdong_116_24_02_11264_38912.png
+test,test/South China Areas/img/Guangdong_116_24_02_11264_43008.png,test/South China Areas/lbl/Guangdong_116_24_02_11264_43008.png
+test,test/South China Areas/img/Guangdong_116_24_02_11776_15872.png,test/South China Areas/lbl/Guangdong_116_24_02_11776_15872.png
+test,test/South China Areas/img/Guangdong_116_24_02_11776_17920.png,test/South China Areas/lbl/Guangdong_116_24_02_11776_17920.png
+test,test/South China Areas/img/Guangdong_116_24_02_11776_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_11776_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_11776_4096.png,test/South China Areas/lbl/Guangdong_116_24_02_11776_4096.png
+test,test/South China Areas/img/Guangdong_116_24_02_12288_13824.png,test/South China Areas/lbl/Guangdong_116_24_02_12288_13824.png
+test,test/South China Areas/img/Guangdong_116_24_02_12288_17408.png,test/South China Areas/lbl/Guangdong_116_24_02_12288_17408.png
+test,test/South China Areas/img/Guangdong_116_24_02_12288_19968.png,test/South China Areas/lbl/Guangdong_116_24_02_12288_19968.png
+test,test/South China Areas/img/Guangdong_116_24_02_12288_7680.png,test/South China Areas/lbl/Guangdong_116_24_02_12288_7680.png
+test,test/South China Areas/img/Guangdong_116_24_02_12800_23552.png,test/South China Areas/lbl/Guangdong_116_24_02_12800_23552.png
+test,test/South China Areas/img/Guangdong_116_24_02_13312_14336.png,test/South China Areas/lbl/Guangdong_116_24_02_13312_14336.png
+test,test/South China Areas/img/Guangdong_116_24_02_13312_25088.png,test/South China Areas/lbl/Guangdong_116_24_02_13312_25088.png
+test,test/South China Areas/img/Guangdong_116_24_02_13312_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_13312_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_13824_17408.png,test/South China Areas/lbl/Guangdong_116_24_02_13824_17408.png
+test,test/South China Areas/img/Guangdong_116_24_02_13824_24576.png,test/South China Areas/lbl/Guangdong_116_24_02_13824_24576.png
+test,test/South China Areas/img/Guangdong_116_24_02_13824_2560.png,test/South China Areas/lbl/Guangdong_116_24_02_13824_2560.png
+test,test/South China Areas/img/Guangdong_116_24_02_13824_35840.png,test/South China Areas/lbl/Guangdong_116_24_02_13824_35840.png
+test,test/South China Areas/img/Guangdong_116_24_02_14336_19968.png,test/South China Areas/lbl/Guangdong_116_24_02_14336_19968.png
+test,test/South China Areas/img/Guangdong_116_24_02_14336_27136.png,test/South China Areas/lbl/Guangdong_116_24_02_14336_27136.png
+test,test/South China Areas/img/Guangdong_116_24_02_14336_31232.png,test/South China Areas/lbl/Guangdong_116_24_02_14336_31232.png
+test,test/South China Areas/img/Guangdong_116_24_02_14848_2560.png,test/South China Areas/lbl/Guangdong_116_24_02_14848_2560.png
+test,test/South China Areas/img/Guangdong_116_24_02_15872_25600.png,test/South China Areas/lbl/Guangdong_116_24_02_15872_25600.png
+test,test/South China Areas/img/Guangdong_116_24_02_15872_37888.png,test/South China Areas/lbl/Guangdong_116_24_02_15872_37888.png
+test,test/South China Areas/img/Guangdong_116_24_02_16384_11264.png,test/South China Areas/lbl/Guangdong_116_24_02_16384_11264.png
+test,test/South China Areas/img/Guangdong_116_24_02_16384_18432.png,test/South China Areas/lbl/Guangdong_116_24_02_16384_18432.png
+test,test/South China Areas/img/Guangdong_116_24_02_16384_20480.png,test/South China Areas/lbl/Guangdong_116_24_02_16384_20480.png
+test,test/South China Areas/img/Guangdong_116_24_02_16384_6144.png,test/South China Areas/lbl/Guangdong_116_24_02_16384_6144.png
+test,test/South China Areas/img/Guangdong_116_24_02_16896_11776.png,test/South China Areas/lbl/Guangdong_116_24_02_16896_11776.png
+test,test/South China Areas/img/Guangdong_116_24_02_17408_18432.png,test/South China Areas/lbl/Guangdong_116_24_02_17408_18432.png
+test,test/South China Areas/img/Guangdong_116_24_02_17920_15360.png,test/South China Areas/lbl/Guangdong_116_24_02_17920_15360.png
+test,test/South China Areas/img/Guangdong_116_24_02_17920_20992.png,test/South China Areas/lbl/Guangdong_116_24_02_17920_20992.png
+test,test/South China Areas/img/Guangdong_116_24_02_17920_2560.png,test/South China Areas/lbl/Guangdong_116_24_02_17920_2560.png
+test,test/South China Areas/img/Guangdong_116_24_02_18432_42496.png,test/South China Areas/lbl/Guangdong_116_24_02_18432_42496.png
+test,test/South China Areas/img/Guangdong_116_24_02_18432_44032.png,test/South China Areas/lbl/Guangdong_116_24_02_18432_44032.png
+test,test/South China Areas/img/Guangdong_116_24_02_18432_44544.png,test/South China Areas/lbl/Guangdong_116_24_02_18432_44544.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_11776.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_11776.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_14848.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_14848.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_15360.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_15360.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_22528.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_22528.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_41984.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_41984.png
+test,test/South China Areas/img/Guangdong_116_24_02_18944_512.png,test/South China Areas/lbl/Guangdong_116_24_02_18944_512.png
+test,test/South China Areas/img/Guangdong_116_24_02_19456_22528.png,test/South China Areas/lbl/Guangdong_116_24_02_19456_22528.png
+test,test/South China Areas/img/Guangdong_116_24_02_19456_45568.png,test/South China Areas/lbl/Guangdong_116_24_02_19456_45568.png
+test,test/South China Areas/img/Guangdong_116_24_02_19968_21504.png,test/South China Areas/lbl/Guangdong_116_24_02_19968_21504.png
+test,test/South China Areas/img/Guangdong_116_24_02_20480_20992.png,test/South China Areas/lbl/Guangdong_116_24_02_20480_20992.png
+test,test/South China Areas/img/Guangdong_116_24_02_20480_6656.png,test/South China Areas/lbl/Guangdong_116_24_02_20480_6656.png
+test,test/South China Areas/img/Guangdong_116_24_02_2048_23040.png,test/South China Areas/lbl/Guangdong_116_24_02_2048_23040.png
+test,test/South China Areas/img/Guangdong_116_24_02_2048_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_2048_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_20992_22528.png,test/South China Areas/lbl/Guangdong_116_24_02_20992_22528.png
+test,test/South China Areas/img/Guangdong_116_24_02_21504_29696.png,test/South China Areas/lbl/Guangdong_116_24_02_21504_29696.png
+test,test/South China Areas/img/Guangdong_116_24_02_21504_33792.png,test/South China Areas/lbl/Guangdong_116_24_02_21504_33792.png
+test,test/South China Areas/img/Guangdong_116_24_02_21504_38912.png,test/South China Areas/lbl/Guangdong_116_24_02_21504_38912.png
+test,test/South China Areas/img/Guangdong_116_24_02_22016_27136.png,test/South China Areas/lbl/Guangdong_116_24_02_22016_27136.png
+test,test/South China Areas/img/Guangdong_116_24_02_22016_28672.png,test/South China Areas/lbl/Guangdong_116_24_02_22016_28672.png
+test,test/South China Areas/img/Guangdong_116_24_02_22016_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_22016_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_22528_10240.png,test/South China Areas/lbl/Guangdong_116_24_02_22528_10240.png
+test,test/South China Areas/img/Guangdong_116_24_02_22528_40960.png,test/South China Areas/lbl/Guangdong_116_24_02_22528_40960.png
+test,test/South China Areas/img/Guangdong_116_24_02_22528_46080.png,test/South China Areas/lbl/Guangdong_116_24_02_22528_46080.png
+test,test/South China Areas/img/Guangdong_116_24_02_22528_5632.png,test/South China Areas/lbl/Guangdong_116_24_02_22528_5632.png
+test,test/South China Areas/img/Guangdong_116_24_02_23552_10752.png,test/South China Areas/lbl/Guangdong_116_24_02_23552_10752.png
+test,test/South China Areas/img/Guangdong_116_24_02_23552_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_23552_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_23552_41984.png,test/South China Areas/lbl/Guangdong_116_24_02_23552_41984.png
+test,test/South China Areas/img/Guangdong_116_24_02_23552_8192.png,test/South China Areas/lbl/Guangdong_116_24_02_23552_8192.png
+test,test/South China Areas/img/Guangdong_116_24_02_24064_43008.png,test/South China Areas/lbl/Guangdong_116_24_02_24064_43008.png
+test,test/South China Areas/img/Guangdong_116_24_02_24064_43520.png,test/South China Areas/lbl/Guangdong_116_24_02_24064_43520.png
+test,test/South China Areas/img/Guangdong_116_24_02_24576_23040.png,test/South China Areas/lbl/Guangdong_116_24_02_24576_23040.png
+test,test/South China Areas/img/Guangdong_116_24_02_24576_44032.png,test/South China Areas/lbl/Guangdong_116_24_02_24576_44032.png
+test,test/South China Areas/img/Guangdong_116_24_02_25088_23040.png,test/South China Areas/lbl/Guangdong_116_24_02_25088_23040.png
+test,test/South China Areas/img/Guangdong_116_24_02_25088_26624.png,test/South China Areas/lbl/Guangdong_116_24_02_25088_26624.png
+test,test/South China Areas/img/Guangdong_116_24_02_25600_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_25600_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_2560_35840.png,test/South China Areas/lbl/Guangdong_116_24_02_2560_35840.png
+test,test/South China Areas/img/Guangdong_116_24_02_26112_26112.png,test/South China Areas/lbl/Guangdong_116_24_02_26112_26112.png
+test,test/South China Areas/img/Guangdong_116_24_02_26112_34816.png,test/South China Areas/lbl/Guangdong_116_24_02_26112_34816.png
+test,test/South China Areas/img/Guangdong_116_24_02_26624_19456.png,test/South China Areas/lbl/Guangdong_116_24_02_26624_19456.png
+test,test/South China Areas/img/Guangdong_116_24_02_26624_3072.png,test/South China Areas/lbl/Guangdong_116_24_02_26624_3072.png
+test,test/South China Areas/img/Guangdong_116_24_02_26624_9728.png,test/South China Areas/lbl/Guangdong_116_24_02_26624_9728.png
+test,test/South China Areas/img/Guangdong_116_24_02_27136_12800.png,test/South China Areas/lbl/Guangdong_116_24_02_27136_12800.png
+test,test/South China Areas/img/Guangdong_116_24_02_27136_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_27136_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_27136_20992.png,test/South China Areas/lbl/Guangdong_116_24_02_27136_20992.png
+test,test/South China Areas/img/Guangdong_116_24_02_27648_13824.png,test/South China Areas/lbl/Guangdong_116_24_02_27648_13824.png
+test,test/South China Areas/img/Guangdong_116_24_02_27648_23552.png,test/South China Areas/lbl/Guangdong_116_24_02_27648_23552.png
+test,test/South China Areas/img/Guangdong_116_24_02_27648_30720.png,test/South China Areas/lbl/Guangdong_116_24_02_27648_30720.png
+test,test/South China Areas/img/Guangdong_116_24_02_28160_24064.png,test/South China Areas/lbl/Guangdong_116_24_02_28160_24064.png
+test,test/South China Areas/img/Guangdong_116_24_02_28160_26112.png,test/South China Areas/lbl/Guangdong_116_24_02_28160_26112.png
+test,test/South China Areas/img/Guangdong_116_24_02_28672_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_28672_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_29184_28672.png,test/South China Areas/lbl/Guangdong_116_24_02_29184_28672.png
+test,test/South China Areas/img/Guangdong_116_24_02_29696_23552.png,test/South China Areas/lbl/Guangdong_116_24_02_29696_23552.png
+test,test/South China Areas/img/Guangdong_116_24_02_30208_18432.png,test/South China Areas/lbl/Guangdong_116_24_02_30208_18432.png
+test,test/South China Areas/img/Guangdong_116_24_02_30208_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_30208_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_30208_23552.png,test/South China Areas/lbl/Guangdong_116_24_02_30208_23552.png
+test,test/South China Areas/img/Guangdong_116_24_02_3584_1024.png,test/South China Areas/lbl/Guangdong_116_24_02_3584_1024.png
+test,test/South China Areas/img/Guangdong_116_24_02_4096_2560.png,test/South China Areas/lbl/Guangdong_116_24_02_4096_2560.png
+test,test/South China Areas/img/Guangdong_116_24_02_4608_34304.png,test/South China Areas/lbl/Guangdong_116_24_02_4608_34304.png
+test,test/South China Areas/img/Guangdong_116_24_02_5120_17408.png,test/South China Areas/lbl/Guangdong_116_24_02_5120_17408.png
+test,test/South China Areas/img/Guangdong_116_24_02_5120_20480.png,test/South China Areas/lbl/Guangdong_116_24_02_5120_20480.png
+test,test/South China Areas/img/Guangdong_116_24_02_5120_3072.png,test/South China Areas/lbl/Guangdong_116_24_02_5120_3072.png
+test,test/South China Areas/img/Guangdong_116_24_02_512_41472.png,test/South China Areas/lbl/Guangdong_116_24_02_512_41472.png
+test,test/South China Areas/img/Guangdong_116_24_02_512_43520.png,test/South China Areas/lbl/Guangdong_116_24_02_512_43520.png
+test,test/South China Areas/img/Guangdong_116_24_02_5632_14848.png,test/South China Areas/lbl/Guangdong_116_24_02_5632_14848.png
+test,test/South China Areas/img/Guangdong_116_24_02_5632_19968.png,test/South China Areas/lbl/Guangdong_116_24_02_5632_19968.png
+test,test/South China Areas/img/Guangdong_116_24_02_6144_20480.png,test/South China Areas/lbl/Guangdong_116_24_02_6144_20480.png
+test,test/South China Areas/img/Guangdong_116_24_02_6144_22016.png,test/South China Areas/lbl/Guangdong_116_24_02_6144_22016.png
+test,test/South China Areas/img/Guangdong_116_24_02_6656_20992.png,test/South China Areas/lbl/Guangdong_116_24_02_6656_20992.png
+test,test/South China Areas/img/Guangdong_116_24_02_6656_21504.png,test/South China Areas/lbl/Guangdong_116_24_02_6656_21504.png
+test,test/South China Areas/img/Guangdong_116_24_02_7168_23040.png,test/South China Areas/lbl/Guangdong_116_24_02_7168_23040.png
+test,test/South China Areas/img/Guangdong_116_24_02_7168_32768.png,test/South China Areas/lbl/Guangdong_116_24_02_7168_32768.png
+test,test/South China Areas/img/Guangdong_116_24_02_7168_37888.png,test/South China Areas/lbl/Guangdong_116_24_02_7168_37888.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_14336.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_14336.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_21504.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_21504.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_22016.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_22016.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_32768.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_32768.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_33280.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_33280.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_39424.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_39424.png
+test,test/South China Areas/img/Guangdong_116_24_02_7680_5632.png,test/South China Areas/lbl/Guangdong_116_24_02_7680_5632.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_12800.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_12800.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_15872.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_15872.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_16384.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_16384.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_18432.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_18432.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_39424.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_39424.png
+test,test/South China Areas/img/Guangdong_116_24_02_8192_4608.png,test/South China Areas/lbl/Guangdong_116_24_02_8192_4608.png
+test,test/South China Areas/img/Guangdong_116_24_02_8704_11776.png,test/South China Areas/lbl/Guangdong_116_24_02_8704_11776.png
+test,test/South China Areas/img/Guangdong_116_24_02_8704_15872.png,test/South China Areas/lbl/Guangdong_116_24_02_8704_15872.png
+test,test/South China Areas/img/Guangdong_116_24_02_8704_18944.png,test/South China Areas/lbl/Guangdong_116_24_02_8704_18944.png
+test,test/South China Areas/img/Guangdong_116_24_02_8704_19456.png,test/South China Areas/lbl/Guangdong_116_24_02_8704_19456.png
+test,test/South China Areas/img/Guangdong_116_24_02_8704_38912.png,test/South China Areas/lbl/Guangdong_116_24_02_8704_38912.png
+test,test/South China Areas/img/Guangdong_116_24_02_9216_34304.png,test/South China Areas/lbl/Guangdong_116_24_02_9216_34304.png
+test,test/South China Areas/img/Guangdong_116_24_02_9216_3584.png,test/South China Areas/lbl/Guangdong_116_24_02_9216_3584.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_31744.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_31744.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_32256.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_32256.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_32768.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_32768.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_33792.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_33792.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_3584.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_3584.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_35840.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_35840.png
+test,test/South China Areas/img/Guangdong_116_24_02_9728_5120.png,test/South China Areas/lbl/Guangdong_116_24_02_9728_5120.png

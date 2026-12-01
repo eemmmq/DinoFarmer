@@ -1,0 +1,86 @@
+{
+  "fgfd": {
+    "train": {
+      "count": 2083,
+      "sha256": "0bb63eb135b992c09e8e55756a2cf1fe283e7e998afad57b83a9011a1bab0b0c"
+    },
+    "val": {
+      "count": 263,
+      "sha256": "0e15fd487fd71b7cdacaf85ce4a26997fb52341954c2bfb190e03c49deae4153"
+    },
+    "test": {
+      "count": 260,
+      "sha256": "e9424f82be3b235034c556398d96346884850701d670b27535573abfa8b85eda"
+    }
+  },
+  "guangdong": {
+    "train": {
+      "count": 1006,
+      "sha256": "86e44c7f8d01b3a49ab9479af034627925759d0f9c131e03327c54b5ac263062"
+    },
+    "val": {
+      "count": 53,
+      "sha256": "e4266e1814e33254d6ff96abd75926c4ba367989cd5d2e77d17b82c433d07ee9"
+    },
+    "test": {
+      "count": 152,
+      "sha256": "a32104c2dc5063111c82690cf3822881094131fb7b0e4047214ca31fa36ae58b"
+    }
+  },
+  "hunan": {
+    "train": {
+      "count": 1396,
+      "sha256": "937dc36bff909bc2b5700d77e9ac3fdaf1415d0306edc0bef28a7d1fbecd2746"
+    },
+    "val": {
+      "count": 74,
+      "sha256": "c7fb4dcbeed80183dd30ef2d5f5de31507f76e36b0acae664ad1f622d9ba6ebe"
+    },
+    "test": {
+      "count": 211,
+      "sha256": "a7a9b37627379652d59bab66674d7ef9416e5b7901aed372c327ca8b204494db"
+    }
+  },
+  "ningxia": {
+    "train": {
+      "count": 1097,
+      "sha256": "6b2cdcb3419e7064f45bd4e156c81dbb657a12fdff8861b04398d11dba4f004f"
+    },
+    "val": {
+      "count": 58,
+      "sha256": "66f17b97239167d27f8920955a36eee77f975debc7c95acffd692fcb3aebd17a"
+    },
+    "test": {
+      "count": 166,
+      "sha256": "805f0f777345b6fbddd9c9b749d4d2699dad57afaac2d82552e1d390a8481a47"
+    }
+  },
+  "yunnan": {
+    "train": {
+      "count": 1130,
+      "sha256": "04931939fdc83fb39455fddd58787a913cc2dd8fd25f86dbf524dd0ed24406cf"
+    },
+    "val": {
+      "count": 60,
+      "sha256": "c7ca096fba64ab60132df73a9db50d5b365598ff47f37991016701ef95cc621b"
+    },
+    "test": {
+      "count": 171,
+      "sha256": "c14544cd3a0d1a8965ab5f2c27e6b8241e8de3570046fb99d8afa61937b1f823"
+    }
+  },
+  "anhui": {
+    "train": {
+      "count": 1330,
+      "sha256": "c77d626139f4431cfb719ac3130ca7ff8d4d9eb17dbb5cb7c4914a8f4371ef94"
+    },
+    "val": {
+      "count": 70,
+      "sha256": "5817c06dad15fe978afad5b6caaf43b6b43abd2f778440f3688990618deec124"
+    },
+    "test": {
+      "count": 201,
+      "sha256": "f04b49bb3da4a98c51d0e40b9ecad71c24209b7a5ec931f45ff08e606c0e34ec"
+    }
+  }
+}

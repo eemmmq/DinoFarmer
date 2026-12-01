@@ -1,0 +1,1362 @@
+split,image,mask
+train,train/img/Yunnan_100_21_01_10240_14336.png,train/lbl/Yunnan_100_21_01_10240_14336.png
+train,train/img/Yunnan_100_21_01_13824_32256.png,train/lbl/Yunnan_100_21_01_13824_32256.png
+train,train/img/Yunnan_100_21_01_12288_35840.png,train/lbl/Yunnan_100_21_01_12288_35840.png
+train,train/img/Yunnan_100_21_01_7680_3072.png,train/lbl/Yunnan_100_21_01_7680_3072.png
+train,train/img/Yunnan_100_21_01_10240_16896.png,train/lbl/Yunnan_100_21_01_10240_16896.png
+train,train/img/Yunnan_100_21_01_17920_21504.png,train/lbl/Yunnan_100_21_01_17920_21504.png
+train,train/img/Yunnan_100_21_01_4096_7680.png,train/lbl/Yunnan_100_21_01_4096_7680.png
+train,train/img/Yunnan_100_21_01_9216_512.png,train/lbl/Yunnan_100_21_01_9216_512.png
+train,train/img/Yunnan_100_21_01_512_17920.png,train/lbl/Yunnan_100_21_01_512_17920.png
+train,train/img/Yunnan_100_21_01_3072_29184.png,train/lbl/Yunnan_100_21_01_3072_29184.png
+train,train/img/Yunnan_100_21_01_6144_26624.png,train/lbl/Yunnan_100_21_01_6144_26624.png
+train,train/img/Yunnan_100_21_01_7680_18432.png,train/lbl/Yunnan_100_21_01_7680_18432.png
+train,train/img/Yunnan_100_21_01_2048_16384.png,train/lbl/Yunnan_100_21_01_2048_16384.png
+train,train/img/Yunnan_100_21_01_15872_3584.png,train/lbl/Yunnan_100_21_01_15872_3584.png
+train,train/img/Yunnan_100_21_01_512_45056.png,train/lbl/Yunnan_100_21_01_512_45056.png
+train,train/img/Yunnan_100_21_01_6144_40960.png,train/lbl/Yunnan_100_21_01_6144_40960.png
+train,train/img/Yunnan_100_21_01_9216_18432.png,train/lbl/Yunnan_100_21_01_9216_18432.png
+train,train/img/Yunnan_100_21_01_7680_12800.png,train/lbl/Yunnan_100_21_01_7680_12800.png
+train,train/img/Yunnan_100_21_01_11776_42496.png,train/lbl/Yunnan_100_21_01_11776_42496.png
+train,train/img/Yunnan_100_21_01_3072_10752.png,train/lbl/Yunnan_100_21_01_3072_10752.png
+train,train/img/Yunnan_100_21_01_1024_38400.png,train/lbl/Yunnan_100_21_01_1024_38400.png
+train,train/img/Yunnan_100_21_01_7680_8704.png,train/lbl/Yunnan_100_21_01_7680_8704.png
+train,train/img/Yunnan_100_21_01_1024_3584.png,train/lbl/Yunnan_100_21_01_1024_3584.png
+train,train/img/Yunnan_100_21_01_1024_2560.png,train/lbl/Yunnan_100_21_01_1024_2560.png
+train,train/img/Yunnan_100_21_01_11264_38912.png,train/lbl/Yunnan_100_21_01_11264_38912.png
+train,train/img/Yunnan_100_21_01_10240_41472.png,train/lbl/Yunnan_100_21_01_10240_41472.png
+train,train/img/Yunnan_100_21_01_4096_34816.png,train/lbl/Yunnan_100_21_01_4096_34816.png
+train,train/img/Yunnan_100_21_01_2560_29184.png,train/lbl/Yunnan_100_21_01_2560_29184.png
+train,train/img/Yunnan_100_21_01_15872_10752.png,train/lbl/Yunnan_100_21_01_15872_10752.png
+train,train/img/Yunnan_100_21_01_15872_1024.png,train/lbl/Yunnan_100_21_01_15872_1024.png
+train,train/img/Yunnan_100_21_01_12800_16896.png,train/lbl/Yunnan_100_21_01_12800_16896.png
+train,train/img/Yunnan_100_21_01_13824_43008.png,train/lbl/Yunnan_100_21_01_13824_43008.png
+train,train/img/Yunnan_100_21_01_6144_24064.png,train/lbl/Yunnan_100_21_01_6144_24064.png
+train,train/img/Yunnan_100_21_01_11264_12288.png,train/lbl/Yunnan_100_21_01_11264_12288.png
+train,train/img/Yunnan_100_21_01_14336_40960.png,train/lbl/Yunnan_100_21_01_14336_40960.png
+train,train/img/Yunnan_100_21_01_13824_19968.png,train/lbl/Yunnan_100_21_01_13824_19968.png
+train,train/img/Yunnan_100_21_01_10752_14848.png,train/lbl/Yunnan_100_21_01_10752_14848.png
+train,train/img/Yunnan_100_21_01_8192_25088.png,train/lbl/Yunnan_100_21_01_8192_25088.png
+train,train/img/Yunnan_100_21_01_15360_5120.png,train/lbl/Yunnan_100_21_01_15360_5120.png
+train,train/img/Yunnan_100_21_01_18944_26624.png,train/lbl/Yunnan_100_21_01_18944_26624.png
+train,train/img/Yunnan_100_21_01_6144_10752.png,train/lbl/Yunnan_100_21_01_6144_10752.png
+train,train/img/Yunnan_100_21_01_3584_11264.png,train/lbl/Yunnan_100_21_01_3584_11264.png
+train,train/img/Yunnan_100_21_01_17920_12288.png,train/lbl/Yunnan_100_21_01_17920_12288.png
+train,train/img/Yunnan_100_21_01_19456_21504.png,train/lbl/Yunnan_100_21_01_19456_21504.png
+train,train/img/Yunnan_100_21_01_13824_19456.png,train/lbl/Yunnan_100_21_01_13824_19456.png
+train,train/img/Yunnan_100_21_01_11776_40448.png,train/lbl/Yunnan_100_21_01_11776_40448.png
+train,train/img/Yunnan_100_21_01_9216_23040.png,train/lbl/Yunnan_100_21_01_9216_23040.png
+train,train/img/Yunnan_100_21_01_8192_10240.png,train/lbl/Yunnan_100_21_01_8192_10240.png
+train,train/img/Yunnan_100_21_01_0_512.png,train/lbl/Yunnan_100_21_01_0_512.png
+train,train/img/Yunnan_100_21_01_15872_45568.png,train/lbl/Yunnan_100_21_01_15872_45568.png
+train,train/img/Yunnan_100_21_01_8704_9728.png,train/lbl/Yunnan_100_21_01_8704_9728.png
+train,train/img/Yunnan_100_21_01_2048_44544.png,train/lbl/Yunnan_100_21_01_2048_44544.png
+train,train/img/Yunnan_100_21_01_5632_5632.png,train/lbl/Yunnan_100_21_01_5632_5632.png
+train,train/img/Yunnan_100_21_01_6656_43008.png,train/lbl/Yunnan_100_21_01_6656_43008.png
+train,train/img/Yunnan_100_21_01_17408_39424.png,train/lbl/Yunnan_100_21_01_17408_39424.png
+train,train/img/Yunnan_100_21_01_4096_15872.png,train/lbl/Yunnan_100_21_01_4096_15872.png
+train,train/img/Yunnan_100_21_01_4608_8192.png,train/lbl/Yunnan_100_21_01_4608_8192.png
+train,train/img/Yunnan_100_21_01_1536_23040.png,train/lbl/Yunnan_100_21_01_1536_23040.png
+train,train/img/Yunnan_100_21_01_10240_10752.png,train/lbl/Yunnan_100_21_01_10240_10752.png
+train,train/img/Yunnan_100_21_01_9728_38400.png,train/lbl/Yunnan_100_21_01_9728_38400.png
+train,train/img/Yunnan_100_21_01_14848_22016.png,train/lbl/Yunnan_100_21_01_14848_22016.png
+train,train/img/Yunnan_100_21_01_5120_6144.png,train/lbl/Yunnan_100_21_01_5120_6144.png
+train,train/img/Yunnan_100_21_01_4608_19968.png,train/lbl/Yunnan_100_21_01_4608_19968.png
+train,train/img/Yunnan_100_21_01_5120_7168.png,train/lbl/Yunnan_100_21_01_5120_7168.png
+train,train/img/Yunnan_100_21_01_3072_26112.png,train/lbl/Yunnan_100_21_01_3072_26112.png
+train,train/img/Yunnan_100_21_01_2560_1536.png,train/lbl/Yunnan_100_21_01_2560_1536.png
+train,train/img/Yunnan_100_21_01_12800_38400.png,train/lbl/Yunnan_100_21_01_12800_38400.png
+train,train/img/Yunnan_100_21_01_17408_15360.png,train/lbl/Yunnan_100_21_01_17408_15360.png
+train,train/img/Yunnan_100_21_01_3072_18944.png,train/lbl/Yunnan_100_21_01_3072_18944.png
+train,train/img/Yunnan_100_21_01_11264_34304.png,train/lbl/Yunnan_100_21_01_11264_34304.png
+train,train/img/Yunnan_100_21_01_11264_35328.png,train/lbl/Yunnan_100_21_01_11264_35328.png
+train,train/img/Yunnan_100_21_01_12288_36864.png,train/lbl/Yunnan_100_21_01_12288_36864.png
+train,train/img/Yunnan_100_21_01_9728_9216.png,train/lbl/Yunnan_100_21_01_9728_9216.png
+train,train/img/Yunnan_100_21_01_17408_21504.png,train/lbl/Yunnan_100_21_01_17408_21504.png
+train,train/img/Yunnan_100_21_01_1536_6144.png,train/lbl/Yunnan_100_21_01_1536_6144.png
+train,train/img/Yunnan_100_21_01_6656_20480.png,train/lbl/Yunnan_100_21_01_6656_20480.png
+train,train/img/Yunnan_100_21_01_4096_8704.png,train/lbl/Yunnan_100_21_01_4096_8704.png
+train,train/img/Yunnan_100_21_01_6656_19968.png,train/lbl/Yunnan_100_21_01_6656_19968.png
+train,train/img/Yunnan_100_21_01_14848_1024.png,train/lbl/Yunnan_100_21_01_14848_1024.png
+train,train/img/Yunnan_100_21_01_2048_17920.png,train/lbl/Yunnan_100_21_01_2048_17920.png
+train,train/img/Yunnan_100_21_01_2048_10240.png,train/lbl/Yunnan_100_21_01_2048_10240.png
+train,train/img/Yunnan_100_21_01_6144_46080.png,train/lbl/Yunnan_100_21_01_6144_46080.png
+train,train/img/Yunnan_100_21_01_14848_3584.png,train/lbl/Yunnan_100_21_01_14848_3584.png
+train,train/img/Yunnan_100_21_01_9216_7168.png,train/lbl/Yunnan_100_21_01_9216_7168.png
+train,train/img/Yunnan_100_21_01_6656_17408.png,train/lbl/Yunnan_100_21_01_6656_17408.png
+train,train/img/Yunnan_100_21_01_7168_42496.png,train/lbl/Yunnan_100_21_01_7168_42496.png
+train,train/img/Yunnan_100_21_01_11264_11264.png,train/lbl/Yunnan_100_21_01_11264_11264.png
+train,train/img/Yunnan_100_21_01_8192_17920.png,train/lbl/Yunnan_100_21_01_8192_17920.png
+train,train/img/Yunnan_100_21_01_7168_14848.png,train/lbl/Yunnan_100_21_01_7168_14848.png
+train,train/img/Yunnan_100_21_01_4608_30720.png,train/lbl/Yunnan_100_21_01_4608_30720.png
+train,train/img/Yunnan_100_21_01_12288_1536.png,train/lbl/Yunnan_100_21_01_12288_1536.png
+train,train/img/Yunnan_100_21_01_4608_9216.png,train/lbl/Yunnan_100_21_01_4608_9216.png
+train,train/img/Yunnan_100_21_01_1024_2048.png,train/lbl/Yunnan_100_21_01_1024_2048.png
+train,train/img/Yunnan_100_21_01_8192_9216.png,train/lbl/Yunnan_100_21_01_8192_9216.png
+train,train/img/Yunnan_100_21_01_0_34304.png,train/lbl/Yunnan_100_21_01_0_34304.png
+train,train/img/Yunnan_100_21_01_5632_15872.png,train/lbl/Yunnan_100_21_01_5632_15872.png
+train,train/img/Yunnan_100_21_01_5632_19456.png,train/lbl/Yunnan_100_21_01_5632_19456.png
+train,train/img/Yunnan_100_21_01_18944_4608.png,train/lbl/Yunnan_100_21_01_18944_4608.png
+train,train/img/Yunnan_100_21_01_8192_43520.png,train/lbl/Yunnan_100_21_01_8192_43520.png
+train,train/img/Yunnan_100_21_01_4608_21504.png,train/lbl/Yunnan_100_21_01_4608_21504.png
+train,train/img/Yunnan_100_21_01_8704_5632.png,train/lbl/Yunnan_100_21_01_8704_5632.png
+train,train/img/Yunnan_100_21_01_11264_2560.png,train/lbl/Yunnan_100_21_01_11264_2560.png
+train,train/img/Yunnan_100_21_01_14336_32768.png,train/lbl/Yunnan_100_21_01_14336_32768.png
+train,train/img/Yunnan_100_21_01_10240_7680.png,train/lbl/Yunnan_100_21_01_10240_7680.png
+train,train/img/Yunnan_100_21_01_2560_34816.png,train/lbl/Yunnan_100_21_01_2560_34816.png
+train,train/img/Yunnan_100_21_01_6144_28160.png,train/lbl/Yunnan_100_21_01_6144_28160.png
+train,train/img/Yunnan_100_21_01_12800_40960.png,train/lbl/Yunnan_100_21_01_12800_40960.png
+train,train/img/Yunnan_100_21_01_11776_34304.png,train/lbl/Yunnan_100_21_01_11776_34304.png
+train,train/img/Yunnan_100_21_01_7680_25600.png,train/lbl/Yunnan_100_21_01_7680_25600.png
+train,train/img/Yunnan_100_21_01_18432_20992.png,train/lbl/Yunnan_100_21_01_18432_20992.png
+train,train/img/Yunnan_100_21_01_7168_21504.png,train/lbl/Yunnan_100_21_01_7168_21504.png
+train,train/img/Yunnan_100_21_01_18944_21504.png,train/lbl/Yunnan_100_21_01_18944_21504.png
+train,train/img/Yunnan_100_21_01_15872_2048.png,train/lbl/Yunnan_100_21_01_15872_2048.png
+train,train/img/Yunnan_100_21_01_512_6144.png,train/lbl/Yunnan_100_21_01_512_6144.png
+train,train/img/Yunnan_100_21_01_2560_29696.png,train/lbl/Yunnan_100_21_01_2560_29696.png
+train,train/img/Yunnan_100_21_01_2560_35840.png,train/lbl/Yunnan_100_21_01_2560_35840.png
+train,train/img/Yunnan_100_21_01_8192_33280.png,train/lbl/Yunnan_100_21_01_8192_33280.png
+train,train/img/Yunnan_100_21_01_0_22528.png,train/lbl/Yunnan_100_21_01_0_22528.png
+train,train/img/Yunnan_100_21_01_7680_11264.png,train/lbl/Yunnan_100_21_01_7680_11264.png
+train,train/img/Yunnan_100_21_01_2560_21504.png,train/lbl/Yunnan_100_21_01_2560_21504.png
+train,train/img/Yunnan_100_21_01_7168_33792.png,train/lbl/Yunnan_100_21_01_7168_33792.png
+train,train/img/Yunnan_100_21_01_10240_18944.png,train/lbl/Yunnan_100_21_01_10240_18944.png
+train,train/img/Yunnan_100_21_01_6144_11264.png,train/lbl/Yunnan_100_21_01_6144_11264.png
+train,train/img/Yunnan_100_21_01_12288_9728.png,train/lbl/Yunnan_100_21_01_12288_9728.png
+train,train/img/Yunnan_100_21_01_17920_22528.png,train/lbl/Yunnan_100_21_01_17920_22528.png
+train,train/img/Yunnan_100_21_01_17920_32256.png,train/lbl/Yunnan_100_21_01_17920_32256.png
+train,train/img/Yunnan_100_21_01_4096_10752.png,train/lbl/Yunnan_100_21_01_4096_10752.png
+train,train/img/Yunnan_100_21_01_8704_20480.png,train/lbl/Yunnan_100_21_01_8704_20480.png
+train,train/img/Yunnan_100_21_01_6144_43008.png,train/lbl/Yunnan_100_21_01_6144_43008.png
+train,train/img/Yunnan_100_21_01_4608_7680.png,train/lbl/Yunnan_100_21_01_4608_7680.png
+train,train/img/Yunnan_100_21_01_5120_34304.png,train/lbl/Yunnan_100_21_01_5120_34304.png
+train,train/img/Yunnan_100_21_01_2048_9216.png,train/lbl/Yunnan_100_21_01_2048_9216.png
+train,train/img/Yunnan_100_21_01_8704_11264.png,train/lbl/Yunnan_100_21_01_8704_11264.png
+train,train/img/Yunnan_100_21_01_4608_31232.png,train/lbl/Yunnan_100_21_01_4608_31232.png
+train,train/img/Yunnan_100_21_01_8704_25600.png,train/lbl/Yunnan_100_21_01_8704_25600.png
+train,train/img/Yunnan_100_21_01_6656_22528.png,train/lbl/Yunnan_100_21_01_6656_22528.png
+train,train/img/Yunnan_100_21_01_9216_8704.png,train/lbl/Yunnan_100_21_01_9216_8704.png
+train,train/img/Yunnan_100_21_01_6144_41984.png,train/lbl/Yunnan_100_21_01_6144_41984.png
+train,train/img/Yunnan_100_21_01_17920_9216.png,train/lbl/Yunnan_100_21_01_17920_9216.png
+train,train/img/Yunnan_100_21_01_4096_5120.png,train/lbl/Yunnan_100_21_01_4096_5120.png
+train,train/img/Yunnan_100_21_01_3072_26624.png,train/lbl/Yunnan_100_21_01_3072_26624.png
+train,train/img/Yunnan_100_21_01_15360_20480.png,train/lbl/Yunnan_100_21_01_15360_20480.png
+train,train/img/Yunnan_100_21_01_15360_21504.png,train/lbl/Yunnan_100_21_01_15360_21504.png
+train,train/img/Yunnan_100_21_01_2048_30208.png,train/lbl/Yunnan_100_21_01_2048_30208.png
+train,train/img/Yunnan_100_21_01_512_0.png,train/lbl/Yunnan_100_21_01_512_0.png
+train,train/img/Yunnan_100_21_01_3072_23552.png,train/lbl/Yunnan_100_21_01_3072_23552.png
+train,train/img/Yunnan_100_21_01_7168_16384.png,train/lbl/Yunnan_100_21_01_7168_16384.png
+train,train/img/Yunnan_100_21_01_5632_16896.png,train/lbl/Yunnan_100_21_01_5632_16896.png
+train,train/img/Yunnan_100_21_01_17408_0.png,train/lbl/Yunnan_100_21_01_17408_0.png
+train,train/img/Yunnan_100_21_01_512_41472.png,train/lbl/Yunnan_100_21_01_512_41472.png
+train,train/img/Yunnan_100_21_01_6144_13312.png,train/lbl/Yunnan_100_21_01_6144_13312.png
+train,train/img/Yunnan_100_21_01_10240_43008.png,train/lbl/Yunnan_100_21_01_10240_43008.png
+train,train/img/Yunnan_100_21_01_1536_19456.png,train/lbl/Yunnan_100_21_01_1536_19456.png
+train,train/img/Yunnan_100_21_01_7168_12800.png,train/lbl/Yunnan_100_21_01_7168_12800.png
+train,train/img/Yunnan_100_21_01_19968_0.png,train/lbl/Yunnan_100_21_01_19968_0.png
+train,train/img/Yunnan_100_21_01_10752_16896.png,train/lbl/Yunnan_100_21_01_10752_16896.png
+train,train/img/Yunnan_100_21_01_6144_17408.png,train/lbl/Yunnan_100_21_01_6144_17408.png
+train,train/img/Yunnan_100_21_01_16896_1024.png,train/lbl/Yunnan_100_21_01_16896_1024.png
+train,train/img/Yunnan_100_21_01_6144_512.png,train/lbl/Yunnan_100_21_01_6144_512.png
+train,train/img/Yunnan_100_21_01_2048_21504.png,train/lbl/Yunnan_100_21_01_2048_21504.png
+train,train/img/Yunnan_100_21_01_19456_8704.png,train/lbl/Yunnan_100_21_01_19456_8704.png
+train,train/img/Yunnan_100_21_01_2048_17408.png,train/lbl/Yunnan_100_21_01_2048_17408.png
+train,train/img/Yunnan_100_21_01_18432_24064.png,train/lbl/Yunnan_100_21_01_18432_24064.png
+train,train/img/Yunnan_100_21_01_5632_45568.png,train/lbl/Yunnan_100_21_01_5632_45568.png
+train,train/img/Yunnan_100_21_01_5632_33280.png,train/lbl/Yunnan_100_21_01_5632_33280.png
+train,train/img/Yunnan_100_21_01_10240_36864.png,train/lbl/Yunnan_100_21_01_10240_36864.png
+train,train/img/Yunnan_100_21_01_4608_16384.png,train/lbl/Yunnan_100_21_01_4608_16384.png
+train,train/img/Yunnan_100_21_01_10752_34304.png,train/lbl/Yunnan_100_21_01_10752_34304.png
+train,train/img/Yunnan_100_21_01_15360_19968.png,train/lbl/Yunnan_100_21_01_15360_19968.png
+train,train/img/Yunnan_100_21_01_3584_33792.png,train/lbl/Yunnan_100_21_01_3584_33792.png
+train,train/img/Yunnan_100_21_01_6144_37888.png,train/lbl/Yunnan_100_21_01_6144_37888.png
+train,train/img/Yunnan_100_21_01_10240_23040.png,train/lbl/Yunnan_100_21_01_10240_23040.png
+train,train/img/Yunnan_100_21_01_10752_35840.png,train/lbl/Yunnan_100_21_01_10752_35840.png
+train,train/img/Yunnan_100_21_01_2048_18944.png,train/lbl/Yunnan_100_21_01_2048_18944.png
+train,train/img/Yunnan_100_21_01_7680_44032.png,train/lbl/Yunnan_100_21_01_7680_44032.png
+train,train/img/Yunnan_100_21_01_512_37376.png,train/lbl/Yunnan_100_21_01_512_37376.png
+train,train/img/Yunnan_100_21_01_10752_34816.png,train/lbl/Yunnan_100_21_01_10752_34816.png
+train,train/img/Yunnan_100_21_01_2560_41472.png,train/lbl/Yunnan_100_21_01_2560_41472.png
+train,train/img/Yunnan_100_21_01_7168_4608.png,train/lbl/Yunnan_100_21_01_7168_4608.png
+train,train/img/Yunnan_100_21_01_12288_39936.png,train/lbl/Yunnan_100_21_01_12288_39936.png
+train,train/img/Yunnan_100_21_01_512_2560.png,train/lbl/Yunnan_100_21_01_512_2560.png
+train,train/img/Yunnan_100_21_01_512_4096.png,train/lbl/Yunnan_100_21_01_512_4096.png
+train,train/img/Yunnan_100_21_01_17408_10752.png,train/lbl/Yunnan_100_21_01_17408_10752.png
+train,train/img/Yunnan_100_21_01_18432_38912.png,train/lbl/Yunnan_100_21_01_18432_38912.png
+train,train/img/Yunnan_100_21_01_1536_17920.png,train/lbl/Yunnan_100_21_01_1536_17920.png
+train,train/img/Yunnan_100_21_01_3584_23552.png,train/lbl/Yunnan_100_21_01_3584_23552.png
+train,train/img/Yunnan_100_21_01_5632_13824.png,train/lbl/Yunnan_100_21_01_5632_13824.png
+train,train/img/Yunnan_100_21_01_0_41472.png,train/lbl/Yunnan_100_21_01_0_41472.png
+train,train/img/Yunnan_100_21_01_4608_29696.png,train/lbl/Yunnan_100_21_01_4608_29696.png
+train,train/img/Yunnan_100_21_01_11264_5632.png,train/lbl/Yunnan_100_21_01_11264_5632.png
+train,train/img/Yunnan_100_21_01_9728_27648.png,train/lbl/Yunnan_100_21_01_9728_27648.png
+train,train/img/Yunnan_100_21_01_10752_3072.png,train/lbl/Yunnan_100_21_01_10752_3072.png
+train,train/img/Yunnan_100_21_01_5120_0.png,train/lbl/Yunnan_100_21_01_5120_0.png
+train,train/img/Yunnan_100_21_01_10240_37888.png,train/lbl/Yunnan_100_21_01_10240_37888.png
+train,train/img/Yunnan_100_21_01_6144_27136.png,train/lbl/Yunnan_100_21_01_6144_27136.png
+train,train/img/Yunnan_100_21_01_11776_1536.png,train/lbl/Yunnan_100_21_01_11776_1536.png
+train,train/img/Yunnan_100_21_01_3584_22016.png,train/lbl/Yunnan_100_21_01_3584_22016.png
+train,train/img/Yunnan_100_21_01_4608_32256.png,train/lbl/Yunnan_100_21_01_4608_32256.png
+train,train/img/Yunnan_100_21_01_18432_6656.png,train/lbl/Yunnan_100_21_01_18432_6656.png
+train,train/img/Yunnan_100_21_01_2048_6144.png,train/lbl/Yunnan_100_21_01_2048_6144.png
+train,train/img/Yunnan_100_21_01_13824_4096.png,train/lbl/Yunnan_100_21_01_13824_4096.png
+train,train/img/Yunnan_100_21_01_17408_34816.png,train/lbl/Yunnan_100_21_01_17408_34816.png
+train,train/img/Yunnan_100_21_01_2560_23040.png,train/lbl/Yunnan_100_21_01_2560_23040.png
+train,train/img/Yunnan_100_21_01_16896_10752.png,train/lbl/Yunnan_100_21_01_16896_10752.png
+train,train/img/Yunnan_100_21_01_6656_32256.png,train/lbl/Yunnan_100_21_01_6656_32256.png
+train,train/img/Yunnan_100_21_01_512_7168.png,train/lbl/Yunnan_100_21_01_512_7168.png
+train,train/img/Yunnan_100_21_01_3072_4608.png,train/lbl/Yunnan_100_21_01_3072_4608.png
+train,train/img/Yunnan_100_21_01_0_39424.png,train/lbl/Yunnan_100_21_01_0_39424.png
+train,train/img/Yunnan_100_21_01_0_33792.png,train/lbl/Yunnan_100_21_01_0_33792.png
+train,train/img/Yunnan_100_21_01_12800_36864.png,train/lbl/Yunnan_100_21_01_12800_36864.png
+train,train/img/Yunnan_100_21_01_2560_14336.png,train/lbl/Yunnan_100_21_01_2560_14336.png
+train,train/img/Yunnan_100_21_01_10752_30720.png,train/lbl/Yunnan_100_21_01_10752_30720.png
+train,train/img/Yunnan_100_21_01_6656_41472.png,train/lbl/Yunnan_100_21_01_6656_41472.png
+train,train/img/Yunnan_100_21_01_3584_24064.png,train/lbl/Yunnan_100_21_01_3584_24064.png
+train,train/img/Yunnan_100_21_01_0_17408.png,train/lbl/Yunnan_100_21_01_0_17408.png
+train,train/img/Yunnan_100_21_01_2560_30208.png,train/lbl/Yunnan_100_21_01_2560_30208.png
+train,train/img/Yunnan_100_21_01_2560_33792.png,train/lbl/Yunnan_100_21_01_2560_33792.png
+train,train/img/Yunnan_100_21_01_7680_20480.png,train/lbl/Yunnan_100_21_01_7680_20480.png
+train,train/img/Yunnan_100_21_01_16896_10240.png,train/lbl/Yunnan_100_21_01_16896_10240.png
+train,train/img/Yunnan_100_21_01_512_30208.png,train/lbl/Yunnan_100_21_01_512_30208.png
+train,train/img/Yunnan_100_21_01_17408_4096.png,train/lbl/Yunnan_100_21_01_17408_4096.png
+train,train/img/Yunnan_100_21_01_17408_14848.png,train/lbl/Yunnan_100_21_01_17408_14848.png
+train,train/img/Yunnan_100_21_01_1536_4608.png,train/lbl/Yunnan_100_21_01_1536_4608.png
+train,train/img/Yunnan_100_21_01_17408_1024.png,train/lbl/Yunnan_100_21_01_17408_1024.png
+train,train/img/Yunnan_100_21_01_4096_44544.png,train/lbl/Yunnan_100_21_01_4096_44544.png
+train,train/img/Yunnan_100_21_01_1024_23552.png,train/lbl/Yunnan_100_21_01_1024_23552.png
+train,train/img/Yunnan_100_21_01_7680_46080.png,train/lbl/Yunnan_100_21_01_7680_46080.png
+train,train/img/Yunnan_100_21_01_18432_5632.png,train/lbl/Yunnan_100_21_01_18432_5632.png
+train,train/img/Yunnan_100_21_01_2560_24576.png,train/lbl/Yunnan_100_21_01_2560_24576.png
+train,train/img/Yunnan_100_21_01_5632_40960.png,train/lbl/Yunnan_100_21_01_5632_40960.png
+train,train/img/Yunnan_100_21_01_14848_18432.png,train/lbl/Yunnan_100_21_01_14848_18432.png
+train,train/img/Yunnan_100_21_01_8192_17408.png,train/lbl/Yunnan_100_21_01_8192_17408.png
+train,train/img/Yunnan_100_21_01_14848_19968.png,train/lbl/Yunnan_100_21_01_14848_19968.png
+train,train/img/Yunnan_100_21_01_12288_43008.png,train/lbl/Yunnan_100_21_01_12288_43008.png
+train,train/img/Yunnan_100_21_01_15360_8192.png,train/lbl/Yunnan_100_21_01_15360_8192.png
+train,train/img/Yunnan_100_21_01_4096_9216.png,train/lbl/Yunnan_100_21_01_4096_9216.png
+train,train/img/Yunnan_100_21_01_3072_30208.png,train/lbl/Yunnan_100_21_01_3072_30208.png
+train,train/img/Yunnan_100_21_01_5632_32768.png,train/lbl/Yunnan_100_21_01_5632_32768.png
+train,train/img/Yunnan_100_21_01_10240_25088.png,train/lbl/Yunnan_100_21_01_10240_25088.png
+train,train/img/Yunnan_100_21_01_10240_2560.png,train/lbl/Yunnan_100_21_01_10240_2560.png
+train,train/img/Yunnan_100_21_01_2048_31744.png,train/lbl/Yunnan_100_21_01_2048_31744.png
+train,train/img/Yunnan_100_21_01_12288_17920.png,train/lbl/Yunnan_100_21_01_12288_17920.png
+train,train/img/Yunnan_100_21_01_0_23552.png,train/lbl/Yunnan_100_21_01_0_23552.png
+train,train/img/Yunnan_100_21_01_6144_25088.png,train/lbl/Yunnan_100_21_01_6144_25088.png
+train,train/img/Yunnan_100_21_01_3072_3584.png,train/lbl/Yunnan_100_21_01_3072_3584.png
+train,train/img/Yunnan_100_21_01_14848_4096.png,train/lbl/Yunnan_100_21_01_14848_4096.png
+train,train/img/Yunnan_100_21_01_16384_21504.png,train/lbl/Yunnan_100_21_01_16384_21504.png
+train,train/img/Yunnan_100_21_01_4608_37888.png,train/lbl/Yunnan_100_21_01_4608_37888.png
+train,train/img/Yunnan_100_21_01_8704_23552.png,train/lbl/Yunnan_100_21_01_8704_23552.png
+train,train/img/Yunnan_100_21_01_16384_39424.png,train/lbl/Yunnan_100_21_01_16384_39424.png
+train,train/img/Yunnan_100_21_01_17920_512.png,train/lbl/Yunnan_100_21_01_17920_512.png
+train,train/img/Yunnan_100_21_01_3072_34304.png,train/lbl/Yunnan_100_21_01_3072_34304.png
+train,train/img/Yunnan_100_21_01_9728_39424.png,train/lbl/Yunnan_100_21_01_9728_39424.png
+train,train/img/Yunnan_100_21_01_19456_4608.png,train/lbl/Yunnan_100_21_01_19456_4608.png
+train,train/img/Yunnan_100_21_01_4608_26112.png,train/lbl/Yunnan_100_21_01_4608_26112.png
+train,train/img/Yunnan_100_21_01_8704_22016.png,train/lbl/Yunnan_100_21_01_8704_22016.png
+train,train/img/Yunnan_100_21_01_2048_43008.png,train/lbl/Yunnan_100_21_01_2048_43008.png
+train,train/img/Yunnan_100_21_01_17408_13312.png,train/lbl/Yunnan_100_21_01_17408_13312.png
+train,train/img/Yunnan_100_21_01_13824_39936.png,train/lbl/Yunnan_100_21_01_13824_39936.png
+train,train/img/Yunnan_100_21_01_3584_512.png,train/lbl/Yunnan_100_21_01_3584_512.png
+train,train/img/Yunnan_100_21_01_12800_32256.png,train/lbl/Yunnan_100_21_01_12800_32256.png
+train,train/img/Yunnan_100_21_01_6656_39936.png,train/lbl/Yunnan_100_21_01_6656_39936.png
+train,train/img/Yunnan_100_21_01_0_16896.png,train/lbl/Yunnan_100_21_01_0_16896.png
+train,train/img/Yunnan_100_21_01_0_19968.png,train/lbl/Yunnan_100_21_01_0_19968.png
+train,train/img/Yunnan_100_21_01_15360_25600.png,train/lbl/Yunnan_100_21_01_15360_25600.png
+train,train/img/Yunnan_100_21_01_7680_12288.png,train/lbl/Yunnan_100_21_01_7680_12288.png
+train,train/img/Yunnan_100_21_01_1536_22016.png,train/lbl/Yunnan_100_21_01_1536_22016.png
+train,train/img/Yunnan_100_21_01_17920_46080.png,train/lbl/Yunnan_100_21_01_17920_46080.png
+train,train/img/Yunnan_100_21_01_12288_2560.png,train/lbl/Yunnan_100_21_01_12288_2560.png
+train,train/img/Yunnan_100_21_01_9216_39424.png,train/lbl/Yunnan_100_21_01_9216_39424.png
+train,train/img/Yunnan_100_21_01_0_31744.png,train/lbl/Yunnan_100_21_01_0_31744.png
+train,train/img/Yunnan_100_21_01_9216_28160.png,train/lbl/Yunnan_100_21_01_9216_28160.png
+train,train/img/Yunnan_100_21_01_15872_512.png,train/lbl/Yunnan_100_21_01_15872_512.png
+train,train/img/Yunnan_100_21_01_5632_19968.png,train/lbl/Yunnan_100_21_01_5632_19968.png
+train,train/img/Yunnan_100_21_01_5120_24064.png,train/lbl/Yunnan_100_21_01_5120_24064.png
+train,train/img/Yunnan_100_21_01_17408_8704.png,train/lbl/Yunnan_100_21_01_17408_8704.png
+train,train/img/Yunnan_100_21_01_7168_20480.png,train/lbl/Yunnan_100_21_01_7168_20480.png
+train,train/img/Yunnan_100_21_01_4608_12288.png,train/lbl/Yunnan_100_21_01_4608_12288.png
+train,train/img/Yunnan_100_21_01_2048_0.png,train/lbl/Yunnan_100_21_01_2048_0.png
+train,train/img/Yunnan_100_21_01_7680_45056.png,train/lbl/Yunnan_100_21_01_7680_45056.png
+train,train/img/Yunnan_100_21_01_2560_2048.png,train/lbl/Yunnan_100_21_01_2560_2048.png
+train,train/img/Yunnan_100_21_01_13312_35328.png,train/lbl/Yunnan_100_21_01_13312_35328.png
+train,train/img/Yunnan_100_21_01_14848_1536.png,train/lbl/Yunnan_100_21_01_14848_1536.png
+train,train/img/Yunnan_100_21_01_0_3072.png,train/lbl/Yunnan_100_21_01_0_3072.png
+train,train/img/Yunnan_100_21_01_1536_27136.png,train/lbl/Yunnan_100_21_01_1536_27136.png
+train,train/img/Yunnan_100_21_01_15872_35328.png,train/lbl/Yunnan_100_21_01_15872_35328.png
+train,train/img/Yunnan_100_21_01_0_7680.png,train/lbl/Yunnan_100_21_01_0_7680.png
+train,train/img/Yunnan_100_21_01_15360_512.png,train/lbl/Yunnan_100_21_01_15360_512.png
+train,train/img/Yunnan_100_21_01_1024_33280.png,train/lbl/Yunnan_100_21_01_1024_33280.png
+train,train/img/Yunnan_100_21_01_10240_14848.png,train/lbl/Yunnan_100_21_01_10240_14848.png
+train,train/img/Yunnan_100_21_01_19456_26624.png,train/lbl/Yunnan_100_21_01_19456_26624.png
+train,train/img/Yunnan_100_21_01_12288_2048.png,train/lbl/Yunnan_100_21_01_12288_2048.png
+train,train/img/Yunnan_100_21_01_1024_41984.png,train/lbl/Yunnan_100_21_01_1024_41984.png
+train,train/img/Yunnan_100_21_01_2048_33792.png,train/lbl/Yunnan_100_21_01_2048_33792.png
+train,train/img/Yunnan_100_21_01_7680_21504.png,train/lbl/Yunnan_100_21_01_7680_21504.png
+train,train/img/Yunnan_100_21_01_3584_34816.png,train/lbl/Yunnan_100_21_01_3584_34816.png
+train,train/img/Yunnan_100_21_01_10240_31232.png,train/lbl/Yunnan_100_21_01_10240_31232.png
+train,train/img/Yunnan_100_21_01_7168_39936.png,train/lbl/Yunnan_100_21_01_7168_39936.png
+train,train/img/Yunnan_100_21_01_5632_39936.png,train/lbl/Yunnan_100_21_01_5632_39936.png
+train,train/img/Yunnan_100_21_01_18432_4608.png,train/lbl/Yunnan_100_21_01_18432_4608.png
+train,train/img/Yunnan_100_21_01_7168_45568.png,train/lbl/Yunnan_100_21_01_7168_45568.png
+train,train/img/Yunnan_100_21_01_6144_14336.png,train/lbl/Yunnan_100_21_01_6144_14336.png
+train,train/img/Yunnan_100_21_01_5120_29696.png,train/lbl/Yunnan_100_21_01_5120_29696.png
+train,train/img/Yunnan_100_21_01_2048_25600.png,train/lbl/Yunnan_100_21_01_2048_25600.png
+train,train/img/Yunnan_100_21_01_2048_32768.png,train/lbl/Yunnan_100_21_01_2048_32768.png
+train,train/img/Yunnan_100_21_01_3584_45056.png,train/lbl/Yunnan_100_21_01_3584_45056.png
+train,train/img/Yunnan_100_21_01_4096_35840.png,train/lbl/Yunnan_100_21_01_4096_35840.png
+train,train/img/Yunnan_100_21_01_8704_10752.png,train/lbl/Yunnan_100_21_01_8704_10752.png
+train,train/img/Yunnan_100_21_01_6144_40448.png,train/lbl/Yunnan_100_21_01_6144_40448.png
+train,train/img/Yunnan_100_21_01_15360_39936.png,train/lbl/Yunnan_100_21_01_15360_39936.png
+train,train/img/Yunnan_100_21_01_7168_23552.png,train/lbl/Yunnan_100_21_01_7168_23552.png
+train,train/img/Yunnan_100_21_01_512_39424.png,train/lbl/Yunnan_100_21_01_512_39424.png
+train,train/img/Yunnan_100_21_01_8704_20992.png,train/lbl/Yunnan_100_21_01_8704_20992.png
+train,train/img/Yunnan_100_21_01_3584_41472.png,train/lbl/Yunnan_100_21_01_3584_41472.png
+train,train/img/Yunnan_100_21_01_2048_29696.png,train/lbl/Yunnan_100_21_01_2048_29696.png
+train,train/img/Yunnan_100_21_01_5632_11264.png,train/lbl/Yunnan_100_21_01_5632_11264.png
+train,train/img/Yunnan_100_21_01_10240_2048.png,train/lbl/Yunnan_100_21_01_10240_2048.png
+train,train/img/Yunnan_100_21_01_4096_44032.png,train/lbl/Yunnan_100_21_01_4096_44032.png
+train,train/img/Yunnan_100_21_01_1024_18432.png,train/lbl/Yunnan_100_21_01_1024_18432.png
+train,train/img/Yunnan_100_21_01_5632_23040.png,train/lbl/Yunnan_100_21_01_5632_23040.png
+train,train/img/Yunnan_100_21_01_15872_7680.png,train/lbl/Yunnan_100_21_01_15872_7680.png
+train,train/img/Yunnan_100_21_01_1536_43520.png,train/lbl/Yunnan_100_21_01_1536_43520.png
+train,train/img/Yunnan_100_21_01_6144_4608.png,train/lbl/Yunnan_100_21_01_6144_4608.png
+train,train/img/Yunnan_100_21_01_14336_1024.png,train/lbl/Yunnan_100_21_01_14336_1024.png
+train,train/img/Yunnan_100_21_01_3072_31744.png,train/lbl/Yunnan_100_21_01_3072_31744.png
+train,train/img/Yunnan_100_21_01_1536_8704.png,train/lbl/Yunnan_100_21_01_1536_8704.png
+train,train/img/Yunnan_100_21_01_2048_20992.png,train/lbl/Yunnan_100_21_01_2048_20992.png
+train,train/img/Yunnan_100_21_01_2560_9728.png,train/lbl/Yunnan_100_21_01_2560_9728.png
+train,train/img/Yunnan_100_21_01_18944_37888.png,train/lbl/Yunnan_100_21_01_18944_37888.png
+train,train/img/Yunnan_100_21_01_4096_6656.png,train/lbl/Yunnan_100_21_01_4096_6656.png
+train,train/img/Yunnan_100_21_01_11776_13824.png,train/lbl/Yunnan_100_21_01_11776_13824.png
+train,train/img/Yunnan_100_21_01_8192_12800.png,train/lbl/Yunnan_100_21_01_8192_12800.png
+train,train/img/Yunnan_100_21_01_16896_34304.png,train/lbl/Yunnan_100_21_01_16896_34304.png
+train,train/img/Yunnan_100_21_01_1024_36864.png,train/lbl/Yunnan_100_21_01_1024_36864.png
+train,train/img/Yunnan_100_21_01_15872_21504.png,train/lbl/Yunnan_100_21_01_15872_21504.png
+train,train/img/Yunnan_100_21_01_12800_35328.png,train/lbl/Yunnan_100_21_01_12800_35328.png
+train,train/img/Yunnan_100_21_01_512_32768.png,train/lbl/Yunnan_100_21_01_512_32768.png
+train,train/img/Yunnan_100_21_01_3072_24576.png,train/lbl/Yunnan_100_21_01_3072_24576.png
+train,train/img/Yunnan_100_21_01_2560_25088.png,train/lbl/Yunnan_100_21_01_2560_25088.png
+train,train/img/Yunnan_100_21_01_6656_21504.png,train/lbl/Yunnan_100_21_01_6656_21504.png
+train,train/img/Yunnan_100_21_01_18944_14848.png,train/lbl/Yunnan_100_21_01_18944_14848.png
+train,train/img/Yunnan_100_21_01_13312_6144.png,train/lbl/Yunnan_100_21_01_13312_6144.png
+train,train/img/Yunnan_100_21_01_9728_39936.png,train/lbl/Yunnan_100_21_01_9728_39936.png
+train,train/img/Yunnan_100_21_01_6144_44544.png,train/lbl/Yunnan_100_21_01_6144_44544.png
+train,train/img/Yunnan_100_21_01_1536_29696.png,train/lbl/Yunnan_100_21_01_1536_29696.png
+train,train/img/Yunnan_100_21_01_4608_10240.png,train/lbl/Yunnan_100_21_01_4608_10240.png
+train,train/img/Yunnan_100_21_01_2048_25088.png,train/lbl/Yunnan_100_21_01_2048_25088.png
+train,train/img/Yunnan_100_21_01_6656_15360.png,train/lbl/Yunnan_100_21_01_6656_15360.png
+train,train/img/Yunnan_100_21_01_11776_14848.png,train/lbl/Yunnan_100_21_01_11776_14848.png
+train,train/img/Yunnan_100_21_01_10752_31744.png,train/lbl/Yunnan_100_21_01_10752_31744.png
+train,train/img/Yunnan_100_21_01_9216_35840.png,train/lbl/Yunnan_100_21_01_9216_35840.png
+train,train/img/Yunnan_100_21_01_4096_18432.png,train/lbl/Yunnan_100_21_01_4096_18432.png
+train,train/img/Yunnan_100_21_01_3584_7168.png,train/lbl/Yunnan_100_21_01_3584_7168.png
+train,train/img/Yunnan_100_21_01_10240_39936.png,train/lbl/Yunnan_100_21_01_10240_39936.png
+train,train/img/Yunnan_100_21_01_7168_40448.png,train/lbl/Yunnan_100_21_01_7168_40448.png
+train,train/img/Yunnan_100_21_01_7168_29696.png,train/lbl/Yunnan_100_21_01_7168_29696.png
+train,train/img/Yunnan_100_21_01_8192_18432.png,train/lbl/Yunnan_100_21_01_8192_18432.png
+train,train/img/Yunnan_100_21_01_0_33280.png,train/lbl/Yunnan_100_21_01_0_33280.png
+train,train/img/Yunnan_100_21_01_16896_512.png,train/lbl/Yunnan_100_21_01_16896_512.png
+train,train/img/Yunnan_100_21_01_11264_30208.png,train/lbl/Yunnan_100_21_01_11264_30208.png
+train,train/img/Yunnan_100_21_01_12800_44032.png,train/lbl/Yunnan_100_21_01_12800_44032.png
+train,train/img/Yunnan_100_21_01_15360_2048.png,train/lbl/Yunnan_100_21_01_15360_2048.png
+train,train/img/Yunnan_100_21_01_1536_37888.png,train/lbl/Yunnan_100_21_01_1536_37888.png
+train,train/img/Yunnan_100_21_01_1536_23552.png,train/lbl/Yunnan_100_21_01_1536_23552.png
+train,train/img/Yunnan_100_21_01_14336_32256.png,train/lbl/Yunnan_100_21_01_14336_32256.png
+train,train/img/Yunnan_100_21_01_6656_16384.png,train/lbl/Yunnan_100_21_01_6656_16384.png
+train,train/img/Yunnan_100_21_01_6144_5632.png,train/lbl/Yunnan_100_21_01_6144_5632.png
+train,train/img/Yunnan_100_21_01_8192_14336.png,train/lbl/Yunnan_100_21_01_8192_14336.png
+train,train/img/Yunnan_100_21_01_7680_24064.png,train/lbl/Yunnan_100_21_01_7680_24064.png
+train,train/img/Yunnan_100_21_01_7168_1536.png,train/lbl/Yunnan_100_21_01_7168_1536.png
+train,train/img/Yunnan_100_21_01_9216_16896.png,train/lbl/Yunnan_100_21_01_9216_16896.png
+train,train/img/Yunnan_100_21_01_3584_39936.png,train/lbl/Yunnan_100_21_01_3584_39936.png
+train,train/img/Yunnan_100_21_01_9216_9728.png,train/lbl/Yunnan_100_21_01_9216_9728.png
+train,train/img/Yunnan_100_21_01_512_16384.png,train/lbl/Yunnan_100_21_01_512_16384.png
+train,train/img/Yunnan_100_21_01_7168_3072.png,train/lbl/Yunnan_100_21_01_7168_3072.png
+train,train/img/Yunnan_100_21_01_3584_4608.png,train/lbl/Yunnan_100_21_01_3584_4608.png
+train,train/img/Yunnan_100_21_01_10240_24064.png,train/lbl/Yunnan_100_21_01_10240_24064.png
+train,train/img/Yunnan_100_21_01_3584_5120.png,train/lbl/Yunnan_100_21_01_3584_5120.png
+train,train/img/Yunnan_100_21_01_4608_23040.png,train/lbl/Yunnan_100_21_01_4608_23040.png
+train,train/img/Yunnan_100_21_01_2048_43520.png,train/lbl/Yunnan_100_21_01_2048_43520.png
+train,train/img/Yunnan_100_21_01_8192_24064.png,train/lbl/Yunnan_100_21_01_8192_24064.png
+train,train/img/Yunnan_100_21_01_8192_9728.png,train/lbl/Yunnan_100_21_01_8192_9728.png
+train,train/img/Yunnan_100_21_01_15360_10752.png,train/lbl/Yunnan_100_21_01_15360_10752.png
+train,train/img/Yunnan_100_21_01_13312_33792.png,train/lbl/Yunnan_100_21_01_13312_33792.png
+train,train/img/Yunnan_100_21_01_6656_23552.png,train/lbl/Yunnan_100_21_01_6656_23552.png
+train,train/img/Yunnan_100_21_01_6144_6144.png,train/lbl/Yunnan_100_21_01_6144_6144.png
+train,train/img/Yunnan_100_21_01_15360_3072.png,train/lbl/Yunnan_100_21_01_15360_3072.png
+train,train/img/Yunnan_100_21_01_4608_16896.png,train/lbl/Yunnan_100_21_01_4608_16896.png
+train,train/img/Yunnan_100_21_01_12288_37376.png,train/lbl/Yunnan_100_21_01_12288_37376.png
+train,train/img/Yunnan_100_21_01_16384_13312.png,train/lbl/Yunnan_100_21_01_16384_13312.png
+train,train/img/Yunnan_100_21_01_12800_19968.png,train/lbl/Yunnan_100_21_01_12800_19968.png
+train,train/img/Yunnan_100_21_01_8192_13312.png,train/lbl/Yunnan_100_21_01_8192_13312.png
+train,train/img/Yunnan_100_21_01_6144_41472.png,train/lbl/Yunnan_100_21_01_6144_41472.png
+train,train/img/Yunnan_100_21_01_4096_28672.png,train/lbl/Yunnan_100_21_01_4096_28672.png
+train,train/img/Yunnan_100_21_01_15360_19456.png,train/lbl/Yunnan_100_21_01_15360_19456.png
+train,train/img/Yunnan_100_21_01_8704_16384.png,train/lbl/Yunnan_100_21_01_8704_16384.png
+train,train/img/Yunnan_100_21_01_5632_20480.png,train/lbl/Yunnan_100_21_01_5632_20480.png
+train,train/img/Yunnan_100_21_01_5632_12800.png,train/lbl/Yunnan_100_21_01_5632_12800.png
+train,train/img/Yunnan_100_21_01_6144_31232.png,train/lbl/Yunnan_100_21_01_6144_31232.png
+train,train/img/Yunnan_100_21_01_9216_10752.png,train/lbl/Yunnan_100_21_01_9216_10752.png
+train,train/img/Yunnan_100_21_01_12800_4608.png,train/lbl/Yunnan_100_21_01_12800_4608.png
+train,train/img/Yunnan_100_21_01_4608_44544.png,train/lbl/Yunnan_100_21_01_4608_44544.png
+train,train/img/Yunnan_100_21_01_2560_27648.png,train/lbl/Yunnan_100_21_01_2560_27648.png
+train,train/img/Yunnan_100_21_01_10240_30720.png,train/lbl/Yunnan_100_21_01_10240_30720.png
+train,train/img/Yunnan_100_21_01_1024_19456.png,train/lbl/Yunnan_100_21_01_1024_19456.png
+train,train/img/Yunnan_100_21_01_2048_2048.png,train/lbl/Yunnan_100_21_01_2048_2048.png
+train,train/img/Yunnan_100_21_01_0_3584.png,train/lbl/Yunnan_100_21_01_0_3584.png
+train,train/img/Yunnan_100_21_01_5632_29696.png,train/lbl/Yunnan_100_21_01_5632_29696.png
+train,train/img/Yunnan_100_21_01_512_28160.png,train/lbl/Yunnan_100_21_01_512_28160.png
+train,train/img/Yunnan_100_21_01_17920_14848.png,train/lbl/Yunnan_100_21_01_17920_14848.png
+train,train/img/Yunnan_100_21_01_17920_1024.png,train/lbl/Yunnan_100_21_01_17920_1024.png
+train,train/img/Yunnan_100_21_01_13312_42496.png,train/lbl/Yunnan_100_21_01_13312_42496.png
+train,train/img/Yunnan_100_21_01_11776_6656.png,train/lbl/Yunnan_100_21_01_11776_6656.png
+train,train/img/Yunnan_100_21_01_3072_45056.png,train/lbl/Yunnan_100_21_01_3072_45056.png
+train,train/img/Yunnan_100_21_01_512_34304.png,train/lbl/Yunnan_100_21_01_512_34304.png
+train,train/img/Yunnan_100_21_01_4096_26112.png,train/lbl/Yunnan_100_21_01_4096_26112.png
+train,train/img/Yunnan_100_21_01_15872_1536.png,train/lbl/Yunnan_100_21_01_15872_1536.png
+train,train/img/Yunnan_100_21_01_3584_40448.png,train/lbl/Yunnan_100_21_01_3584_40448.png
+train,train/img/Yunnan_100_21_01_10240_37376.png,train/lbl/Yunnan_100_21_01_10240_37376.png
+train,train/img/Yunnan_100_21_01_10240_4608.png,train/lbl/Yunnan_100_21_01_10240_4608.png
+train,train/img/Yunnan_100_21_01_6656_33792.png,train/lbl/Yunnan_100_21_01_6656_33792.png
+train,train/img/Yunnan_100_21_01_10240_42496.png,train/lbl/Yunnan_100_21_01_10240_42496.png
+train,train/img/Yunnan_100_21_01_17920_31744.png,train/lbl/Yunnan_100_21_01_17920_31744.png
+train,train/img/Yunnan_100_21_01_9216_10240.png,train/lbl/Yunnan_100_21_01_9216_10240.png
+train,train/img/Yunnan_100_21_01_2560_45056.png,train/lbl/Yunnan_100_21_01_2560_45056.png
+train,train/img/Yunnan_100_21_01_5632_32256.png,train/lbl/Yunnan_100_21_01_5632_32256.png
+train,train/img/Yunnan_100_21_01_8192_19968.png,train/lbl/Yunnan_100_21_01_8192_19968.png
+train,train/img/Yunnan_100_21_01_8192_5632.png,train/lbl/Yunnan_100_21_01_8192_5632.png
+train,train/img/Yunnan_100_21_01_17408_35328.png,train/lbl/Yunnan_100_21_01_17408_35328.png
+train,train/img/Yunnan_100_21_01_2048_26624.png,train/lbl/Yunnan_100_21_01_2048_26624.png
+train,train/img/Yunnan_100_21_01_2048_24064.png,train/lbl/Yunnan_100_21_01_2048_24064.png
+train,train/img/Yunnan_100_21_01_9728_10752.png,train/lbl/Yunnan_100_21_01_9728_10752.png
+train,train/img/Yunnan_100_21_01_1536_43008.png,train/lbl/Yunnan_100_21_01_1536_43008.png
+train,train/img/Yunnan_100_21_01_11776_39424.png,train/lbl/Yunnan_100_21_01_11776_39424.png
+train,train/img/Yunnan_100_21_01_17920_8192.png,train/lbl/Yunnan_100_21_01_17920_8192.png
+train,train/img/Yunnan_100_21_01_6656_12288.png,train/lbl/Yunnan_100_21_01_6656_12288.png
+train,train/img/Yunnan_100_21_01_0_18944.png,train/lbl/Yunnan_100_21_01_0_18944.png
+train,train/img/Yunnan_100_21_01_15360_23040.png,train/lbl/Yunnan_100_21_01_15360_23040.png
+train,train/img/Yunnan_100_21_01_2560_43008.png,train/lbl/Yunnan_100_21_01_2560_43008.png
+train,train/img/Yunnan_100_21_01_16384_38912.png,train/lbl/Yunnan_100_21_01_16384_38912.png
+train,train/img/Yunnan_100_21_01_7680_3584.png,train/lbl/Yunnan_100_21_01_7680_3584.png
+train,train/img/Yunnan_100_21_01_5632_25088.png,train/lbl/Yunnan_100_21_01_5632_25088.png
+train,train/img/Yunnan_100_21_01_1024_28672.png,train/lbl/Yunnan_100_21_01_1024_28672.png
+train,train/img/Yunnan_100_21_01_1024_21504.png,train/lbl/Yunnan_100_21_01_1024_21504.png
+train,train/img/Yunnan_100_21_01_5632_6144.png,train/lbl/Yunnan_100_21_01_5632_6144.png
+train,train/img/Yunnan_100_21_01_2048_1024.png,train/lbl/Yunnan_100_21_01_2048_1024.png
+train,train/img/Yunnan_100_21_01_19456_25600.png,train/lbl/Yunnan_100_21_01_19456_25600.png
+train,train/img/Yunnan_100_21_01_6144_30208.png,train/lbl/Yunnan_100_21_01_6144_30208.png
+train,train/img/Yunnan_100_21_01_15360_35328.png,train/lbl/Yunnan_100_21_01_15360_35328.png
+train,train/img/Yunnan_100_21_01_4608_9728.png,train/lbl/Yunnan_100_21_01_4608_9728.png
+train,train/img/Yunnan_100_21_01_2560_3584.png,train/lbl/Yunnan_100_21_01_2560_3584.png
+train,train/img/Yunnan_100_21_01_10240_22528.png,train/lbl/Yunnan_100_21_01_10240_22528.png
+train,train/img/Yunnan_100_21_01_14336_17920.png,train/lbl/Yunnan_100_21_01_14336_17920.png
+train,train/img/Yunnan_100_21_01_3584_1024.png,train/lbl/Yunnan_100_21_01_3584_1024.png
+train,train/img/Yunnan_100_21_01_12800_33792.png,train/lbl/Yunnan_100_21_01_12800_33792.png
+train,train/img/Yunnan_100_21_01_12288_39424.png,train/lbl/Yunnan_100_21_01_12288_39424.png
+train,train/img/Yunnan_100_21_01_10752_38912.png,train/lbl/Yunnan_100_21_01_10752_38912.png
+train,train/img/Yunnan_100_21_01_8704_21504.png,train/lbl/Yunnan_100_21_01_8704_21504.png
+train,train/img/Yunnan_100_21_01_15872_32256.png,train/lbl/Yunnan_100_21_01_15872_32256.png
+train,train/img/Yunnan_100_21_01_1024_4096.png,train/lbl/Yunnan_100_21_01_1024_4096.png
+train,train/img/Yunnan_100_21_01_512_16896.png,train/lbl/Yunnan_100_21_01_512_16896.png
+train,train/img/Yunnan_100_21_01_13312_0.png,train/lbl/Yunnan_100_21_01_13312_0.png
+train,train/img/Yunnan_100_21_01_9216_26112.png,train/lbl/Yunnan_100_21_01_9216_26112.png
+train,train/img/Yunnan_100_21_01_0_22016.png,train/lbl/Yunnan_100_21_01_0_22016.png
+train,train/img/Yunnan_100_21_01_17920_1536.png,train/lbl/Yunnan_100_21_01_17920_1536.png
+train,train/img/Yunnan_100_21_01_5632_44544.png,train/lbl/Yunnan_100_21_01_5632_44544.png
+train,train/img/Yunnan_100_21_01_16384_13824.png,train/lbl/Yunnan_100_21_01_16384_13824.png
+train,train/img/Yunnan_100_21_01_3072_11264.png,train/lbl/Yunnan_100_21_01_3072_11264.png
+train,train/img/Yunnan_100_21_01_17920_4096.png,train/lbl/Yunnan_100_21_01_17920_4096.png
+train,train/img/Yunnan_100_21_01_7680_13312.png,train/lbl/Yunnan_100_21_01_7680_13312.png
+train,train/img/Yunnan_100_21_01_10752_38400.png,train/lbl/Yunnan_100_21_01_10752_38400.png
+train,train/img/Yunnan_100_21_01_18944_7168.png,train/lbl/Yunnan_100_21_01_18944_7168.png
+train,train/img/Yunnan_100_21_01_8704_1536.png,train/lbl/Yunnan_100_21_01_8704_1536.png
+train,train/img/Yunnan_100_21_01_11264_43008.png,train/lbl/Yunnan_100_21_01_11264_43008.png
+train,train/img/Yunnan_100_21_01_9216_28672.png,train/lbl/Yunnan_100_21_01_9216_28672.png
+train,train/img/Yunnan_100_21_01_6144_43520.png,train/lbl/Yunnan_100_21_01_6144_43520.png
+train,train/img/Yunnan_100_21_01_512_31744.png,train/lbl/Yunnan_100_21_01_512_31744.png
+train,train/img/Yunnan_100_21_01_9728_41984.png,train/lbl/Yunnan_100_21_01_9728_41984.png
+train,train/img/Yunnan_100_21_01_0_20480.png,train/lbl/Yunnan_100_21_01_0_20480.png
+train,train/img/Yunnan_100_21_01_6144_2048.png,train/lbl/Yunnan_100_21_01_6144_2048.png
+train,train/img/Yunnan_100_21_01_512_9216.png,train/lbl/Yunnan_100_21_01_512_9216.png
+train,train/img/Yunnan_100_21_01_1536_5120.png,train/lbl/Yunnan_100_21_01_1536_5120.png
+train,train/img/Yunnan_100_21_01_1536_19968.png,train/lbl/Yunnan_100_21_01_1536_19968.png
+train,train/img/Yunnan_100_21_01_4096_16384.png,train/lbl/Yunnan_100_21_01_4096_16384.png
+train,train/img/Yunnan_100_21_01_6144_23040.png,train/lbl/Yunnan_100_21_01_6144_23040.png
+train,train/img/Yunnan_100_21_01_13312_39424.png,train/lbl/Yunnan_100_21_01_13312_39424.png
+train,train/img/Yunnan_100_21_01_6144_13824.png,train/lbl/Yunnan_100_21_01_6144_13824.png
+train,train/img/Yunnan_100_21_01_5120_18944.png,train/lbl/Yunnan_100_21_01_5120_18944.png
+train,train/img/Yunnan_100_21_01_2560_30720.png,train/lbl/Yunnan_100_21_01_2560_30720.png
+train,train/img/Yunnan_100_21_01_512_39936.png,train/lbl/Yunnan_100_21_01_512_39936.png
+train,train/img/Yunnan_100_21_01_19456_9728.png,train/lbl/Yunnan_100_21_01_19456_9728.png
+train,train/img/Yunnan_100_21_01_512_3584.png,train/lbl/Yunnan_100_21_01_512_3584.png
+train,train/img/Yunnan_100_21_01_7680_9728.png,train/lbl/Yunnan_100_21_01_7680_9728.png
+train,train/img/Yunnan_100_21_01_4608_32768.png,train/lbl/Yunnan_100_21_01_4608_32768.png
+train,train/img/Yunnan_100_21_01_9728_7168.png,train/lbl/Yunnan_100_21_01_9728_7168.png
+train,train/img/Yunnan_100_21_01_17408_41472.png,train/lbl/Yunnan_100_21_01_17408_41472.png
+train,train/img/Yunnan_100_21_01_2048_15872.png,train/lbl/Yunnan_100_21_01_2048_15872.png
+train,train/img/Yunnan_100_21_01_6656_24576.png,train/lbl/Yunnan_100_21_01_6656_24576.png
+train,train/img/Yunnan_100_21_01_12288_4608.png,train/lbl/Yunnan_100_21_01_12288_4608.png
+train,train/img/Yunnan_100_21_01_7680_28160.png,train/lbl/Yunnan_100_21_01_7680_28160.png
+train,train/img/Yunnan_100_21_01_12288_18432.png,train/lbl/Yunnan_100_21_01_12288_18432.png
+train,train/img/Yunnan_100_21_01_10240_39424.png,train/lbl/Yunnan_100_21_01_10240_39424.png
+train,train/img/Yunnan_100_21_01_10752_43008.png,train/lbl/Yunnan_100_21_01_10752_43008.png
+train,train/img/Yunnan_100_21_01_2560_23552.png,train/lbl/Yunnan_100_21_01_2560_23552.png
+train,train/img/Yunnan_100_21_01_8192_22016.png,train/lbl/Yunnan_100_21_01_8192_22016.png
+train,train/img/Yunnan_100_21_01_8192_20992.png,train/lbl/Yunnan_100_21_01_8192_20992.png
+train,train/img/Yunnan_100_21_01_10752_2560.png,train/lbl/Yunnan_100_21_01_10752_2560.png
+train,train/img/Yunnan_100_21_01_5120_25600.png,train/lbl/Yunnan_100_21_01_5120_25600.png
+train,train/img/Yunnan_100_21_01_16896_0.png,train/lbl/Yunnan_100_21_01_16896_0.png
+train,train/img/Yunnan_100_21_01_3584_32768.png,train/lbl/Yunnan_100_21_01_3584_32768.png
+train,train/img/Yunnan_100_21_01_19456_22016.png,train/lbl/Yunnan_100_21_01_19456_22016.png
+train,train/img/Yunnan_100_21_01_6656_2048.png,train/lbl/Yunnan_100_21_01_6656_2048.png
+train,train/img/Yunnan_100_21_01_18944_9728.png,train/lbl/Yunnan_100_21_01_18944_9728.png
+train,train/img/Yunnan_100_21_01_512_33792.png,train/lbl/Yunnan_100_21_01_512_33792.png
+train,train/img/Yunnan_100_21_01_1536_4096.png,train/lbl/Yunnan_100_21_01_1536_4096.png
+train,train/img/Yunnan_100_21_01_16384_10752.png,train/lbl/Yunnan_100_21_01_16384_10752.png
+train,train/img/Yunnan_100_21_01_0_0.png,train/lbl/Yunnan_100_21_01_0_0.png
+train,train/img/Yunnan_100_21_01_15872_0.png,train/lbl/Yunnan_100_21_01_15872_0.png
+train,train/img/Yunnan_100_21_01_9728_37888.png,train/lbl/Yunnan_100_21_01_9728_37888.png
+train,train/img/Yunnan_100_21_01_18432_36864.png,train/lbl/Yunnan_100_21_01_18432_36864.png
+train,train/img/Yunnan_100_21_01_5120_2048.png,train/lbl/Yunnan_100_21_01_5120_2048.png
+train,train/img/Yunnan_100_21_01_7680_1024.png,train/lbl/Yunnan_100_21_01_7680_1024.png
+train,train/img/Yunnan_100_21_01_11264_35840.png,train/lbl/Yunnan_100_21_01_11264_35840.png
+train,train/img/Yunnan_100_21_01_17920_15360.png,train/lbl/Yunnan_100_21_01_17920_15360.png
+train,train/img/Yunnan_100_21_01_10752_0.png,train/lbl/Yunnan_100_21_01_10752_0.png
+train,train/img/Yunnan_100_21_01_3072_30720.png,train/lbl/Yunnan_100_21_01_3072_30720.png
+train,train/img/Yunnan_100_21_01_2048_15360.png,train/lbl/Yunnan_100_21_01_2048_15360.png
+train,train/img/Yunnan_100_21_01_1024_16384.png,train/lbl/Yunnan_100_21_01_1024_16384.png
+train,train/img/Yunnan_100_21_01_9216_36352.png,train/lbl/Yunnan_100_21_01_9216_36352.png
+train,train/img/Yunnan_100_21_01_11776_12288.png,train/lbl/Yunnan_100_21_01_11776_12288.png
+train,train/img/Yunnan_100_21_01_3072_9216.png,train/lbl/Yunnan_100_21_01_3072_9216.png
+train,train/img/Yunnan_100_21_01_7168_2560.png,train/lbl/Yunnan_100_21_01_7168_2560.png
+train,train/img/Yunnan_100_21_01_13312_17920.png,train/lbl/Yunnan_100_21_01_13312_17920.png
+train,train/img/Yunnan_100_21_01_10240_30208.png,train/lbl/Yunnan_100_21_01_10240_30208.png
+train,train/img/Yunnan_100_21_01_10752_2048.png,train/lbl/Yunnan_100_21_01_10752_2048.png
+train,train/img/Yunnan_100_21_01_14848_44032.png,train/lbl/Yunnan_100_21_01_14848_44032.png
+train,train/img/Yunnan_100_21_01_7680_0.png,train/lbl/Yunnan_100_21_01_7680_0.png
+train,train/img/Yunnan_100_21_01_1536_17408.png,train/lbl/Yunnan_100_21_01_1536_17408.png
+train,train/img/Yunnan_100_21_01_7168_43008.png,train/lbl/Yunnan_100_21_01_7168_43008.png
+train,train/img/Yunnan_100_21_01_18944_5120.png,train/lbl/Yunnan_100_21_01_18944_5120.png
+train,train/img/Yunnan_100_21_01_4608_44032.png,train/lbl/Yunnan_100_21_01_4608_44032.png
+train,train/img/Yunnan_100_21_01_6144_33792.png,train/lbl/Yunnan_100_21_01_6144_33792.png
+train,train/img/Yunnan_100_21_01_18944_4096.png,train/lbl/Yunnan_100_21_01_18944_4096.png
+train,train/img/Yunnan_100_21_01_1536_29184.png,train/lbl/Yunnan_100_21_01_1536_29184.png
+train,train/img/Yunnan_100_21_01_6656_30720.png,train/lbl/Yunnan_100_21_01_6656_30720.png
+train,train/img/Yunnan_100_21_01_11264_27136.png,train/lbl/Yunnan_100_21_01_11264_27136.png
+train,train/img/Yunnan_100_21_01_0_32768.png,train/lbl/Yunnan_100_21_01_0_32768.png
+train,train/img/Yunnan_100_21_01_19456_3584.png,train/lbl/Yunnan_100_21_01_19456_3584.png
+train,train/img/Yunnan_100_21_01_11776_34816.png,train/lbl/Yunnan_100_21_01_11776_34816.png
+train,train/img/Yunnan_100_21_01_7680_24576.png,train/lbl/Yunnan_100_21_01_7680_24576.png
+train,train/img/Yunnan_100_21_01_11264_34816.png,train/lbl/Yunnan_100_21_01_11264_34816.png
+train,train/img/Yunnan_100_21_01_7680_45568.png,train/lbl/Yunnan_100_21_01_7680_45568.png
+train,train/img/Yunnan_100_21_01_11264_36352.png,train/lbl/Yunnan_100_21_01_11264_36352.png
+train,train/img/Yunnan_100_21_01_19456_43520.png,train/lbl/Yunnan_100_21_01_19456_43520.png
+train,train/img/Yunnan_100_21_01_6144_3584.png,train/lbl/Yunnan_100_21_01_6144_3584.png
+train,train/img/Yunnan_100_21_01_4096_31232.png,train/lbl/Yunnan_100_21_01_4096_31232.png
+train,train/img/Yunnan_100_21_01_18944_25600.png,train/lbl/Yunnan_100_21_01_18944_25600.png
+train,train/img/Yunnan_100_21_01_10240_34304.png,train/lbl/Yunnan_100_21_01_10240_34304.png
+train,train/img/Yunnan_100_21_01_7168_1024.png,train/lbl/Yunnan_100_21_01_7168_1024.png
+train,train/img/Yunnan_100_21_01_2560_28672.png,train/lbl/Yunnan_100_21_01_2560_28672.png
+train,train/img/Yunnan_100_21_01_12800_18432.png,train/lbl/Yunnan_100_21_01_12800_18432.png
+train,train/img/Yunnan_100_21_01_12288_20480.png,train/lbl/Yunnan_100_21_01_12288_20480.png
+train,train/img/Yunnan_100_21_01_6656_14848.png,train/lbl/Yunnan_100_21_01_6656_14848.png
+train,train/img/Yunnan_100_21_01_10752_22528.png,train/lbl/Yunnan_100_21_01_10752_22528.png
+train,train/img/Yunnan_100_21_01_4608_10752.png,train/lbl/Yunnan_100_21_01_4608_10752.png
+train,train/img/Yunnan_100_21_01_6656_0.png,train/lbl/Yunnan_100_21_01_6656_0.png
+train,train/img/Yunnan_100_21_01_11776_17408.png,train/lbl/Yunnan_100_21_01_11776_17408.png
+train,train/img/Yunnan_100_21_01_0_4096.png,train/lbl/Yunnan_100_21_01_0_4096.png
+train,train/img/Yunnan_100_21_01_1024_34304.png,train/lbl/Yunnan_100_21_01_1024_34304.png
+train,train/img/Yunnan_100_21_01_5632_1536.png,train/lbl/Yunnan_100_21_01_5632_1536.png
+train,train/img/Yunnan_100_21_01_2560_0.png,train/lbl/Yunnan_100_21_01_2560_0.png
+train,train/img/Yunnan_100_21_01_5120_20992.png,train/lbl/Yunnan_100_21_01_5120_20992.png
+train,train/img/Yunnan_100_21_01_7168_25600.png,train/lbl/Yunnan_100_21_01_7168_25600.png
+train,train/img/Yunnan_100_21_01_9216_25088.png,train/lbl/Yunnan_100_21_01_9216_25088.png
+train,train/img/Yunnan_100_21_01_18432_8192.png,train/lbl/Yunnan_100_21_01_18432_8192.png
+train,train/img/Yunnan_100_21_01_18432_21504.png,train/lbl/Yunnan_100_21_01_18432_21504.png
+train,train/img/Yunnan_100_21_01_0_30208.png,train/lbl/Yunnan_100_21_01_0_30208.png
+train,train/img/Yunnan_100_21_01_3072_9728.png,train/lbl/Yunnan_100_21_01_3072_9728.png
+train,train/img/Yunnan_100_21_01_5120_41472.png,train/lbl/Yunnan_100_21_01_5120_41472.png
+train,train/img/Yunnan_100_21_01_4608_33280.png,train/lbl/Yunnan_100_21_01_4608_33280.png
+train,train/img/Yunnan_100_21_01_7168_19456.png,train/lbl/Yunnan_100_21_01_7168_19456.png
+train,train/img/Yunnan_100_21_01_15872_19456.png,train/lbl/Yunnan_100_21_01_15872_19456.png
+train,train/img/Yunnan_100_21_01_512_8192.png,train/lbl/Yunnan_100_21_01_512_8192.png
+train,train/img/Yunnan_100_21_01_7680_512.png,train/lbl/Yunnan_100_21_01_7680_512.png
+train,train/img/Yunnan_100_21_01_15872_8192.png,train/lbl/Yunnan_100_21_01_15872_8192.png
+train,train/img/Yunnan_100_21_01_17920_23040.png,train/lbl/Yunnan_100_21_01_17920_23040.png
+train,train/img/Yunnan_100_21_01_13824_18432.png,train/lbl/Yunnan_100_21_01_13824_18432.png
+train,train/img/Yunnan_100_21_01_9728_16896.png,train/lbl/Yunnan_100_21_01_9728_16896.png
+train,train/img/Yunnan_100_21_01_6656_9728.png,train/lbl/Yunnan_100_21_01_6656_9728.png
+train,train/img/Yunnan_100_21_01_17920_0.png,train/lbl/Yunnan_100_21_01_17920_0.png
+train,train/img/Yunnan_100_21_01_16384_2048.png,train/lbl/Yunnan_100_21_01_16384_2048.png
+train,train/img/Yunnan_100_21_01_7680_33280.png,train/lbl/Yunnan_100_21_01_7680_33280.png
+train,train/img/Yunnan_100_21_01_11264_4096.png,train/lbl/Yunnan_100_21_01_11264_4096.png
+train,train/img/Yunnan_100_21_01_0_26112.png,train/lbl/Yunnan_100_21_01_0_26112.png
+train,train/img/Yunnan_100_21_01_4096_17408.png,train/lbl/Yunnan_100_21_01_4096_17408.png
+train,train/img/Yunnan_100_21_01_6656_1024.png,train/lbl/Yunnan_100_21_01_6656_1024.png
+train,train/img/Yunnan_100_21_01_2560_35328.png,train/lbl/Yunnan_100_21_01_2560_35328.png
+train,train/img/Yunnan_100_21_01_10240_22016.png,train/lbl/Yunnan_100_21_01_10240_22016.png
+train,train/img/Yunnan_100_21_01_13824_35328.png,train/lbl/Yunnan_100_21_01_13824_35328.png
+train,train/img/Yunnan_100_21_01_8704_28160.png,train/lbl/Yunnan_100_21_01_8704_28160.png
+train,train/img/Yunnan_100_21_01_13824_4608.png,train/lbl/Yunnan_100_21_01_13824_4608.png
+train,train/img/Yunnan_100_21_01_512_8704.png,train/lbl/Yunnan_100_21_01_512_8704.png
+train,train/img/Yunnan_100_21_01_15872_20480.png,train/lbl/Yunnan_100_21_01_15872_20480.png
+train,train/img/Yunnan_100_21_01_8704_31232.png,train/lbl/Yunnan_100_21_01_8704_31232.png
+train,train/img/Yunnan_100_21_01_9728_27136.png,train/lbl/Yunnan_100_21_01_9728_27136.png
+train,train/img/Yunnan_100_21_01_5632_26112.png,train/lbl/Yunnan_100_21_01_5632_26112.png
+train,train/img/Yunnan_100_21_01_8192_1024.png,train/lbl/Yunnan_100_21_01_8192_1024.png
+train,train/img/Yunnan_100_21_01_5120_12800.png,train/lbl/Yunnan_100_21_01_5120_12800.png
+train,train/img/Yunnan_100_21_01_2048_28672.png,train/lbl/Yunnan_100_21_01_2048_28672.png
+train,train/img/Yunnan_100_21_01_7168_41472.png,train/lbl/Yunnan_100_21_01_7168_41472.png
+train,train/img/Yunnan_100_21_01_7680_22016.png,train/lbl/Yunnan_100_21_01_7680_22016.png
+train,train/img/Yunnan_100_21_01_17920_24064.png,train/lbl/Yunnan_100_21_01_17920_24064.png
+train,train/img/Yunnan_100_21_01_16384_18944.png,train/lbl/Yunnan_100_21_01_16384_18944.png
+train,train/img/Yunnan_100_21_01_7168_29184.png,train/lbl/Yunnan_100_21_01_7168_29184.png
+train,train/img/Yunnan_100_21_01_6656_31232.png,train/lbl/Yunnan_100_21_01_6656_31232.png
+train,train/img/Yunnan_100_21_01_15872_34304.png,train/lbl/Yunnan_100_21_01_15872_34304.png
+train,train/img/Yunnan_100_21_01_16896_14336.png,train/lbl/Yunnan_100_21_01_16896_14336.png
+train,train/img/Yunnan_100_21_01_10240_34816.png,train/lbl/Yunnan_100_21_01_10240_34816.png
+train,train/img/Yunnan_100_21_01_8704_24064.png,train/lbl/Yunnan_100_21_01_8704_24064.png
+train,train/img/Yunnan_100_21_01_5632_31744.png,train/lbl/Yunnan_100_21_01_5632_31744.png
+train,train/img/Yunnan_100_21_01_18944_5632.png,train/lbl/Yunnan_100_21_01_18944_5632.png
+train,train/img/Yunnan_100_21_01_512_15872.png,train/lbl/Yunnan_100_21_01_512_15872.png
+train,train/img/Yunnan_100_21_01_3072_1536.png,train/lbl/Yunnan_100_21_01_3072_1536.png
+train,train/img/Yunnan_100_21_01_1024_38912.png,train/lbl/Yunnan_100_21_01_1024_38912.png
+train,train/img/Yunnan_100_21_01_16896_3072.png,train/lbl/Yunnan_100_21_01_16896_3072.png
+train,train/img/Yunnan_100_21_01_2560_42496.png,train/lbl/Yunnan_100_21_01_2560_42496.png
+train,train/img/Yunnan_100_21_01_2560_44544.png,train/lbl/Yunnan_100_21_01_2560_44544.png
+train,train/img/Yunnan_100_21_01_10240_8192.png,train/lbl/Yunnan_100_21_01_10240_8192.png
+train,train/img/Yunnan_100_21_01_9216_18944.png,train/lbl/Yunnan_100_21_01_9216_18944.png
+train,train/img/Yunnan_100_21_01_18944_512.png,train/lbl/Yunnan_100_21_01_18944_512.png
+train,train/img/Yunnan_100_21_01_5632_4608.png,train/lbl/Yunnan_100_21_01_5632_4608.png
+train,train/img/Yunnan_100_21_01_5632_8704.png,train/lbl/Yunnan_100_21_01_5632_8704.png
+train,train/img/Yunnan_100_21_01_5632_7168.png,train/lbl/Yunnan_100_21_01_5632_7168.png
+train,train/img/Yunnan_100_21_01_0_23040.png,train/lbl/Yunnan_100_21_01_0_23040.png
+train,train/img/Yunnan_100_21_01_16384_20480.png,train/lbl/Yunnan_100_21_01_16384_20480.png
+train,train/img/Yunnan_100_21_01_4608_34304.png,train/lbl/Yunnan_100_21_01_4608_34304.png
+train,train/img/Yunnan_100_21_01_2048_3584.png,train/lbl/Yunnan_100_21_01_2048_3584.png
+train,train/img/Yunnan_100_21_01_0_40960.png,train/lbl/Yunnan_100_21_01_0_40960.png
+train,train/img/Yunnan_100_21_01_11264_31232.png,train/lbl/Yunnan_100_21_01_11264_31232.png
+train,train/img/Yunnan_100_21_01_16896_22528.png,train/lbl/Yunnan_100_21_01_16896_22528.png
+train,train/img/Yunnan_100_21_01_2560_20480.png,train/lbl/Yunnan_100_21_01_2560_20480.png
+train,train/img/Yunnan_100_21_01_13824_2048.png,train/lbl/Yunnan_100_21_01_13824_2048.png
+train,train/img/Yunnan_100_21_01_512_21504.png,train/lbl/Yunnan_100_21_01_512_21504.png
+train,train/img/Yunnan_100_21_01_17408_10240.png,train/lbl/Yunnan_100_21_01_17408_10240.png
+train,train/img/Yunnan_100_21_01_4096_13312.png,train/lbl/Yunnan_100_21_01_4096_13312.png
+train,train/img/Yunnan_100_21_01_2048_26112.png,train/lbl/Yunnan_100_21_01_2048_26112.png
+train,train/img/Yunnan_100_21_01_8704_25088.png,train/lbl/Yunnan_100_21_01_8704_25088.png
+train,train/img/Yunnan_100_21_01_3584_41984.png,train/lbl/Yunnan_100_21_01_3584_41984.png
+train,train/img/Yunnan_100_21_01_4096_12800.png,train/lbl/Yunnan_100_21_01_4096_12800.png
+train,train/img/Yunnan_100_21_01_9728_43008.png,train/lbl/Yunnan_100_21_01_9728_43008.png
+train,train/img/Yunnan_100_21_01_9728_15360.png,train/lbl/Yunnan_100_21_01_9728_15360.png
+train,train/img/Yunnan_100_21_01_7168_10240.png,train/lbl/Yunnan_100_21_01_7168_10240.png
+train,train/img/Yunnan_100_21_01_6144_0.png,train/lbl/Yunnan_100_21_01_6144_0.png
+train,train/img/Yunnan_100_21_01_13312_3584.png,train/lbl/Yunnan_100_21_01_13312_3584.png
+train,train/img/Yunnan_100_21_01_1536_24576.png,train/lbl/Yunnan_100_21_01_1536_24576.png
+train,train/img/Yunnan_100_21_01_0_25088.png,train/lbl/Yunnan_100_21_01_0_25088.png
+train,train/img/Yunnan_100_21_01_6144_21504.png,train/lbl/Yunnan_100_21_01_6144_21504.png
+train,train/img/Yunnan_100_21_01_1536_13824.png,train/lbl/Yunnan_100_21_01_1536_13824.png
+train,train/img/Yunnan_100_21_01_2560_512.png,train/lbl/Yunnan_100_21_01_2560_512.png
+train,train/img/Yunnan_100_21_01_7680_5120.png,train/lbl/Yunnan_100_21_01_7680_5120.png
+train,train/img/Yunnan_100_21_01_9216_25600.png,train/lbl/Yunnan_100_21_01_9216_25600.png
+train,train/img/Yunnan_100_21_01_12288_38912.png,train/lbl/Yunnan_100_21_01_12288_38912.png
+train,train/img/Yunnan_100_21_01_11264_7680.png,train/lbl/Yunnan_100_21_01_11264_7680.png
+train,train/img/Yunnan_100_21_01_1024_23040.png,train/lbl/Yunnan_100_21_01_1024_23040.png
+train,train/img/Yunnan_100_21_01_19456_5632.png,train/lbl/Yunnan_100_21_01_19456_5632.png
+train,train/img/Yunnan_100_21_01_0_28672.png,train/lbl/Yunnan_100_21_01_0_28672.png
+train,train/img/Yunnan_100_21_01_1536_512.png,train/lbl/Yunnan_100_21_01_1536_512.png
+train,train/img/Yunnan_100_21_01_6656_2560.png,train/lbl/Yunnan_100_21_01_6656_2560.png
+train,train/img/Yunnan_100_21_01_8704_16896.png,train/lbl/Yunnan_100_21_01_8704_16896.png
+train,train/img/Yunnan_100_21_01_2560_7168.png,train/lbl/Yunnan_100_21_01_2560_7168.png
+train,train/img/Yunnan_100_21_01_7168_31232.png,train/lbl/Yunnan_100_21_01_7168_31232.png
+train,train/img/Yunnan_100_21_01_1536_30720.png,train/lbl/Yunnan_100_21_01_1536_30720.png
+train,train/img/Yunnan_100_21_01_17408_15872.png,train/lbl/Yunnan_100_21_01_17408_15872.png
+train,train/img/Yunnan_100_21_01_9728_3584.png,train/lbl/Yunnan_100_21_01_9728_3584.png
+train,train/img/Yunnan_100_21_01_12288_34304.png,train/lbl/Yunnan_100_21_01_12288_34304.png
+train,train/img/Yunnan_100_21_01_11776_5632.png,train/lbl/Yunnan_100_21_01_11776_5632.png
+train,train/img/Yunnan_100_21_01_6144_24576.png,train/lbl/Yunnan_100_21_01_6144_24576.png
+train,train/img/Yunnan_100_21_01_1024_18944.png,train/lbl/Yunnan_100_21_01_1024_18944.png
+train,train/img/Yunnan_100_21_01_5120_8704.png,train/lbl/Yunnan_100_21_01_5120_8704.png
+train,train/img/Yunnan_100_21_01_10240_26624.png,train/lbl/Yunnan_100_21_01_10240_26624.png
+train,train/img/Yunnan_100_21_01_8704_10240.png,train/lbl/Yunnan_100_21_01_8704_10240.png
+train,train/img/Yunnan_100_21_01_14336_25088.png,train/lbl/Yunnan_100_21_01_14336_25088.png
+train,train/img/Yunnan_100_21_01_4096_20480.png,train/lbl/Yunnan_100_21_01_4096_20480.png
+train,train/img/Yunnan_100_21_01_10240_5120.png,train/lbl/Yunnan_100_21_01_10240_5120.png
+train,train/img/Yunnan_100_21_01_17408_31744.png,train/lbl/Yunnan_100_21_01_17408_31744.png
+train,train/img/Yunnan_100_21_01_512_23552.png,train/lbl/Yunnan_100_21_01_512_23552.png
+train,train/img/Yunnan_100_21_01_10752_8192.png,train/lbl/Yunnan_100_21_01_10752_8192.png
+train,train/img/Yunnan_100_21_01_10240_36352.png,train/lbl/Yunnan_100_21_01_10240_36352.png
+train,train/img/Yunnan_100_21_01_7680_30720.png,train/lbl/Yunnan_100_21_01_7680_30720.png
+train,train/img/Yunnan_100_21_01_2560_22528.png,train/lbl/Yunnan_100_21_01_2560_22528.png
+train,train/img/Yunnan_100_21_01_17920_11264.png,train/lbl/Yunnan_100_21_01_17920_11264.png
+train,train/img/Yunnan_100_21_01_4096_30720.png,train/lbl/Yunnan_100_21_01_4096_30720.png
+train,train/img/Yunnan_100_21_01_11776_3072.png,train/lbl/Yunnan_100_21_01_11776_3072.png
+train,train/img/Yunnan_100_21_01_13824_34304.png,train/lbl/Yunnan_100_21_01_13824_34304.png
+train,train/img/Yunnan_100_21_01_12800_31744.png,train/lbl/Yunnan_100_21_01_12800_31744.png
+train,train/img/Yunnan_100_21_01_18944_22528.png,train/lbl/Yunnan_100_21_01_18944_22528.png
+train,train/img/Yunnan_100_21_01_9216_33792.png,train/lbl/Yunnan_100_21_01_9216_33792.png
+train,train/img/Yunnan_100_21_01_2048_44032.png,train/lbl/Yunnan_100_21_01_2048_44032.png
+train,train/img/Yunnan_100_21_01_1024_40448.png,train/lbl/Yunnan_100_21_01_1024_40448.png
+train,train/img/Yunnan_100_21_01_3072_35840.png,train/lbl/Yunnan_100_21_01_3072_35840.png
+train,train/img/Yunnan_100_21_01_8192_20480.png,train/lbl/Yunnan_100_21_01_8192_20480.png
+train,train/img/Yunnan_100_21_01_4608_5632.png,train/lbl/Yunnan_100_21_01_4608_5632.png
+train,train/img/Yunnan_100_21_01_19456_25088.png,train/lbl/Yunnan_100_21_01_19456_25088.png
+train,train/img/Yunnan_100_21_01_3072_33792.png,train/lbl/Yunnan_100_21_01_3072_33792.png
+train,train/img/Yunnan_100_21_01_5120_30720.png,train/lbl/Yunnan_100_21_01_5120_30720.png
+train,train/img/Yunnan_100_21_01_7168_30208.png,train/lbl/Yunnan_100_21_01_7168_30208.png
+train,train/img/Yunnan_100_21_01_5632_17408.png,train/lbl/Yunnan_100_21_01_5632_17408.png
+train,train/img/Yunnan_100_21_01_10752_10752.png,train/lbl/Yunnan_100_21_01_10752_10752.png
+train,train/img/Yunnan_100_21_01_1024_39936.png,train/lbl/Yunnan_100_21_01_1024_39936.png
+train,train/img/Yunnan_100_21_01_18432_35328.png,train/lbl/Yunnan_100_21_01_18432_35328.png
+train,train/img/Yunnan_100_21_01_4608_33792.png,train/lbl/Yunnan_100_21_01_4608_33792.png
+train,train/img/Yunnan_100_21_01_7168_18432.png,train/lbl/Yunnan_100_21_01_7168_18432.png
+train,train/img/Yunnan_100_21_01_10240_17408.png,train/lbl/Yunnan_100_21_01_10240_17408.png
+train,train/img/Yunnan_100_21_01_2560_44032.png,train/lbl/Yunnan_100_21_01_2560_44032.png
+train,train/img/Yunnan_100_21_01_7168_512.png,train/lbl/Yunnan_100_21_01_7168_512.png
+train,train/img/Yunnan_100_21_01_3584_21504.png,train/lbl/Yunnan_100_21_01_3584_21504.png
+train,train/img/Yunnan_100_21_01_6144_22528.png,train/lbl/Yunnan_100_21_01_6144_22528.png
+train,train/img/Yunnan_100_21_01_6144_38400.png,train/lbl/Yunnan_100_21_01_6144_38400.png
+train,train/img/Yunnan_100_21_01_1024_32768.png,train/lbl/Yunnan_100_21_01_1024_32768.png
+train,train/img/Yunnan_100_21_01_3072_35328.png,train/lbl/Yunnan_100_21_01_3072_35328.png
+train,train/img/Yunnan_100_21_01_15872_20992.png,train/lbl/Yunnan_100_21_01_15872_20992.png
+train,train/img/Yunnan_100_21_01_13824_3072.png,train/lbl/Yunnan_100_21_01_13824_3072.png
+train,train/img/Yunnan_100_21_01_3584_1536.png,train/lbl/Yunnan_100_21_01_3584_1536.png
+train,train/img/Yunnan_100_21_01_0_7168.png,train/lbl/Yunnan_100_21_01_0_7168.png
+train,train/img/Yunnan_100_21_01_1536_41984.png,train/lbl/Yunnan_100_21_01_1536_41984.png
+train,train/img/Yunnan_100_21_01_5120_32256.png,train/lbl/Yunnan_100_21_01_5120_32256.png
+train,train/img/Yunnan_100_21_01_11776_38912.png,train/lbl/Yunnan_100_21_01_11776_38912.png
+train,train/img/Yunnan_100_21_01_1024_27136.png,train/lbl/Yunnan_100_21_01_1024_27136.png
+train,train/img/Yunnan_100_21_01_0_18432.png,train/lbl/Yunnan_100_21_01_0_18432.png
+train,train/img/Yunnan_100_21_01_3072_24064.png,train/lbl/Yunnan_100_21_01_3072_24064.png
+train,train/img/Yunnan_100_21_01_7168_16896.png,train/lbl/Yunnan_100_21_01_7168_16896.png
+train,train/img/Yunnan_100_21_01_10240_11264.png,train/lbl/Yunnan_100_21_01_10240_11264.png
+train,train/img/Yunnan_100_21_01_13824_16896.png,train/lbl/Yunnan_100_21_01_13824_16896.png
+train,train/img/Yunnan_100_21_01_9728_12288.png,train/lbl/Yunnan_100_21_01_9728_12288.png
+train,train/img/Yunnan_100_21_01_17408_9216.png,train/lbl/Yunnan_100_21_01_17408_9216.png
+train,train/img/Yunnan_100_21_01_9216_20992.png,train/lbl/Yunnan_100_21_01_9216_20992.png
+train,train/img/Yunnan_100_21_01_5120_8192.png,train/lbl/Yunnan_100_21_01_5120_8192.png
+train,train/img/Yunnan_100_21_01_9216_7680.png,train/lbl/Yunnan_100_21_01_9216_7680.png
+train,train/img/Yunnan_100_21_01_4096_1536.png,train/lbl/Yunnan_100_21_01_4096_1536.png
+train,train/img/Yunnan_100_21_01_15360_18944.png,train/lbl/Yunnan_100_21_01_15360_18944.png
+train,train/img/Yunnan_100_21_01_1536_34304.png,train/lbl/Yunnan_100_21_01_1536_34304.png
+train,train/img/Yunnan_100_21_01_5632_38400.png,train/lbl/Yunnan_100_21_01_5632_38400.png
+train,train/img/Yunnan_100_21_01_15360_32768.png,train/lbl/Yunnan_100_21_01_15360_32768.png
+train,train/img/Yunnan_100_21_01_10752_43520.png,train/lbl/Yunnan_100_21_01_10752_43520.png
+train,train/img/Yunnan_100_21_01_1024_9728.png,train/lbl/Yunnan_100_21_01_1024_9728.png
+train,train/img/Yunnan_100_21_01_8192_12288.png,train/lbl/Yunnan_100_21_01_8192_12288.png
+train,train/img/Yunnan_100_21_01_2560_18944.png,train/lbl/Yunnan_100_21_01_2560_18944.png
+train,train/img/Yunnan_100_21_01_4096_22016.png,train/lbl/Yunnan_100_21_01_4096_22016.png
+train,train/img/Yunnan_100_21_01_3584_31232.png,train/lbl/Yunnan_100_21_01_3584_31232.png
+train,train/img/Yunnan_100_21_01_10240_0.png,train/lbl/Yunnan_100_21_01_10240_0.png
+train,train/img/Yunnan_100_21_01_4608_18944.png,train/lbl/Yunnan_100_21_01_4608_18944.png
+train,train/img/Yunnan_100_21_01_512_27136.png,train/lbl/Yunnan_100_21_01_512_27136.png
+train,train/img/Yunnan_100_21_01_1536_44544.png,train/lbl/Yunnan_100_21_01_1536_44544.png
+train,train/img/Yunnan_100_21_01_9216_21504.png,train/lbl/Yunnan_100_21_01_9216_21504.png
+train,train/img/Yunnan_100_21_01_10752_36352.png,train/lbl/Yunnan_100_21_01_10752_36352.png
+train,train/img/Yunnan_100_21_01_18432_23040.png,train/lbl/Yunnan_100_21_01_18432_23040.png
+train,train/img/Yunnan_100_21_01_3584_10240.png,train/lbl/Yunnan_100_21_01_3584_10240.png
+train,train/img/Yunnan_100_21_01_16384_23040.png,train/lbl/Yunnan_100_21_01_16384_23040.png
+train,train/img/Yunnan_100_21_01_6144_18432.png,train/lbl/Yunnan_100_21_01_6144_18432.png
+train,train/img/Yunnan_100_21_01_6144_3072.png,train/lbl/Yunnan_100_21_01_6144_3072.png
+train,train/img/Yunnan_100_21_01_15360_7680.png,train/lbl/Yunnan_100_21_01_15360_7680.png
+train,train/img/Yunnan_100_21_01_0_27136.png,train/lbl/Yunnan_100_21_01_0_27136.png
+train,train/img/Yunnan_100_21_01_3584_8192.png,train/lbl/Yunnan_100_21_01_3584_8192.png
+train,train/img/Yunnan_100_21_01_0_36352.png,train/lbl/Yunnan_100_21_01_0_36352.png
+train,train/img/Yunnan_100_21_01_512_7680.png,train/lbl/Yunnan_100_21_01_512_7680.png
+train,train/img/Yunnan_100_21_01_19456_15872.png,train/lbl/Yunnan_100_21_01_19456_15872.png
+train,train/img/Yunnan_100_21_01_8192_16896.png,train/lbl/Yunnan_100_21_01_8192_16896.png
+train,train/img/Yunnan_100_21_01_16384_8704.png,train/lbl/Yunnan_100_21_01_16384_8704.png
+train,train/img/Yunnan_100_21_01_512_40960.png,train/lbl/Yunnan_100_21_01_512_40960.png
+train,train/img/Yunnan_100_21_01_2048_20480.png,train/lbl/Yunnan_100_21_01_2048_20480.png
+train,train/img/Yunnan_100_21_01_5120_1024.png,train/lbl/Yunnan_100_21_01_5120_1024.png
+train,train/img/Yunnan_100_21_01_8192_15872.png,train/lbl/Yunnan_100_21_01_8192_15872.png
+train,train/img/Yunnan_100_21_01_6144_14848.png,train/lbl/Yunnan_100_21_01_6144_14848.png
+train,train/img/Yunnan_100_21_01_0_37888.png,train/lbl/Yunnan_100_21_01_0_37888.png
+train,train/img/Yunnan_100_21_01_11264_39424.png,train/lbl/Yunnan_100_21_01_11264_39424.png
+train,train/img/Yunnan_100_21_01_12800_41472.png,train/lbl/Yunnan_100_21_01_12800_41472.png
+train,train/img/Yunnan_100_21_01_512_34816.png,train/lbl/Yunnan_100_21_01_512_34816.png
+train,train/img/Yunnan_100_21_01_8192_24576.png,train/lbl/Yunnan_100_21_01_8192_24576.png
+train,train/img/Yunnan_100_21_01_6656_30208.png,train/lbl/Yunnan_100_21_01_6656_30208.png
+train,train/img/Yunnan_100_21_01_5120_9216.png,train/lbl/Yunnan_100_21_01_5120_9216.png
+train,train/img/Yunnan_100_21_01_9728_25600.png,train/lbl/Yunnan_100_21_01_9728_25600.png
+train,train/img/Yunnan_100_21_01_18944_23552.png,train/lbl/Yunnan_100_21_01_18944_23552.png
+train,train/img/Yunnan_100_21_01_11264_0.png,train/lbl/Yunnan_100_21_01_11264_0.png
+train,train/img/Yunnan_100_21_01_3072_4096.png,train/lbl/Yunnan_100_21_01_3072_4096.png
+train,train/img/Yunnan_100_21_01_3584_27136.png,train/lbl/Yunnan_100_21_01_3584_27136.png
+train,train/img/Yunnan_100_21_01_14336_34304.png,train/lbl/Yunnan_100_21_01_14336_34304.png
+train,train/img/Yunnan_100_21_01_3072_28672.png,train/lbl/Yunnan_100_21_01_3072_28672.png
+train,train/img/Yunnan_100_21_01_8704_3072.png,train/lbl/Yunnan_100_21_01_8704_3072.png
+train,train/img/Yunnan_100_21_01_3584_9216.png,train/lbl/Yunnan_100_21_01_3584_9216.png
+train,train/img/Yunnan_100_21_01_9728_15872.png,train/lbl/Yunnan_100_21_01_9728_15872.png
+train,train/img/Yunnan_100_21_01_2560_10240.png,train/lbl/Yunnan_100_21_01_2560_10240.png
+train,train/img/Yunnan_100_21_01_9216_13312.png,train/lbl/Yunnan_100_21_01_9216_13312.png
+train,train/img/Yunnan_100_21_01_4608_3072.png,train/lbl/Yunnan_100_21_01_4608_3072.png
+train,train/img/Yunnan_100_21_01_512_20992.png,train/lbl/Yunnan_100_21_01_512_20992.png
+train,train/img/Yunnan_100_21_01_0_25600.png,train/lbl/Yunnan_100_21_01_0_25600.png
+train,train/img/Yunnan_100_21_01_10752_14336.png,train/lbl/Yunnan_100_21_01_10752_14336.png
+train,train/img/Yunnan_100_21_01_1536_0.png,train/lbl/Yunnan_100_21_01_1536_0.png
+train,train/img/Yunnan_100_21_01_13312_34816.png,train/lbl/Yunnan_100_21_01_13312_34816.png
+train,train/img/Yunnan_100_21_01_6656_12800.png,train/lbl/Yunnan_100_21_01_6656_12800.png
+train,train/img/Yunnan_100_21_01_9728_17408.png,train/lbl/Yunnan_100_21_01_9728_17408.png
+train,train/img/Yunnan_100_21_01_11776_31744.png,train/lbl/Yunnan_100_21_01_11776_31744.png
+train,train/img/Yunnan_100_21_01_1024_39424.png,train/lbl/Yunnan_100_21_01_1024_39424.png
+train,train/img/Yunnan_100_21_01_9728_11264.png,train/lbl/Yunnan_100_21_01_9728_11264.png
+train,train/img/Yunnan_100_21_01_6144_12800.png,train/lbl/Yunnan_100_21_01_6144_12800.png
+train,train/img/Yunnan_100_21_01_2560_46080.png,train/lbl/Yunnan_100_21_01_2560_46080.png
+train,train/img/Yunnan_100_21_01_11264_9216.png,train/lbl/Yunnan_100_21_01_11264_9216.png
+train,train/img/Yunnan_100_21_01_14848_512.png,train/lbl/Yunnan_100_21_01_14848_512.png
+train,train/img/Yunnan_100_21_01_18944_43008.png,train/lbl/Yunnan_100_21_01_18944_43008.png
+train,train/img/Yunnan_100_21_01_7680_10240.png,train/lbl/Yunnan_100_21_01_7680_10240.png
+train,train/img/Yunnan_100_21_01_9216_15360.png,train/lbl/Yunnan_100_21_01_9216_15360.png
+train,train/img/Yunnan_100_21_01_7168_10752.png,train/lbl/Yunnan_100_21_01_7168_10752.png
+train,train/img/Yunnan_100_21_01_4608_4096.png,train/lbl/Yunnan_100_21_01_4608_4096.png
+train,train/img/Yunnan_100_21_01_6656_20992.png,train/lbl/Yunnan_100_21_01_6656_20992.png
+train,train/img/Yunnan_100_21_01_19456_42496.png,train/lbl/Yunnan_100_21_01_19456_42496.png
+train,train/img/Yunnan_100_21_01_15872_3072.png,train/lbl/Yunnan_100_21_01_15872_3072.png
+train,train/img/Yunnan_100_21_01_0_5632.png,train/lbl/Yunnan_100_21_01_0_5632.png
+train,train/img/Yunnan_100_21_01_18432_37376.png,train/lbl/Yunnan_100_21_01_18432_37376.png
+train,train/img/Yunnan_100_21_01_11264_11776.png,train/lbl/Yunnan_100_21_01_11264_11776.png
+train,train/img/Yunnan_100_21_01_7680_43520.png,train/lbl/Yunnan_100_21_01_7680_43520.png
+train,train/img/Yunnan_100_21_01_11264_3584.png,train/lbl/Yunnan_100_21_01_11264_3584.png
+train,train/img/Yunnan_100_21_01_0_2560.png,train/lbl/Yunnan_100_21_01_0_2560.png
+train,train/img/Yunnan_100_21_01_19456_24576.png,train/lbl/Yunnan_100_21_01_19456_24576.png
+train,train/img/Yunnan_100_21_01_0_8704.png,train/lbl/Yunnan_100_21_01_0_8704.png
+train,train/img/Yunnan_100_21_01_11776_32256.png,train/lbl/Yunnan_100_21_01_11776_32256.png
+train,train/img/Yunnan_100_21_01_2048_27648.png,train/lbl/Yunnan_100_21_01_2048_27648.png
+train,train/img/Yunnan_100_21_01_19456_3072.png,train/lbl/Yunnan_100_21_01_19456_3072.png
+train,train/img/Yunnan_100_21_01_6656_7168.png,train/lbl/Yunnan_100_21_01_6656_7168.png
+train,train/img/Yunnan_100_21_01_6144_7680.png,train/lbl/Yunnan_100_21_01_6144_7680.png
+train,train/img/Yunnan_100_21_01_5632_1024.png,train/lbl/Yunnan_100_21_01_5632_1024.png
+train,train/img/Yunnan_100_21_01_7168_12288.png,train/lbl/Yunnan_100_21_01_7168_12288.png
+train,train/img/Yunnan_100_21_01_18432_5120.png,train/lbl/Yunnan_100_21_01_18432_5120.png
+train,train/img/Yunnan_100_21_01_8704_33280.png,train/lbl/Yunnan_100_21_01_8704_33280.png
+train,train/img/Yunnan_100_21_01_14336_19968.png,train/lbl/Yunnan_100_21_01_14336_19968.png
+train,train/img/Yunnan_100_21_01_8704_6144.png,train/lbl/Yunnan_100_21_01_8704_6144.png
+train,train/img/Yunnan_100_21_01_512_24064.png,train/lbl/Yunnan_100_21_01_512_24064.png
+train,train/img/Yunnan_100_21_01_6144_9728.png,train/lbl/Yunnan_100_21_01_6144_9728.png
+train,train/img/Yunnan_100_21_01_12288_40448.png,train/lbl/Yunnan_100_21_01_12288_40448.png
+train,train/img/Yunnan_100_21_01_0_30720.png,train/lbl/Yunnan_100_21_01_0_30720.png
+train,train/img/Yunnan_100_21_01_14336_19456.png,train/lbl/Yunnan_100_21_01_14336_19456.png
+train,train/img/Yunnan_100_21_01_9216_19968.png,train/lbl/Yunnan_100_21_01_9216_19968.png
+train,train/img/Yunnan_100_21_01_17408_38400.png,train/lbl/Yunnan_100_21_01_17408_38400.png
+train,train/img/Yunnan_100_21_01_9216_8192.png,train/lbl/Yunnan_100_21_01_9216_8192.png
+train,train/img/Yunnan_100_21_01_15872_14848.png,train/lbl/Yunnan_100_21_01_15872_14848.png
+train,train/img/Yunnan_100_21_01_12288_5120.png,train/lbl/Yunnan_100_21_01_12288_5120.png
+train,train/img/Yunnan_100_21_01_0_37376.png,train/lbl/Yunnan_100_21_01_0_37376.png
+train,train/img/Yunnan_100_21_01_3584_35840.png,train/lbl/Yunnan_100_21_01_3584_35840.png
+train,train/img/Yunnan_100_21_01_4608_46080.png,train/lbl/Yunnan_100_21_01_4608_46080.png
+train,train/img/Yunnan_100_21_01_9728_18432.png,train/lbl/Yunnan_100_21_01_9728_18432.png
+train,train/img/Yunnan_100_21_01_15872_32768.png,train/lbl/Yunnan_100_21_01_15872_32768.png
+train,train/img/Yunnan_100_21_01_18432_22528.png,train/lbl/Yunnan_100_21_01_18432_22528.png
+train,train/img/Yunnan_100_21_01_6144_18944.png,train/lbl/Yunnan_100_21_01_6144_18944.png
+train,train/img/Yunnan_100_21_01_9728_18944.png,train/lbl/Yunnan_100_21_01_9728_18944.png
+train,train/img/Yunnan_100_21_01_4096_10240.png,train/lbl/Yunnan_100_21_01_4096_10240.png
+train,train/img/Yunnan_100_21_01_0_34816.png,train/lbl/Yunnan_100_21_01_0_34816.png
+train,train/img/Yunnan_100_21_01_7168_32256.png,train/lbl/Yunnan_100_21_01_7168_32256.png
+train,train/img/Yunnan_100_21_01_8192_33792.png,train/lbl/Yunnan_100_21_01_8192_33792.png
+train,train/img/Yunnan_100_21_01_11776_35840.png,train/lbl/Yunnan_100_21_01_11776_35840.png
+train,train/img/Yunnan_100_21_01_9728_512.png,train/lbl/Yunnan_100_21_01_9728_512.png
+train,train/img/Yunnan_100_21_01_8704_18944.png,train/lbl/Yunnan_100_21_01_8704_18944.png
+train,train/img/Yunnan_100_21_01_7168_33280.png,train/lbl/Yunnan_100_21_01_7168_33280.png
+train,train/img/Yunnan_100_21_01_18944_8704.png,train/lbl/Yunnan_100_21_01_18944_8704.png
+train,train/img/Yunnan_100_21_01_6144_45568.png,train/lbl/Yunnan_100_21_01_6144_45568.png
+train,train/img/Yunnan_100_21_01_8192_512.png,train/lbl/Yunnan_100_21_01_8192_512.png
+train,train/img/Yunnan_100_21_01_9728_2048.png,train/lbl/Yunnan_100_21_01_9728_2048.png
+train,train/img/Yunnan_100_21_01_8192_27136.png,train/lbl/Yunnan_100_21_01_8192_27136.png
+train,train/img/Yunnan_100_21_01_512_27648.png,train/lbl/Yunnan_100_21_01_512_27648.png
+train,train/img/Yunnan_100_21_01_2560_22016.png,train/lbl/Yunnan_100_21_01_2560_22016.png
+train,train/img/Yunnan_100_21_01_11264_13824.png,train/lbl/Yunnan_100_21_01_11264_13824.png
+train,train/img/Yunnan_100_21_01_3584_5632.png,train/lbl/Yunnan_100_21_01_3584_5632.png
+train,train/img/Yunnan_100_21_01_8704_5120.png,train/lbl/Yunnan_100_21_01_8704_5120.png
+train,train/img/Yunnan_100_21_01_11264_16896.png,train/lbl/Yunnan_100_21_01_11264_16896.png
+train,train/img/Yunnan_100_21_01_512_5632.png,train/lbl/Yunnan_100_21_01_512_5632.png
+train,train/img/Yunnan_100_21_01_4096_33280.png,train/lbl/Yunnan_100_21_01_4096_33280.png
+train,train/img/Yunnan_100_21_01_7168_30720.png,train/lbl/Yunnan_100_21_01_7168_30720.png
+train,train/img/Yunnan_100_21_01_6144_1536.png,train/lbl/Yunnan_100_21_01_6144_1536.png
+train,train/img/Yunnan_100_21_01_6144_28672.png,train/lbl/Yunnan_100_21_01_6144_28672.png
+train,train/img/Yunnan_100_21_01_6144_44032.png,train/lbl/Yunnan_100_21_01_6144_44032.png
+train,train/img/Yunnan_100_21_01_9728_7680.png,train/lbl/Yunnan_100_21_01_9728_7680.png
+train,train/img/Yunnan_100_21_01_10752_6144.png,train/lbl/Yunnan_100_21_01_10752_6144.png
+train,train/img/Yunnan_100_21_01_7168_43520.png,train/lbl/Yunnan_100_21_01_7168_43520.png
+train,train/img/Yunnan_100_21_01_7168_26624.png,train/lbl/Yunnan_100_21_01_7168_26624.png
+train,train/img/Yunnan_100_21_01_19456_23552.png,train/lbl/Yunnan_100_21_01_19456_23552.png
+train,train/img/Yunnan_100_21_01_1024_37376.png,train/lbl/Yunnan_100_21_01_1024_37376.png
+train,train/img/Yunnan_100_21_01_12288_41472.png,train/lbl/Yunnan_100_21_01_12288_41472.png
+train,train/img/Yunnan_100_21_01_7168_13312.png,train/lbl/Yunnan_100_21_01_7168_13312.png
+train,train/img/Yunnan_100_21_01_5632_39424.png,train/lbl/Yunnan_100_21_01_5632_39424.png
+train,train/img/Yunnan_100_21_01_1024_28160.png,train/lbl/Yunnan_100_21_01_1024_28160.png
+train,train/img/Yunnan_100_21_01_16896_34816.png,train/lbl/Yunnan_100_21_01_16896_34816.png
+train,train/img/Yunnan_100_21_01_16896_32768.png,train/lbl/Yunnan_100_21_01_16896_32768.png
+train,train/img/Yunnan_100_21_01_3072_28160.png,train/lbl/Yunnan_100_21_01_3072_28160.png
+train,train/img/Yunnan_100_21_01_2560_28160.png,train/lbl/Yunnan_100_21_01_2560_28160.png
+train,train/img/Yunnan_100_21_01_8192_10752.png,train/lbl/Yunnan_100_21_01_8192_10752.png
+train,train/img/Yunnan_100_21_01_6144_5120.png,train/lbl/Yunnan_100_21_01_6144_5120.png
+train,train/img/Yunnan_100_21_01_3584_4096.png,train/lbl/Yunnan_100_21_01_3584_4096.png
+train,train/img/Yunnan_100_21_01_1024_40960.png,train/lbl/Yunnan_100_21_01_1024_40960.png
+train,train/img/Yunnan_100_21_01_10240_13824.png,train/lbl/Yunnan_100_21_01_10240_13824.png
+train,train/img/Yunnan_100_21_01_10752_5120.png,train/lbl/Yunnan_100_21_01_10752_5120.png
+train,train/img/Yunnan_100_21_01_16384_37376.png,train/lbl/Yunnan_100_21_01_16384_37376.png
+train,train/img/Yunnan_100_21_01_9728_35840.png,train/lbl/Yunnan_100_21_01_9728_35840.png
+train,train/img/Yunnan_100_21_01_12288_10240.png,train/lbl/Yunnan_100_21_01_12288_10240.png
+train,train/img/Yunnan_100_21_01_8704_9216.png,train/lbl/Yunnan_100_21_01_8704_9216.png
+train,train/img/Yunnan_100_21_01_3584_22528.png,train/lbl/Yunnan_100_21_01_3584_22528.png
+train,train/img/Yunnan_100_21_01_8704_2048.png,train/lbl/Yunnan_100_21_01_8704_2048.png
+train,train/img/Yunnan_100_21_01_12800_1024.png,train/lbl/Yunnan_100_21_01_12800_1024.png
+train,train/img/Yunnan_100_21_01_0_20992.png,train/lbl/Yunnan_100_21_01_0_20992.png
+train,train/img/Yunnan_100_21_01_11264_12800.png,train/lbl/Yunnan_100_21_01_11264_12800.png
+train,train/img/Yunnan_100_21_01_0_36864.png,train/lbl/Yunnan_100_21_01_0_36864.png
+train,train/img/Yunnan_100_21_01_17920_22016.png,train/lbl/Yunnan_100_21_01_17920_22016.png
+train,train/img/Yunnan_100_21_01_3584_0.png,train/lbl/Yunnan_100_21_01_3584_0.png
+train,train/img/Yunnan_100_21_01_13312_19456.png,train/lbl/Yunnan_100_21_01_13312_19456.png
+train,train/img/Yunnan_100_21_01_15360_1536.png,train/lbl/Yunnan_100_21_01_15360_1536.png
+train,train/img/Yunnan_100_21_01_6144_29184.png,train/lbl/Yunnan_100_21_01_6144_29184.png
+train,train/img/Yunnan_100_21_01_8192_23552.png,train/lbl/Yunnan_100_21_01_8192_23552.png
+train,train/img/Yunnan_100_21_01_6144_17920.png,train/lbl/Yunnan_100_21_01_6144_17920.png
+train,train/img/Yunnan_100_21_01_2560_12288.png,train/lbl/Yunnan_100_21_01_2560_12288.png
+train,train/img/Yunnan_100_21_01_3072_27136.png,train/lbl/Yunnan_100_21_01_3072_27136.png
+train,train/img/Yunnan_100_21_01_7168_44544.png,train/lbl/Yunnan_100_21_01_7168_44544.png
+train,train/img/Yunnan_100_21_01_8704_15360.png,train/lbl/Yunnan_100_21_01_8704_15360.png
+train,train/img/Yunnan_100_21_01_7168_6144.png,train/lbl/Yunnan_100_21_01_7168_6144.png
+train,train/img/Yunnan_100_21_01_13824_1536.png,train/lbl/Yunnan_100_21_01_13824_1536.png
+train,train/img/Yunnan_100_21_01_2560_6656.png,train/lbl/Yunnan_100_21_01_2560_6656.png
+train,train/img/Yunnan_100_21_01_14848_25600.png,train/lbl/Yunnan_100_21_01_14848_25600.png
+train,train/img/Yunnan_100_21_01_16896_21504.png,train/lbl/Yunnan_100_21_01_16896_21504.png
+train,train/img/Yunnan_100_21_01_10752_4608.png,train/lbl/Yunnan_100_21_01_10752_4608.png
+train,train/img/Yunnan_100_21_01_6656_26624.png,train/lbl/Yunnan_100_21_01_6656_26624.png
+train,train/img/Yunnan_100_21_01_18432_34816.png,train/lbl/Yunnan_100_21_01_18432_34816.png
+train,train/img/Yunnan_100_21_01_6656_39424.png,train/lbl/Yunnan_100_21_01_6656_39424.png
+train,train/img/Yunnan_100_21_01_5120_44544.png,train/lbl/Yunnan_100_21_01_5120_44544.png
+train,train/img/Yunnan_100_21_01_3072_43520.png,train/lbl/Yunnan_100_21_01_3072_43520.png
+train,train/img/Yunnan_100_21_01_9728_36864.png,train/lbl/Yunnan_100_21_01_9728_36864.png
+train,train/img/Yunnan_100_21_01_8704_512.png,train/lbl/Yunnan_100_21_01_8704_512.png
+train,train/img/Yunnan_100_21_01_2048_31232.png,train/lbl/Yunnan_100_21_01_2048_31232.png
+train,train/img/Yunnan_100_21_01_3072_41984.png,train/lbl/Yunnan_100_21_01_3072_41984.png
+train,train/img/Yunnan_100_21_01_6656_18944.png,train/lbl/Yunnan_100_21_01_6656_18944.png
+train,train/img/Yunnan_100_21_01_6656_13312.png,train/lbl/Yunnan_100_21_01_6656_13312.png
+train,train/img/Yunnan_100_21_01_18944_23040.png,train/lbl/Yunnan_100_21_01_18944_23040.png
+train,train/img/Yunnan_100_21_01_512_41984.png,train/lbl/Yunnan_100_21_01_512_41984.png
+train,train/img/Yunnan_100_21_01_4096_40960.png,train/lbl/Yunnan_100_21_01_4096_40960.png
+train,train/img/Yunnan_100_21_01_8192_22528.png,train/lbl/Yunnan_100_21_01_8192_22528.png
+train,train/img/Yunnan_100_21_01_10752_42496.png,train/lbl/Yunnan_100_21_01_10752_42496.png
+train,train/img/Yunnan_100_21_01_10752_39424.png,train/lbl/Yunnan_100_21_01_10752_39424.png
+train,train/img/Yunnan_100_21_01_7680_19456.png,train/lbl/Yunnan_100_21_01_7680_19456.png
+train,train/img/Yunnan_100_21_01_6656_7680.png,train/lbl/Yunnan_100_21_01_6656_7680.png
+train,train/img/Yunnan_100_21_01_1536_36864.png,train/lbl/Yunnan_100_21_01_1536_36864.png
+train,train/img/Yunnan_100_21_01_16384_34304.png,train/lbl/Yunnan_100_21_01_16384_34304.png
+train,train/img/Yunnan_100_21_01_6656_1536.png,train/lbl/Yunnan_100_21_01_6656_1536.png
+train,train/img/Yunnan_100_21_01_6656_40448.png,train/lbl/Yunnan_100_21_01_6656_40448.png
+train,train/img/Yunnan_100_21_01_8704_27136.png,train/lbl/Yunnan_100_21_01_8704_27136.png
+train,train/img/Yunnan_100_21_01_3584_23040.png,train/lbl/Yunnan_100_21_01_3584_23040.png
+train,train/img/Yunnan_100_21_01_5120_29184.png,train/lbl/Yunnan_100_21_01_5120_29184.png
+train,train/img/Yunnan_100_21_01_1536_41472.png,train/lbl/Yunnan_100_21_01_1536_41472.png
+train,train/img/Yunnan_100_21_01_17920_5632.png,train/lbl/Yunnan_100_21_01_17920_5632.png
+train,train/img/Yunnan_100_21_01_1536_16384.png,train/lbl/Yunnan_100_21_01_1536_16384.png
+train,train/img/Yunnan_100_21_01_11776_2560.png,train/lbl/Yunnan_100_21_01_11776_2560.png
+train,train/img/Yunnan_100_21_01_1024_6656.png,train/lbl/Yunnan_100_21_01_1024_6656.png
+train,train/img/Yunnan_100_21_01_8704_13312.png,train/lbl/Yunnan_100_21_01_8704_13312.png
+train,train/img/Yunnan_100_21_01_2560_5632.png,train/lbl/Yunnan_100_21_01_2560_5632.png
+train,train/img/Yunnan_100_21_01_10752_36864.png,train/lbl/Yunnan_100_21_01_10752_36864.png
+train,train/img/Yunnan_100_21_01_4608_6144.png,train/lbl/Yunnan_100_21_01_4608_6144.png
+train,train/img/Yunnan_100_21_01_9728_11776.png,train/lbl/Yunnan_100_21_01_9728_11776.png
+train,train/img/Yunnan_100_21_01_6144_38912.png,train/lbl/Yunnan_100_21_01_6144_38912.png
+train,train/img/Yunnan_100_21_01_7168_24064.png,train/lbl/Yunnan_100_21_01_7168_24064.png
+train,train/img/Yunnan_100_21_01_11776_39936.png,train/lbl/Yunnan_100_21_01_11776_39936.png
+train,train/img/Yunnan_100_21_01_2560_6144.png,train/lbl/Yunnan_100_21_01_2560_6144.png
+train,train/img/Yunnan_100_21_01_6144_19968.png,train/lbl/Yunnan_100_21_01_6144_19968.png
+train,train/img/Yunnan_100_21_01_13824_5120.png,train/lbl/Yunnan_100_21_01_13824_5120.png
+train,train/img/Yunnan_100_21_01_14848_19456.png,train/lbl/Yunnan_100_21_01_14848_19456.png
+train,train/img/Yunnan_100_21_01_8192_3072.png,train/lbl/Yunnan_100_21_01_8192_3072.png
+train,train/img/Yunnan_100_21_01_16384_23552.png,train/lbl/Yunnan_100_21_01_16384_23552.png
+train,train/img/Yunnan_100_21_01_1024_4608.png,train/lbl/Yunnan_100_21_01_1024_4608.png
+train,train/img/Yunnan_100_21_01_11776_45056.png,train/lbl/Yunnan_100_21_01_11776_45056.png
+train,train/img/Yunnan_100_21_01_5632_16384.png,train/lbl/Yunnan_100_21_01_5632_16384.png
+train,train/img/Yunnan_100_21_01_12800_41984.png,train/lbl/Yunnan_100_21_01_12800_41984.png
+train,train/img/Yunnan_100_21_01_9216_12800.png,train/lbl/Yunnan_100_21_01_9216_12800.png
+train,train/img/Yunnan_100_21_01_15872_8704.png,train/lbl/Yunnan_100_21_01_15872_8704.png
+train,train/img/Yunnan_100_21_01_5632_41472.png,train/lbl/Yunnan_100_21_01_5632_41472.png
+train,train/img/Yunnan_100_21_01_12288_36352.png,train/lbl/Yunnan_100_21_01_12288_36352.png
+train,train/img/Yunnan_100_21_01_3072_44032.png,train/lbl/Yunnan_100_21_01_3072_44032.png
+train,train/img/Yunnan_100_21_01_0_16384.png,train/lbl/Yunnan_100_21_01_0_16384.png
+train,train/img/Yunnan_100_21_01_1024_37888.png,train/lbl/Yunnan_100_21_01_1024_37888.png
+train,train/img/Yunnan_100_21_01_4096_22528.png,train/lbl/Yunnan_100_21_01_4096_22528.png
+train,train/img/Yunnan_100_21_01_6656_38400.png,train/lbl/Yunnan_100_21_01_6656_38400.png
+train,train/img/Yunnan_100_21_01_8192_21504.png,train/lbl/Yunnan_100_21_01_8192_21504.png
+train,train/img/Yunnan_100_21_01_17408_512.png,train/lbl/Yunnan_100_21_01_17408_512.png
+train,train/img/Yunnan_100_21_01_3584_29696.png,train/lbl/Yunnan_100_21_01_3584_29696.png
+train,train/img/Yunnan_100_21_01_8192_6144.png,train/lbl/Yunnan_100_21_01_8192_6144.png
+train,train/img/Yunnan_100_21_01_15360_4608.png,train/lbl/Yunnan_100_21_01_15360_4608.png
+train,train/img/Yunnan_100_21_01_3072_8704.png,train/lbl/Yunnan_100_21_01_3072_8704.png
+train,train/img/Yunnan_100_21_01_4096_36352.png,train/lbl/Yunnan_100_21_01_4096_36352.png
+train,train/img/Yunnan_100_21_01_7168_15360.png,train/lbl/Yunnan_100_21_01_7168_15360.png
+train,train/img/Yunnan_100_21_01_3072_29696.png,train/lbl/Yunnan_100_21_01_3072_29696.png
+train,train/img/Yunnan_100_21_01_3072_33280.png,train/lbl/Yunnan_100_21_01_3072_33280.png
+train,train/img/Yunnan_100_21_01_9728_1024.png,train/lbl/Yunnan_100_21_01_9728_1024.png
+train,train/img/Yunnan_100_21_01_8704_14848.png,train/lbl/Yunnan_100_21_01_8704_14848.png
+train,train/img/Yunnan_100_21_01_512_23040.png,train/lbl/Yunnan_100_21_01_512_23040.png
+train,train/img/Yunnan_100_21_01_3072_512.png,train/lbl/Yunnan_100_21_01_3072_512.png
+train,train/img/Yunnan_100_21_01_7680_11776.png,train/lbl/Yunnan_100_21_01_7680_11776.png
+train,train/img/Yunnan_100_21_01_2048_4096.png,train/lbl/Yunnan_100_21_01_2048_4096.png
+train,train/img/Yunnan_100_21_01_3584_6656.png,train/lbl/Yunnan_100_21_01_3584_6656.png
+train,train/img/Yunnan_100_21_01_2560_20992.png,train/lbl/Yunnan_100_21_01_2560_20992.png
+train,train/img/Yunnan_100_21_01_19456_9216.png,train/lbl/Yunnan_100_21_01_19456_9216.png
+train,train/img/Yunnan_100_21_01_8192_16384.png,train/lbl/Yunnan_100_21_01_8192_16384.png
+train,train/img/Yunnan_100_21_01_2048_22016.png,train/lbl/Yunnan_100_21_01_2048_22016.png
+train,train/img/Yunnan_100_21_01_4608_4608.png,train/lbl/Yunnan_100_21_01_4608_4608.png
+train,train/img/Yunnan_100_21_01_8704_15872.png,train/lbl/Yunnan_100_21_01_8704_15872.png
+train,train/img/Yunnan_100_21_01_18432_8704.png,train/lbl/Yunnan_100_21_01_18432_8704.png
+train,train/img/Yunnan_100_21_01_1024_19968.png,train/lbl/Yunnan_100_21_01_1024_19968.png
+train,train/img/Yunnan_100_21_01_7680_19968.png,train/lbl/Yunnan_100_21_01_7680_19968.png
+train,train/img/Yunnan_100_21_01_2048_46080.png,train/lbl/Yunnan_100_21_01_2048_46080.png
+train,train/img/Yunnan_100_21_01_4608_34816.png,train/lbl/Yunnan_100_21_01_4608_34816.png
+train,train/img/Yunnan_100_21_01_5632_6656.png,train/lbl/Yunnan_100_21_01_5632_6656.png
+train,train/img/Yunnan_100_21_01_6144_25600.png,train/lbl/Yunnan_100_21_01_6144_25600.png
+train,train/img/Yunnan_100_21_01_7680_44544.png,train/lbl/Yunnan_100_21_01_7680_44544.png
+train,train/img/Yunnan_100_21_01_11776_9216.png,train/lbl/Yunnan_100_21_01_11776_9216.png
+train,train/img/Yunnan_100_21_01_16384_15360.png,train/lbl/Yunnan_100_21_01_16384_15360.png
+train,train/img/Yunnan_100_21_01_512_22016.png,train/lbl/Yunnan_100_21_01_512_22016.png
+train,train/img/Yunnan_100_21_01_6144_11776.png,train/lbl/Yunnan_100_21_01_6144_11776.png
+train,train/img/Yunnan_100_21_01_16384_20992.png,train/lbl/Yunnan_100_21_01_16384_20992.png
+train,train/img/Yunnan_100_21_01_5120_22528.png,train/lbl/Yunnan_100_21_01_5120_22528.png
+train,train/img/Yunnan_100_21_01_8704_0.png,train/lbl/Yunnan_100_21_01_8704_0.png
+train,train/img/Yunnan_100_21_01_7680_2560.png,train/lbl/Yunnan_100_21_01_7680_2560.png
+train,train/img/Yunnan_100_21_01_3072_44544.png,train/lbl/Yunnan_100_21_01_3072_44544.png
+train,train/img/Yunnan_100_21_01_2560_9216.png,train/lbl/Yunnan_100_21_01_2560_9216.png
+train,train/img/Yunnan_100_21_01_6656_46080.png,train/lbl/Yunnan_100_21_01_6656_46080.png
+train,train/img/Yunnan_100_21_01_4608_18432.png,train/lbl/Yunnan_100_21_01_4608_18432.png
+train,train/img/Yunnan_100_21_01_3584_7680.png,train/lbl/Yunnan_100_21_01_3584_7680.png
+train,train/img/Yunnan_100_21_01_1024_22016.png,train/lbl/Yunnan_100_21_01_1024_22016.png
+train,train/img/Yunnan_100_21_01_512_30720.png,train/lbl/Yunnan_100_21_01_512_30720.png
+train,train/img/Yunnan_100_21_01_16384_4096.png,train/lbl/Yunnan_100_21_01_16384_4096.png
+train,train/img/Yunnan_100_21_01_18944_7680.png,train/lbl/Yunnan_100_21_01_18944_7680.png
+train,train/img/Yunnan_100_21_01_8192_23040.png,train/lbl/Yunnan_100_21_01_8192_23040.png
+train,train/img/Yunnan_100_21_01_8192_1536.png,train/lbl/Yunnan_100_21_01_8192_1536.png
+train,train/img/Yunnan_100_21_01_6656_14336.png,train/lbl/Yunnan_100_21_01_6656_14336.png
+train,train/img/Yunnan_100_21_01_5120_4608.png,train/lbl/Yunnan_100_21_01_5120_4608.png
+train,train/img/Yunnan_100_21_01_11776_43008.png,train/lbl/Yunnan_100_21_01_11776_43008.png
+train,train/img/Yunnan_100_21_01_10752_26624.png,train/lbl/Yunnan_100_21_01_10752_26624.png
+train,train/img/Yunnan_100_21_01_8192_11776.png,train/lbl/Yunnan_100_21_01_8192_11776.png
+train,train/img/Yunnan_100_21_01_0_40448.png,train/lbl/Yunnan_100_21_01_0_40448.png
+train,train/img/Yunnan_100_21_01_7680_16384.png,train/lbl/Yunnan_100_21_01_7680_16384.png
+train,train/img/Yunnan_100_21_01_12288_8704.png,train/lbl/Yunnan_100_21_01_12288_8704.png
+train,train/img/Yunnan_100_21_01_15872_35840.png,train/lbl/Yunnan_100_21_01_15872_35840.png
+train,train/img/Yunnan_100_21_01_14336_36352.png,train/lbl/Yunnan_100_21_01_14336_36352.png
+train,train/img/Yunnan_100_21_01_16896_31744.png,train/lbl/Yunnan_100_21_01_16896_31744.png
+train,train/img/Yunnan_100_21_01_16384_1536.png,train/lbl/Yunnan_100_21_01_16384_1536.png
+train,train/img/Yunnan_100_21_01_2560_33280.png,train/lbl/Yunnan_100_21_01_2560_33280.png
+train,train/img/Yunnan_100_21_01_8192_6656.png,train/lbl/Yunnan_100_21_01_8192_6656.png
+train,train/img/Yunnan_100_21_01_3072_6656.png,train/lbl/Yunnan_100_21_01_3072_6656.png
+train,train/img/Yunnan_100_21_01_19456_5120.png,train/lbl/Yunnan_100_21_01_19456_5120.png
+train,train/img/Yunnan_100_21_01_10240_23552.png,train/lbl/Yunnan_100_21_01_10240_23552.png
+train,train/img/Yunnan_100_21_01_0_24576.png,train/lbl/Yunnan_100_21_01_0_24576.png
+train,train/img/Yunnan_100_21_01_8192_18944.png,train/lbl/Yunnan_100_21_01_8192_18944.png
+train,train/img/Yunnan_100_21_01_18944_26112.png,train/lbl/Yunnan_100_21_01_18944_26112.png
+train,train/img/Yunnan_100_21_01_15872_39936.png,train/lbl/Yunnan_100_21_01_15872_39936.png
+train,train/img/Yunnan_100_21_01_11776_27648.png,train/lbl/Yunnan_100_21_01_11776_27648.png
+train,train/img/Yunnan_100_21_01_5120_19968.png,train/lbl/Yunnan_100_21_01_5120_19968.png
+train,train/img/Yunnan_100_21_01_12288_33792.png,train/lbl/Yunnan_100_21_01_12288_33792.png
+train,train/img/Yunnan_100_21_01_512_19968.png,train/lbl/Yunnan_100_21_01_512_19968.png
+train,train/img/Yunnan_100_21_01_8192_25600.png,train/lbl/Yunnan_100_21_01_8192_25600.png
+train,train/img/Yunnan_100_21_01_6144_16896.png,train/lbl/Yunnan_100_21_01_6144_16896.png
+train,train/img/Yunnan_100_21_01_1536_28160.png,train/lbl/Yunnan_100_21_01_1536_28160.png
+train,train/img/Yunnan_100_21_01_4096_9728.png,train/lbl/Yunnan_100_21_01_4096_9728.png
+train,train/img/Yunnan_100_21_01_14848_20992.png,train/lbl/Yunnan_100_21_01_14848_20992.png
+train,train/img/Yunnan_100_21_01_7680_14336.png,train/lbl/Yunnan_100_21_01_7680_14336.png
+train,train/img/Yunnan_100_21_01_17920_23552.png,train/lbl/Yunnan_100_21_01_17920_23552.png
+train,train/img/Yunnan_100_21_01_512_40448.png,train/lbl/Yunnan_100_21_01_512_40448.png
+train,train/img/Yunnan_100_21_01_13824_31744.png,train/lbl/Yunnan_100_21_01_13824_31744.png
+train,train/img/Yunnan_100_21_01_7168_3584.png,train/lbl/Yunnan_100_21_01_7168_3584.png
+train,train/img/Yunnan_100_21_01_11776_43520.png,train/lbl/Yunnan_100_21_01_11776_43520.png
+train,train/img/Yunnan_100_21_01_11264_15872.png,train/lbl/Yunnan_100_21_01_11264_15872.png
+train,train/img/Yunnan_100_21_01_4608_20480.png,train/lbl/Yunnan_100_21_01_4608_20480.png
+train,train/img/Yunnan_100_21_01_16384_24064.png,train/lbl/Yunnan_100_21_01_16384_24064.png
+train,train/img/Yunnan_100_21_01_4096_3072.png,train/lbl/Yunnan_100_21_01_4096_3072.png
+train,train/img/Yunnan_100_21_01_9216_11264.png,train/lbl/Yunnan_100_21_01_9216_11264.png
+train,train/img/Yunnan_100_21_01_2048_5632.png,train/lbl/Yunnan_100_21_01_2048_5632.png
+train,train/img/Yunnan_100_21_01_7680_2048.png,train/lbl/Yunnan_100_21_01_7680_2048.png
+train,train/img/Yunnan_100_21_01_7680_23040.png,train/lbl/Yunnan_100_21_01_7680_23040.png
+train,train/img/Yunnan_100_21_01_8704_19456.png,train/lbl/Yunnan_100_21_01_8704_19456.png
+train,train/img/Yunnan_100_21_01_11776_8704.png,train/lbl/Yunnan_100_21_01_11776_8704.png
+train,train/img/Yunnan_100_21_01_0_35840.png,train/lbl/Yunnan_100_21_01_0_35840.png
+train,train/img/Yunnan_100_21_01_5120_34816.png,train/lbl/Yunnan_100_21_01_5120_34816.png
+train,train/img/Yunnan_100_21_01_19456_23040.png,train/lbl/Yunnan_100_21_01_19456_23040.png
+train,train/img/Yunnan_100_21_01_9728_24576.png,train/lbl/Yunnan_100_21_01_9728_24576.png
+train,train/img/Yunnan_100_21_01_1024_17920.png,train/lbl/Yunnan_100_21_01_1024_17920.png
+train,train/img/Yunnan_100_21_01_6144_29696.png,train/lbl/Yunnan_100_21_01_6144_29696.png
+train,train/img/Yunnan_100_21_01_2048_512.png,train/lbl/Yunnan_100_21_01_2048_512.png
+train,train/img/Yunnan_100_21_01_5120_40960.png,train/lbl/Yunnan_100_21_01_5120_40960.png
+train,train/img/Yunnan_100_21_01_12800_35840.png,train/lbl/Yunnan_100_21_01_12800_35840.png
+train,train/img/Yunnan_100_21_01_0_24064.png,train/lbl/Yunnan_100_21_01_0_24064.png
+train,train/img/Yunnan_100_21_01_15360_35840.png,train/lbl/Yunnan_100_21_01_15360_35840.png
+train,train/img/Yunnan_100_21_01_2560_41984.png,train/lbl/Yunnan_100_21_01_2560_41984.png
+train,train/img/Yunnan_100_21_01_16384_12800.png,train/lbl/Yunnan_100_21_01_16384_12800.png
+train,train/img/Yunnan_100_21_01_11264_3072.png,train/lbl/Yunnan_100_21_01_11264_3072.png
+train,train/img/Yunnan_100_21_01_5632_2048.png,train/lbl/Yunnan_100_21_01_5632_2048.png
+train,train/img/Yunnan_100_21_01_0_27648.png,train/lbl/Yunnan_100_21_01_0_27648.png
+train,train/img/Yunnan_100_21_01_3072_5120.png,train/lbl/Yunnan_100_21_01_3072_5120.png
+train,train/img/Yunnan_100_21_01_9216_6656.png,train/lbl/Yunnan_100_21_01_9216_6656.png
+train,train/img/Yunnan_100_21_01_5632_13312.png,train/lbl/Yunnan_100_21_01_5632_13312.png
+train,train/img/Yunnan_100_21_01_2048_4608.png,train/lbl/Yunnan_100_21_01_2048_4608.png
+train,train/img/Yunnan_100_21_01_9728_0.png,train/lbl/Yunnan_100_21_01_9728_0.png
+train,train/img/Yunnan_100_21_01_3584_9728.png,train/lbl/Yunnan_100_21_01_3584_9728.png
+train,train/img/Yunnan_100_21_01_6656_41984.png,train/lbl/Yunnan_100_21_01_6656_41984.png
+train,train/img/Yunnan_100_21_01_11776_31232.png,train/lbl/Yunnan_100_21_01_11776_31232.png
+train,train/img/Yunnan_100_21_01_7168_17920.png,train/lbl/Yunnan_100_21_01_7168_17920.png
+train,train/img/Yunnan_100_21_01_4096_25600.png,train/lbl/Yunnan_100_21_01_4096_25600.png
+train,train/img/Yunnan_100_21_01_19456_24064.png,train/lbl/Yunnan_100_21_01_19456_24064.png
+train,train/img/Yunnan_100_21_01_8192_44544.png,train/lbl/Yunnan_100_21_01_8192_44544.png
+train,train/img/Yunnan_100_21_01_18432_35840.png,train/lbl/Yunnan_100_21_01_18432_35840.png
+train,train/img/Yunnan_100_21_01_5632_43520.png,train/lbl/Yunnan_100_21_01_5632_43520.png
+train,train/img/Yunnan_100_21_01_4608_45056.png,train/lbl/Yunnan_100_21_01_4608_45056.png
+train,train/img/Yunnan_100_21_01_13312_18432.png,train/lbl/Yunnan_100_21_01_13312_18432.png
+train,train/img/Yunnan_100_21_01_0_28160.png,train/lbl/Yunnan_100_21_01_0_28160.png
+train,train/img/Yunnan_100_21_01_17920_34304.png,train/lbl/Yunnan_100_21_01_17920_34304.png
+train,train/img/Yunnan_100_21_01_13824_44032.png,train/lbl/Yunnan_100_21_01_13824_44032.png
+train,train/img/Yunnan_100_21_01_6656_4096.png,train/lbl/Yunnan_100_21_01_6656_4096.png
+train,train/img/Yunnan_100_21_01_16384_0.png,train/lbl/Yunnan_100_21_01_16384_0.png
+train,train/img/Yunnan_100_21_01_512_31232.png,train/lbl/Yunnan_100_21_01_512_31232.png
+train,train/img/Yunnan_100_21_01_1536_35840.png,train/lbl/Yunnan_100_21_01_1536_35840.png
+train,train/img/Yunnan_100_21_01_5120_28672.png,train/lbl/Yunnan_100_21_01_5120_28672.png
+train,train/img/Yunnan_100_21_01_10752_17408.png,train/lbl/Yunnan_100_21_01_10752_17408.png
+train,train/img/Yunnan_100_21_01_6144_12288.png,train/lbl/Yunnan_100_21_01_6144_12288.png
+train,train/img/Yunnan_100_21_01_8704_6656.png,train/lbl/Yunnan_100_21_01_8704_6656.png
+train,train/img/Yunnan_100_21_01_10240_6656.png,train/lbl/Yunnan_100_21_01_10240_6656.png
+train,train/img/Yunnan_100_21_01_1536_2048.png,train/lbl/Yunnan_100_21_01_1536_2048.png
+train,train/img/Yunnan_100_21_01_18432_14848.png,train/lbl/Yunnan_100_21_01_18432_14848.png
+train,train/img/Yunnan_100_21_01_1024_42496.png,train/lbl/Yunnan_100_21_01_1024_42496.png
+train,train/img/Yunnan_100_21_01_7680_5632.png,train/lbl/Yunnan_100_21_01_7680_5632.png
+train,train/img/Yunnan_100_21_01_8704_14336.png,train/lbl/Yunnan_100_21_01_8704_14336.png
+train,train/img/Yunnan_100_21_01_9216_11776.png,train/lbl/Yunnan_100_21_01_9216_11776.png
+train,train/img/Yunnan_100_21_01_5632_5120.png,train/lbl/Yunnan_100_21_01_5632_5120.png
+train,train/img/Yunnan_100_21_01_9216_0.png,train/lbl/Yunnan_100_21_01_9216_0.png
+val,train/img/Yunnan_100_21_01_16384_14848.png,train/lbl/Yunnan_100_21_01_16384_14848.png
+val,train/img/Yunnan_100_21_01_12800_43520.png,train/lbl/Yunnan_100_21_01_12800_43520.png
+val,train/img/Yunnan_100_21_01_13312_4608.png,train/lbl/Yunnan_100_21_01_13312_4608.png
+val,train/img/Yunnan_100_21_01_11264_10752.png,train/lbl/Yunnan_100_21_01_11264_10752.png
+val,train/img/Yunnan_100_21_01_7168_26112.png,train/lbl/Yunnan_100_21_01_7168_26112.png
+val,train/img/Yunnan_100_21_01_16896_17408.png,train/lbl/Yunnan_100_21_01_16896_17408.png
+val,train/img/Yunnan_100_21_01_512_29696.png,train/lbl/Yunnan_100_21_01_512_29696.png
+val,train/img/Yunnan_100_21_01_10240_18432.png,train/lbl/Yunnan_100_21_01_10240_18432.png
+val,train/img/Yunnan_100_21_01_4608_7168.png,train/lbl/Yunnan_100_21_01_4608_7168.png
+val,train/img/Yunnan_100_21_01_6144_33280.png,train/lbl/Yunnan_100_21_01_6144_33280.png
+val,train/img/Yunnan_100_21_01_9216_12288.png,train/lbl/Yunnan_100_21_01_9216_12288.png
+val,train/img/Yunnan_100_21_01_5120_10752.png,train/lbl/Yunnan_100_21_01_5120_10752.png
+val,train/img/Yunnan_100_21_01_4096_7168.png,train/lbl/Yunnan_100_21_01_4096_7168.png
+val,train/img/Yunnan_100_21_01_512_18432.png,train/lbl/Yunnan_100_21_01_512_18432.png
+val,train/img/Yunnan_100_21_01_4096_34304.png,train/lbl/Yunnan_100_21_01_4096_34304.png
+val,train/img/Yunnan_100_21_01_10240_3072.png,train/lbl/Yunnan_100_21_01_10240_3072.png
+val,train/img/Yunnan_100_21_01_19456_7680.png,train/lbl/Yunnan_100_21_01_19456_7680.png
+val,train/img/Yunnan_100_21_01_7680_6656.png,train/lbl/Yunnan_100_21_01_7680_6656.png
+val,train/img/Yunnan_100_21_01_5120_17408.png,train/lbl/Yunnan_100_21_01_5120_17408.png
+val,train/img/Yunnan_100_21_01_10240_6144.png,train/lbl/Yunnan_100_21_01_10240_6144.png
+val,train/img/Yunnan_100_21_01_8192_15360.png,train/lbl/Yunnan_100_21_01_8192_15360.png
+val,train/img/Yunnan_100_21_01_9216_14848.png,train/lbl/Yunnan_100_21_01_9216_14848.png
+val,train/img/Yunnan_100_21_01_13824_45056.png,train/lbl/Yunnan_100_21_01_13824_45056.png
+val,train/img/Yunnan_100_21_01_1536_22528.png,train/lbl/Yunnan_100_21_01_1536_22528.png
+val,train/img/Yunnan_100_21_01_12288_15872.png,train/lbl/Yunnan_100_21_01_12288_15872.png
+val,train/img/Yunnan_100_21_01_10752_35328.png,train/lbl/Yunnan_100_21_01_10752_35328.png
+val,train/img/Yunnan_100_21_01_8704_17408.png,train/lbl/Yunnan_100_21_01_8704_17408.png
+val,train/img/Yunnan_100_21_01_8704_12800.png,train/lbl/Yunnan_100_21_01_8704_12800.png
+val,train/img/Yunnan_100_21_01_3584_44544.png,train/lbl/Yunnan_100_21_01_3584_44544.png
+val,train/img/Yunnan_100_21_01_2048_34304.png,train/lbl/Yunnan_100_21_01_2048_34304.png
+val,train/img/Yunnan_100_21_01_1536_44032.png,train/lbl/Yunnan_100_21_01_1536_44032.png
+val,train/img/Yunnan_100_21_01_5632_7680.png,train/lbl/Yunnan_100_21_01_5632_7680.png
+val,train/img/Yunnan_100_21_01_2048_45056.png,train/lbl/Yunnan_100_21_01_2048_45056.png
+val,train/img/Yunnan_100_21_01_16896_22016.png,train/lbl/Yunnan_100_21_01_16896_22016.png
+val,train/img/Yunnan_100_21_01_12800_3584.png,train/lbl/Yunnan_100_21_01_12800_3584.png
+val,train/img/Yunnan_100_21_01_16896_39936.png,train/lbl/Yunnan_100_21_01_16896_39936.png
+val,train/img/Yunnan_100_21_01_0_29696.png,train/lbl/Yunnan_100_21_01_0_29696.png
+val,train/img/Yunnan_100_21_01_1536_36352.png,train/lbl/Yunnan_100_21_01_1536_36352.png
+val,train/img/Yunnan_100_21_01_0_9216.png,train/lbl/Yunnan_100_21_01_0_9216.png
+val,train/img/Yunnan_100_21_01_1536_3584.png,train/lbl/Yunnan_100_21_01_1536_3584.png
+val,train/img/Yunnan_100_21_01_12288_14848.png,train/lbl/Yunnan_100_21_01_12288_14848.png
+val,train/img/Yunnan_100_21_01_7680_4096.png,train/lbl/Yunnan_100_21_01_7680_4096.png
+val,train/img/Yunnan_100_21_01_1536_1024.png,train/lbl/Yunnan_100_21_01_1536_1024.png
+val,train/img/Yunnan_100_21_01_1024_33792.png,train/lbl/Yunnan_100_21_01_1024_33792.png
+val,train/img/Yunnan_100_21_01_3584_34304.png,train/lbl/Yunnan_100_21_01_3584_34304.png
+val,train/img/Yunnan_100_21_01_4608_19456.png,train/lbl/Yunnan_100_21_01_4608_19456.png
+val,train/img/Yunnan_100_21_01_18432_512.png,train/lbl/Yunnan_100_21_01_18432_512.png
+val,train/img/Yunnan_100_21_01_18944_25088.png,train/lbl/Yunnan_100_21_01_18944_25088.png
+val,train/img/Yunnan_100_21_01_1536_45056.png,train/lbl/Yunnan_100_21_01_1536_45056.png
+val,train/img/Yunnan_100_21_01_6656_45568.png,train/lbl/Yunnan_100_21_01_6656_45568.png
+val,train/img/Yunnan_100_21_01_17408_23552.png,train/lbl/Yunnan_100_21_01_17408_23552.png
+val,train/img/Yunnan_100_21_01_2560_4096.png,train/lbl/Yunnan_100_21_01_2560_4096.png
+val,train/img/Yunnan_100_21_01_15872_10240.png,train/lbl/Yunnan_100_21_01_15872_10240.png
+val,train/img/Yunnan_100_21_01_7168_41984.png,train/lbl/Yunnan_100_21_01_7168_41984.png
+val,train/img/Yunnan_100_21_01_2560_11264.png,train/lbl/Yunnan_100_21_01_2560_11264.png
+val,train/img/Yunnan_100_21_01_15872_22016.png,train/lbl/Yunnan_100_21_01_15872_22016.png
+val,train/img/Yunnan_100_21_01_3072_32768.png,train/lbl/Yunnan_100_21_01_3072_32768.png
+val,train/img/Yunnan_100_21_01_9216_2048.png,train/lbl/Yunnan_100_21_01_9216_2048.png
+val,train/img/Yunnan_100_21_01_5632_43008.png,train/lbl/Yunnan_100_21_01_5632_43008.png
+val,train/img/Yunnan_100_21_01_16384_19968.png,train/lbl/Yunnan_100_21_01_16384_19968.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_21504.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_21504.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_26624.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_26624.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_39936.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_39936.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_45568.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_45568.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_4608.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_4608.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_0_6144.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_0_6144.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10240_13312.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10240_13312.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10240_15360.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10240_15360.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10240_20480.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10240_20480.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10240_8704.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10240_8704.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10240_9728.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10240_9728.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1024_15872.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1024_15872.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1024_20992.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1024_20992.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1024_27648.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1024_27648.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1024_5632.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1024_5632.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10752_13824.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10752_13824.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10752_15360.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10752_15360.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10752_17920.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10752_17920.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_10752_9216.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_10752_9216.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11264_14336.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11264_14336.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11264_30720.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11264_30720.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11264_31744.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11264_31744.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11264_42496.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11264_42496.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11264_8704.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11264_8704.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11776_35328.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11776_35328.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11776_36864.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11776_36864.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_11776_40960.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_11776_40960.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_12800_5120.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_12800_5120.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_19968.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_19968.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_34304.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_34304.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_35840.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_35840.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_36352.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_36352.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_39936.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_39936.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_40448.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_40448.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_4096.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_4096.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_41472.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_41472.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13312_41984.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13312_41984.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13824_18944.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13824_18944.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13824_20480.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13824_20480.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13824_35840.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13824_35840.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13824_36352.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13824_36352.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_13824_41984.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_13824_41984.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_14336_45568.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_14336_45568.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_14336_512.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_14336_512.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_15360_34304.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_15360_34304.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_15360_34816.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_15360_34816.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_14336.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_14336.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_15360.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_15360.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_16896.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_16896.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_18944.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_18944.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_20480.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_20480.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_40448.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_40448.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_40960.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_40960.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_1536_9728.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_1536_9728.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_15872_19968.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_15872_19968.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_15872_22528.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_15872_22528.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_15872_5120.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_15872_5120.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16384_10240.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16384_10240.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16384_11264.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16384_11264.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16384_34816.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16384_34816.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16384_3584.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16384_3584.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16896_11264.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16896_11264.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16896_13824.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16896_13824.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16896_23552.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16896_23552.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_16896_32256.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_16896_32256.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_17408_9728.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_17408_9728.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_17920_11776.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_17920_11776.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_17920_6144.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_17920_6144.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_18432_23552.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_18432_23552.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_18432_37888.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_18432_37888.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_18944_24064.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_18944_24064.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_19456_26112.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_19456_26112.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_19456_7168.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_19456_7168.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_19456_8192.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_19456_8192.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2048_23552.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2048_23552.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2048_37376.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2048_37376.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2048_41984.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2048_41984.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2048_5120.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2048_5120.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2048_9728.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2048_9728.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_1024.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_1024.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_10752.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_10752.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_26624.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_26624.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_43520.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_43520.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_4608.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_4608.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_2560_8192.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_2560_8192.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_1024.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_1024.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_10240.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_10240.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_20480.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_20480.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_22016.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_22016.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_2560.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_2560.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_34816.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_34816.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_36352.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_36352.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_46080.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_46080.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_7168.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_7168.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3072_7680.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3072_7680.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3584_17408.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3584_17408.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3584_33280.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3584_33280.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_3584_3584.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_3584_3584.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_18944.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_18944.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_24576.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_24576.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_33792.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_33792.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_4096.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_4096.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_43520.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_43520.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_4608.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_4608.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_46080.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_46080.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_6144.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_6144.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4096_8192.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4096_8192.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_12800.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_12800.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_13312.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_13312.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_17920.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_17920.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_23552.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_23552.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_24064.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_24064.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_24576.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_24576.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_5120.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_5120.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_4608_8704.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_4608_8704.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_10240.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_10240.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_15872.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_15872.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_16384.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_16384.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_30208.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_30208.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_31744.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_31744.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5120_5120.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5120_5120.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_512_20480.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_512_20480.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_512_25088.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_512_25088.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_512_26624.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_512_26624.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_512_3072.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_512_3072.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_512_38400.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_512_38400.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5632_0.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5632_0.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_5632_34304.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_5632_34304.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6144_1024.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6144_1024.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6144_19456.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6144_19456.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6656_33280.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6656_33280.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6656_3584.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6656_3584.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6656_44544.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6656_44544.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_6656_4608.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_6656_4608.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_14336.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_14336.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_20992.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_20992.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_23040.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_23040.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_4096.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_4096.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_40960.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_40960.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_44032.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_44032.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7168_45056.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7168_45056.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_17920.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_17920.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_18944.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_18944.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_25088.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_25088.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_30208.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_30208.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_31744.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_31744.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_6144.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_6144.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_7680_8192.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_7680_8192.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8192_13824.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8192_13824.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8192_14848.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8192_14848.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_11776.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_11776.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_17920.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_17920.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_23040.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_23040.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_31744.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_31744.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_32256.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_32256.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_32768.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_32768.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_39424.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_39424.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_8704_8704.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_8704_8704.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_1536.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_1536.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_15872.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_15872.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_19456.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_19456.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_22528.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_22528.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_37888.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_37888.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9216_9216.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9216_9216.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_16384.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_16384.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_17920.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_17920.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_26624.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_26624.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_34816.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_34816.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_36352.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_36352.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_4096.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_4096.png
+test,test/Yungui Plateau/img/Yunnan_100_21_01_9728_9728.png,test/Yungui Plateau/lbl/Yunnan_100_21_01_9728_9728.png

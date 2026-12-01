@@ -1,0 +1,1602 @@
+split,image,mask
+train,train/img/anhui_116_31_03_5632_14848.png,train/lbl/anhui_116_31_03_5632_14848.png
+train,train/img/anhui_116.3_32.8_04_8192_6144.png,train/lbl/anhui_116.3_32.8_04_8192_6144.png
+train,train/img/anhui_116_31_03_12288_20992.png,train/lbl/anhui_116_31_03_12288_20992.png
+train,train/img/anhui_116_31_03_1536_11776.png,train/lbl/anhui_116_31_03_1536_11776.png
+train,train/img/anhui_116.3_32.8_04_2560_3584.png,train/lbl/anhui_116.3_32.8_04_2560_3584.png
+train,train/img/anhui_116.3_32.8_04_1536_22016.png,train/lbl/anhui_116.3_32.8_04_1536_22016.png
+train,train/img/anhui_116_31_03_2560_15360.png,train/lbl/anhui_116_31_03_2560_15360.png
+train,train/img/anhui_116.3_32.8_04_10240_20480.png,train/lbl/anhui_116.3_32.8_04_10240_20480.png
+train,train/img/anhui_116_31_03_3072_11776.png,train/lbl/anhui_116_31_03_3072_11776.png
+train,train/img/anhui_116_31_03_7168_4608.png,train/lbl/anhui_116_31_03_7168_4608.png
+train,train/img/anhui_116.3_32.8_04_4608_7680.png,train/lbl/anhui_116.3_32.8_04_4608_7680.png
+train,train/img/anhui_116_31_03_3072_512.png,train/lbl/anhui_116_31_03_3072_512.png
+train,train/img/anhui_116_31_03_0_0.png,train/lbl/anhui_116_31_03_0_0.png
+train,train/img/anhui_116_31_03_10240_9728.png,train/lbl/anhui_116_31_03_10240_9728.png
+train,train/img/anhui_116_31_03_10240_18944.png,train/lbl/anhui_116_31_03_10240_18944.png
+train,train/img/anhui_116_31_03_5120_14336.png,train/lbl/anhui_116_31_03_5120_14336.png
+train,train/img/anhui_116_31_03_8704_7680.png,train/lbl/anhui_116_31_03_8704_7680.png
+train,train/img/anhui_116.3_32.8_04_2560_19968.png,train/lbl/anhui_116.3_32.8_04_2560_19968.png
+train,train/img/anhui_116_31_03_3072_4608.png,train/lbl/anhui_116_31_03_3072_4608.png
+train,train/img/anhui_116.3_32.8_04_9216_9728.png,train/lbl/anhui_116.3_32.8_04_9216_9728.png
+train,train/img/anhui_116.3_32.8_04_1024_17920.png,train/lbl/anhui_116.3_32.8_04_1024_17920.png
+train,train/img/anhui_116.3_32.8_04_7680_3584.png,train/lbl/anhui_116.3_32.8_04_7680_3584.png
+train,train/img/anhui_116_31_03_2560_16384.png,train/lbl/anhui_116_31_03_2560_16384.png
+train,train/img/anhui_116.3_32.8_04_6144_4608.png,train/lbl/anhui_116.3_32.8_04_6144_4608.png
+train,train/img/anhui_116_31_03_9216_19968.png,train/lbl/anhui_116_31_03_9216_19968.png
+train,train/img/anhui_116_31_03_14848_17920.png,train/lbl/anhui_116_31_03_14848_17920.png
+train,train/img/anhui_116_31_03_512_512.png,train/lbl/anhui_116_31_03_512_512.png
+train,train/img/anhui_116_31_03_5632_6144.png,train/lbl/anhui_116_31_03_5632_6144.png
+train,train/img/anhui_116.3_32.8_04_10240_11776.png,train/lbl/anhui_116.3_32.8_04_10240_11776.png
+train,train/img/anhui_116_31_03_2560_13824.png,train/lbl/anhui_116_31_03_2560_13824.png
+train,train/img/anhui_116.3_32.8_04_6144_9216.png,train/lbl/anhui_116.3_32.8_04_6144_9216.png
+train,train/img/anhui_116.3_32.8_04_12800_0.png,train/lbl/anhui_116.3_32.8_04_12800_0.png
+train,train/img/anhui_116_31_03_12288_15360.png,train/lbl/anhui_116_31_03_12288_15360.png
+train,train/img/anhui_116_31_03_7168_5632.png,train/lbl/anhui_116_31_03_7168_5632.png
+train,train/img/anhui_116_31_03_12800_17408.png,train/lbl/anhui_116_31_03_12800_17408.png
+train,train/img/anhui_116_31_03_10240_3072.png,train/lbl/anhui_116_31_03_10240_3072.png
+train,train/img/anhui_116_31_03_14336_19456.png,train/lbl/anhui_116_31_03_14336_19456.png
+train,train/img/anhui_116_31_03_7168_19456.png,train/lbl/anhui_116_31_03_7168_19456.png
+train,train/img/anhui_116_31_03_10240_17920.png,train/lbl/anhui_116_31_03_10240_17920.png
+train,train/img/anhui_116_31_03_13824_14848.png,train/lbl/anhui_116_31_03_13824_14848.png
+train,train/img/anhui_116_31_03_10240_8192.png,train/lbl/anhui_116_31_03_10240_8192.png
+train,train/img/anhui_116_31_03_6656_16896.png,train/lbl/anhui_116_31_03_6656_16896.png
+train,train/img/anhui_116_31_03_6656_3584.png,train/lbl/anhui_116_31_03_6656_3584.png
+train,train/img/anhui_116.3_32.8_04_12800_22016.png,train/lbl/anhui_116.3_32.8_04_12800_22016.png
+train,train/img/anhui_116_31_03_9216_2048.png,train/lbl/anhui_116_31_03_9216_2048.png
+train,train/img/anhui_116_31_03_512_10240.png,train/lbl/anhui_116_31_03_512_10240.png
+train,train/img/anhui_116.3_32.8_04_9216_14848.png,train/lbl/anhui_116.3_32.8_04_9216_14848.png
+train,train/img/anhui_116.3_32.8_04_12288_5632.png,train/lbl/anhui_116.3_32.8_04_12288_5632.png
+train,train/img/anhui_116.3_32.8_04_12800_5632.png,train/lbl/anhui_116.3_32.8_04_12800_5632.png
+train,train/img/anhui_116.3_32.8_04_5120_20992.png,train/lbl/anhui_116.3_32.8_04_5120_20992.png
+train,train/img/anhui_116_31_03_3072_7168.png,train/lbl/anhui_116_31_03_3072_7168.png
+train,train/img/anhui_116_31_03_7168_11264.png,train/lbl/anhui_116_31_03_7168_11264.png
+train,train/img/anhui_116_31_03_0_4608.png,train/lbl/anhui_116_31_03_0_4608.png
+train,train/img/anhui_116.3_32.8_04_7168_8192.png,train/lbl/anhui_116.3_32.8_04_7168_8192.png
+train,train/img/anhui_116.3_32.8_04_1536_16384.png,train/lbl/anhui_116.3_32.8_04_1536_16384.png
+train,train/img/anhui_116.3_32.8_04_3072_18944.png,train/lbl/anhui_116.3_32.8_04_3072_18944.png
+train,train/img/anhui_116.3_32.8_04_1024_15360.png,train/lbl/anhui_116.3_32.8_04_1024_15360.png
+train,train/img/anhui_116.3_32.8_04_3584_6144.png,train/lbl/anhui_116.3_32.8_04_3584_6144.png
+train,train/img/anhui_116.3_32.8_04_3072_15360.png,train/lbl/anhui_116.3_32.8_04_3072_15360.png
+train,train/img/anhui_116_31_03_5632_12800.png,train/lbl/anhui_116_31_03_5632_12800.png
+train,train/img/anhui_116_31_03_12288_4608.png,train/lbl/anhui_116_31_03_12288_4608.png
+train,train/img/anhui_116_31_03_13312_14336.png,train/lbl/anhui_116_31_03_13312_14336.png
+train,train/img/anhui_116.3_32.8_04_0_8704.png,train/lbl/anhui_116.3_32.8_04_0_8704.png
+train,train/img/anhui_116_31_03_14336_20480.png,train/lbl/anhui_116_31_03_14336_20480.png
+train,train/img/anhui_116_31_03_6144_10240.png,train/lbl/anhui_116_31_03_6144_10240.png
+train,train/img/anhui_116.3_32.8_04_5120_12800.png,train/lbl/anhui_116.3_32.8_04_5120_12800.png
+train,train/img/anhui_116_31_03_6656_10752.png,train/lbl/anhui_116_31_03_6656_10752.png
+train,train/img/anhui_116_31_03_1024_6144.png,train/lbl/anhui_116_31_03_1024_6144.png
+train,train/img/anhui_116_31_03_0_6144.png,train/lbl/anhui_116_31_03_0_6144.png
+train,train/img/anhui_116.3_32.8_04_6656_6656.png,train/lbl/anhui_116.3_32.8_04_6656_6656.png
+train,train/img/anhui_116_31_03_9728_10240.png,train/lbl/anhui_116_31_03_9728_10240.png
+train,train/img/anhui_116.3_32.8_04_3584_18432.png,train/lbl/anhui_116.3_32.8_04_3584_18432.png
+train,train/img/anhui_116_31_03_2048_4096.png,train/lbl/anhui_116_31_03_2048_4096.png
+train,train/img/anhui_116_31_03_12288_1024.png,train/lbl/anhui_116_31_03_12288_1024.png
+train,train/img/anhui_116_31_03_4608_7168.png,train/lbl/anhui_116_31_03_4608_7168.png
+train,train/img/anhui_116_31_03_4096_16384.png,train/lbl/anhui_116_31_03_4096_16384.png
+train,train/img/anhui_116.3_32.8_04_3584_12800.png,train/lbl/anhui_116.3_32.8_04_3584_12800.png
+train,train/img/anhui_116_31_03_7168_14848.png,train/lbl/anhui_116_31_03_7168_14848.png
+train,train/img/anhui_116.3_32.8_04_9216_8192.png,train/lbl/anhui_116.3_32.8_04_9216_8192.png
+train,train/img/anhui_116_31_03_13824_20480.png,train/lbl/anhui_116_31_03_13824_20480.png
+train,train/img/anhui_116_31_03_6144_18944.png,train/lbl/anhui_116_31_03_6144_18944.png
+train,train/img/anhui_116_31_03_8192_10240.png,train/lbl/anhui_116_31_03_8192_10240.png
+train,train/img/anhui_116_31_03_3584_19968.png,train/lbl/anhui_116_31_03_3584_19968.png
+train,train/img/anhui_116.3_32.8_04_9216_8704.png,train/lbl/anhui_116.3_32.8_04_9216_8704.png
+train,train/img/anhui_116.3_32.8_04_9728_21504.png,train/lbl/anhui_116.3_32.8_04_9728_21504.png
+train,train/img/anhui_116_31_03_5632_1536.png,train/lbl/anhui_116_31_03_5632_1536.png
+train,train/img/anhui_116_31_03_3584_2048.png,train/lbl/anhui_116_31_03_3584_2048.png
+train,train/img/anhui_116_31_03_9728_11264.png,train/lbl/anhui_116_31_03_9728_11264.png
+train,train/img/anhui_116_31_03_10240_15872.png,train/lbl/anhui_116_31_03_10240_15872.png
+train,train/img/anhui_116_31_03_9728_11776.png,train/lbl/anhui_116_31_03_9728_11776.png
+train,train/img/anhui_116.3_32.8_04_9216_10752.png,train/lbl/anhui_116.3_32.8_04_9216_10752.png
+train,train/img/anhui_116_31_03_14336_3072.png,train/lbl/anhui_116_31_03_14336_3072.png
+train,train/img/anhui_116_31_03_3072_11264.png,train/lbl/anhui_116_31_03_3072_11264.png
+train,train/img/anhui_116.3_32.8_04_5120_10240.png,train/lbl/anhui_116.3_32.8_04_5120_10240.png
+train,train/img/anhui_116_31_03_5120_9216.png,train/lbl/anhui_116_31_03_5120_9216.png
+train,train/img/anhui_116.3_32.8_04_4096_18432.png,train/lbl/anhui_116.3_32.8_04_4096_18432.png
+train,train/img/anhui_116.3_32.8_04_1024_11264.png,train/lbl/anhui_116.3_32.8_04_1024_11264.png
+train,train/img/anhui_116_31_03_0_3072.png,train/lbl/anhui_116_31_03_0_3072.png
+train,train/img/anhui_116_31_03_10752_2048.png,train/lbl/anhui_116_31_03_10752_2048.png
+train,train/img/anhui_116_31_03_1024_2048.png,train/lbl/anhui_116_31_03_1024_2048.png
+train,train/img/anhui_116.3_32.8_04_0_3584.png,train/lbl/anhui_116.3_32.8_04_0_3584.png
+train,train/img/anhui_116.3_32.8_04_11264_5120.png,train/lbl/anhui_116.3_32.8_04_11264_5120.png
+train,train/img/anhui_116_31_03_8704_4096.png,train/lbl/anhui_116_31_03_8704_4096.png
+train,train/img/anhui_116_31_03_11264_5632.png,train/lbl/anhui_116_31_03_11264_5632.png
+train,train/img/anhui_116.3_32.8_04_7680_2048.png,train/lbl/anhui_116.3_32.8_04_7680_2048.png
+train,train/img/anhui_116_31_03_1024_11776.png,train/lbl/anhui_116_31_03_1024_11776.png
+train,train/img/anhui_116.3_32.8_04_4096_10240.png,train/lbl/anhui_116.3_32.8_04_4096_10240.png
+train,train/img/anhui_116_31_03_4608_3584.png,train/lbl/anhui_116_31_03_4608_3584.png
+train,train/img/anhui_116_31_03_5632_8704.png,train/lbl/anhui_116_31_03_5632_8704.png
+train,train/img/anhui_116.3_32.8_04_8192_1024.png,train/lbl/anhui_116.3_32.8_04_8192_1024.png
+train,train/img/anhui_116_31_03_2560_11264.png,train/lbl/anhui_116_31_03_2560_11264.png
+train,train/img/anhui_116_31_03_13824_21504.png,train/lbl/anhui_116_31_03_13824_21504.png
+train,train/img/anhui_116_31_03_11776_16896.png,train/lbl/anhui_116_31_03_11776_16896.png
+train,train/img/anhui_116_31_03_14336_2048.png,train/lbl/anhui_116_31_03_14336_2048.png
+train,train/img/anhui_116.3_32.8_04_4608_4608.png,train/lbl/anhui_116.3_32.8_04_4608_4608.png
+train,train/img/anhui_116_31_03_2048_10240.png,train/lbl/anhui_116_31_03_2048_10240.png
+train,train/img/anhui_116_31_03_1536_7680.png,train/lbl/anhui_116_31_03_1536_7680.png
+train,train/img/anhui_116_31_03_0_17408.png,train/lbl/anhui_116_31_03_0_17408.png
+train,train/img/anhui_116_31_03_8192_8192.png,train/lbl/anhui_116_31_03_8192_8192.png
+train,train/img/anhui_116.3_32.8_04_10752_13824.png,train/lbl/anhui_116.3_32.8_04_10752_13824.png
+train,train/img/anhui_116_31_03_8704_1024.png,train/lbl/anhui_116_31_03_8704_1024.png
+train,train/img/anhui_116_31_03_5120_7680.png,train/lbl/anhui_116_31_03_5120_7680.png
+train,train/img/anhui_116_31_03_5120_3072.png,train/lbl/anhui_116_31_03_5120_3072.png
+train,train/img/anhui_116.3_32.8_04_12800_8704.png,train/lbl/anhui_116.3_32.8_04_12800_8704.png
+train,train/img/anhui_116.3_32.8_04_5632_3584.png,train/lbl/anhui_116.3_32.8_04_5632_3584.png
+train,train/img/anhui_116.3_32.8_04_11776_0.png,train/lbl/anhui_116.3_32.8_04_11776_0.png
+train,train/img/anhui_116_31_03_6656_17920.png,train/lbl/anhui_116_31_03_6656_17920.png
+train,train/img/anhui_116_31_03_7680_7680.png,train/lbl/anhui_116_31_03_7680_7680.png
+train,train/img/anhui_116_31_03_14848_22016.png,train/lbl/anhui_116_31_03_14848_22016.png
+train,train/img/anhui_116_31_03_9216_17408.png,train/lbl/anhui_116_31_03_9216_17408.png
+train,train/img/anhui_116_31_03_9216_14848.png,train/lbl/anhui_116_31_03_9216_14848.png
+train,train/img/anhui_116_31_03_2560_18944.png,train/lbl/anhui_116_31_03_2560_18944.png
+train,train/img/anhui_116_31_03_10752_12288.png,train/lbl/anhui_116_31_03_10752_12288.png
+train,train/img/anhui_116.3_32.8_04_12800_14848.png,train/lbl/anhui_116.3_32.8_04_12800_14848.png
+train,train/img/anhui_116.3_32.8_04_1536_14848.png,train/lbl/anhui_116.3_32.8_04_1536_14848.png
+train,train/img/anhui_116.3_32.8_04_8192_13824.png,train/lbl/anhui_116.3_32.8_04_8192_13824.png
+train,train/img/anhui_116_31_03_1536_20480.png,train/lbl/anhui_116_31_03_1536_20480.png
+train,train/img/anhui_116_31_03_11264_18944.png,train/lbl/anhui_116_31_03_11264_18944.png
+train,train/img/anhui_116_31_03_7168_3584.png,train/lbl/anhui_116_31_03_7168_3584.png
+train,train/img/anhui_116_31_03_512_21504.png,train/lbl/anhui_116_31_03_512_21504.png
+train,train/img/anhui_116_31_03_3584_11264.png,train/lbl/anhui_116_31_03_3584_11264.png
+train,train/img/anhui_116_31_03_5632_19456.png,train/lbl/anhui_116_31_03_5632_19456.png
+train,train/img/anhui_116.3_32.8_04_9216_6144.png,train/lbl/anhui_116.3_32.8_04_9216_6144.png
+train,train/img/anhui_116_31_03_6656_0.png,train/lbl/anhui_116_31_03_6656_0.png
+train,train/img/anhui_116_31_03_9728_3072.png,train/lbl/anhui_116_31_03_9728_3072.png
+train,train/img/anhui_116_31_03_2048_2048.png,train/lbl/anhui_116_31_03_2048_2048.png
+train,train/img/anhui_116_31_03_13312_7680.png,train/lbl/anhui_116_31_03_13312_7680.png
+train,train/img/anhui_116_31_03_11776_18944.png,train/lbl/anhui_116_31_03_11776_18944.png
+train,train/img/anhui_116.3_32.8_04_13824_2560.png,train/lbl/anhui_116.3_32.8_04_13824_2560.png
+train,train/img/anhui_116_31_03_9728_512.png,train/lbl/anhui_116_31_03_9728_512.png
+train,train/img/anhui_116_31_03_6656_512.png,train/lbl/anhui_116_31_03_6656_512.png
+train,train/img/anhui_116_31_03_12288_0.png,train/lbl/anhui_116_31_03_12288_0.png
+train,train/img/anhui_116.3_32.8_04_6656_13824.png,train/lbl/anhui_116.3_32.8_04_6656_13824.png
+train,train/img/anhui_116_31_03_10752_18944.png,train/lbl/anhui_116_31_03_10752_18944.png
+train,train/img/anhui_116_31_03_10752_8704.png,train/lbl/anhui_116_31_03_10752_8704.png
+train,train/img/anhui_116_31_03_6656_22016.png,train/lbl/anhui_116_31_03_6656_22016.png
+train,train/img/anhui_116.3_32.8_04_3072_14848.png,train/lbl/anhui_116.3_32.8_04_3072_14848.png
+train,train/img/anhui_116.3_32.8_04_5120_3072.png,train/lbl/anhui_116.3_32.8_04_5120_3072.png
+train,train/img/anhui_116_31_03_5120_2048.png,train/lbl/anhui_116_31_03_5120_2048.png
+train,train/img/anhui_116.3_32.8_04_10240_9728.png,train/lbl/anhui_116.3_32.8_04_10240_9728.png
+train,train/img/anhui_116_31_03_11776_15360.png,train/lbl/anhui_116_31_03_11776_15360.png
+train,train/img/anhui_116_31_03_13824_17920.png,train/lbl/anhui_116_31_03_13824_17920.png
+train,train/img/anhui_116_31_03_10240_20480.png,train/lbl/anhui_116_31_03_10240_20480.png
+train,train/img/anhui_116_31_03_8192_17408.png,train/lbl/anhui_116_31_03_8192_17408.png
+train,train/img/anhui_116.3_32.8_04_7680_5632.png,train/lbl/anhui_116.3_32.8_04_7680_5632.png
+train,train/img/anhui_116_31_03_4096_13824.png,train/lbl/anhui_116_31_03_4096_13824.png
+train,train/img/anhui_116_31_03_13312_512.png,train/lbl/anhui_116_31_03_13312_512.png
+train,train/img/anhui_116_31_03_12288_16384.png,train/lbl/anhui_116_31_03_12288_16384.png
+train,train/img/anhui_116.3_32.8_04_10752_21504.png,train/lbl/anhui_116.3_32.8_04_10752_21504.png
+train,train/img/anhui_116_31_03_6656_12800.png,train/lbl/anhui_116_31_03_6656_12800.png
+train,train/img/anhui_116.3_32.8_04_11776_19456.png,train/lbl/anhui_116.3_32.8_04_11776_19456.png
+train,train/img/anhui_116_31_03_8704_2560.png,train/lbl/anhui_116_31_03_8704_2560.png
+train,train/img/anhui_116.3_32.8_04_4096_1536.png,train/lbl/anhui_116.3_32.8_04_4096_1536.png
+train,train/img/anhui_116.3_32.8_04_6656_13312.png,train/lbl/anhui_116.3_32.8_04_6656_13312.png
+train,train/img/anhui_116.3_32.8_04_4096_10752.png,train/lbl/anhui_116.3_32.8_04_4096_10752.png
+train,train/img/anhui_116.3_32.8_04_512_13312.png,train/lbl/anhui_116.3_32.8_04_512_13312.png
+train,train/img/anhui_116_31_03_4608_11776.png,train/lbl/anhui_116_31_03_4608_11776.png
+train,train/img/anhui_116_31_03_9728_19456.png,train/lbl/anhui_116_31_03_9728_19456.png
+train,train/img/anhui_116_31_03_12800_17920.png,train/lbl/anhui_116_31_03_12800_17920.png
+train,train/img/anhui_116_31_03_7680_12800.png,train/lbl/anhui_116_31_03_7680_12800.png
+train,train/img/anhui_116.3_32.8_04_5120_18432.png,train/lbl/anhui_116.3_32.8_04_5120_18432.png
+train,train/img/anhui_116_31_03_0_20480.png,train/lbl/anhui_116_31_03_0_20480.png
+train,train/img/anhui_116.3_32.8_04_11776_4096.png,train/lbl/anhui_116.3_32.8_04_11776_4096.png
+train,train/img/anhui_116_31_03_5120_18944.png,train/lbl/anhui_116_31_03_5120_18944.png
+train,train/img/anhui_116.3_32.8_04_9728_14848.png,train/lbl/anhui_116.3_32.8_04_9728_14848.png
+train,train/img/anhui_116_31_03_10240_16384.png,train/lbl/anhui_116_31_03_10240_16384.png
+train,train/img/anhui_116_31_03_1024_5120.png,train/lbl/anhui_116_31_03_1024_5120.png
+train,train/img/anhui_116.3_32.8_04_13312_3584.png,train/lbl/anhui_116.3_32.8_04_13312_3584.png
+train,train/img/anhui_116.3_32.8_04_11776_10240.png,train/lbl/anhui_116.3_32.8_04_11776_10240.png
+train,train/img/anhui_116.3_32.8_04_9216_1536.png,train/lbl/anhui_116.3_32.8_04_9216_1536.png
+train,train/img/anhui_116_31_03_9216_6656.png,train/lbl/anhui_116_31_03_9216_6656.png
+train,train/img/anhui_116.3_32.8_04_12800_14336.png,train/lbl/anhui_116.3_32.8_04_12800_14336.png
+train,train/img/anhui_116.3_32.8_04_6144_8192.png,train/lbl/anhui_116.3_32.8_04_6144_8192.png
+train,train/img/anhui_116.3_32.8_04_9728_4608.png,train/lbl/anhui_116.3_32.8_04_9728_4608.png
+train,train/img/anhui_116_31_03_7168_18944.png,train/lbl/anhui_116_31_03_7168_18944.png
+train,train/img/anhui_116_31_03_1536_21504.png,train/lbl/anhui_116_31_03_1536_21504.png
+train,train/img/anhui_116_31_03_2048_5120.png,train/lbl/anhui_116_31_03_2048_5120.png
+train,train/img/anhui_116_31_03_6144_20480.png,train/lbl/anhui_116_31_03_6144_20480.png
+train,train/img/anhui_116.3_32.8_04_10240_0.png,train/lbl/anhui_116.3_32.8_04_10240_0.png
+train,train/img/anhui_116.3_32.8_04_13312_15872.png,train/lbl/anhui_116.3_32.8_04_13312_15872.png
+train,train/img/anhui_116_31_03_9728_0.png,train/lbl/anhui_116_31_03_9728_0.png
+train,train/img/anhui_116_31_03_6144_2560.png,train/lbl/anhui_116_31_03_6144_2560.png
+train,train/img/anhui_116_31_03_11776_14336.png,train/lbl/anhui_116_31_03_11776_14336.png
+train,train/img/anhui_116_31_03_13824_15360.png,train/lbl/anhui_116_31_03_13824_15360.png
+train,train/img/anhui_116_31_03_14336_21504.png,train/lbl/anhui_116_31_03_14336_21504.png
+train,train/img/anhui_116.3_32.8_04_12800_3584.png,train/lbl/anhui_116.3_32.8_04_12800_3584.png
+train,train/img/anhui_116_31_03_5120_6656.png,train/lbl/anhui_116_31_03_5120_6656.png
+train,train/img/anhui_116.3_32.8_04_512_0.png,train/lbl/anhui_116.3_32.8_04_512_0.png
+train,train/img/anhui_116.3_32.8_04_4608_5120.png,train/lbl/anhui_116.3_32.8_04_4608_5120.png
+train,train/img/anhui_116.3_32.8_04_5632_8192.png,train/lbl/anhui_116.3_32.8_04_5632_8192.png
+train,train/img/anhui_116_31_03_512_9728.png,train/lbl/anhui_116_31_03_512_9728.png
+train,train/img/anhui_116.3_32.8_04_10240_2560.png,train/lbl/anhui_116.3_32.8_04_10240_2560.png
+train,train/img/anhui_116.3_32.8_04_12288_20480.png,train/lbl/anhui_116.3_32.8_04_12288_20480.png
+train,train/img/anhui_116.3_32.8_04_3584_9728.png,train/lbl/anhui_116.3_32.8_04_3584_9728.png
+train,train/img/anhui_116_31_03_8192_13824.png,train/lbl/anhui_116_31_03_8192_13824.png
+train,train/img/anhui_116.3_32.8_04_7168_16384.png,train/lbl/anhui_116.3_32.8_04_7168_16384.png
+train,train/img/anhui_116_31_03_512_10752.png,train/lbl/anhui_116_31_03_512_10752.png
+train,train/img/anhui_116_31_03_11776_13312.png,train/lbl/anhui_116_31_03_11776_13312.png
+train,train/img/anhui_116_31_03_7680_13312.png,train/lbl/anhui_116_31_03_7680_13312.png
+train,train/img/anhui_116_31_03_14336_5632.png,train/lbl/anhui_116_31_03_14336_5632.png
+train,train/img/anhui_116_31_03_3584_16896.png,train/lbl/anhui_116_31_03_3584_16896.png
+train,train/img/anhui_116_31_03_9728_17920.png,train/lbl/anhui_116_31_03_9728_17920.png
+train,train/img/anhui_116_31_03_6144_17920.png,train/lbl/anhui_116_31_03_6144_17920.png
+train,train/img/anhui_116_31_03_3072_8192.png,train/lbl/anhui_116_31_03_3072_8192.png
+train,train/img/anhui_116_31_03_14848_14848.png,train/lbl/anhui_116_31_03_14848_14848.png
+train,train/img/anhui_116_31_03_11776_18432.png,train/lbl/anhui_116_31_03_11776_18432.png
+train,train/img/anhui_116_31_03_512_15872.png,train/lbl/anhui_116_31_03_512_15872.png
+train,train/img/anhui_116_31_03_9728_2048.png,train/lbl/anhui_116_31_03_9728_2048.png
+train,train/img/anhui_116_31_03_3584_6144.png,train/lbl/anhui_116_31_03_3584_6144.png
+train,train/img/anhui_116_31_03_12288_12288.png,train/lbl/anhui_116_31_03_12288_12288.png
+train,train/img/anhui_116.3_32.8_04_8704_17408.png,train/lbl/anhui_116.3_32.8_04_8704_17408.png
+train,train/img/anhui_116_31_03_6144_15872.png,train/lbl/anhui_116_31_03_6144_15872.png
+train,train/img/anhui_116_31_03_11776_4608.png,train/lbl/anhui_116_31_03_11776_4608.png
+train,train/img/anhui_116.3_32.8_04_1536_17920.png,train/lbl/anhui_116.3_32.8_04_1536_17920.png
+train,train/img/anhui_116.3_32.8_04_5632_22528.png,train/lbl/anhui_116.3_32.8_04_5632_22528.png
+train,train/img/anhui_116.3_32.8_04_6656_11264.png,train/lbl/anhui_116.3_32.8_04_6656_11264.png
+train,train/img/anhui_116_31_03_2048_11776.png,train/lbl/anhui_116_31_03_2048_11776.png
+train,train/img/anhui_116_31_03_5632_12288.png,train/lbl/anhui_116_31_03_5632_12288.png
+train,train/img/anhui_116_31_03_8704_22528.png,train/lbl/anhui_116_31_03_8704_22528.png
+train,train/img/anhui_116.3_32.8_04_6656_8704.png,train/lbl/anhui_116.3_32.8_04_6656_8704.png
+train,train/img/anhui_116_31_03_8192_11776.png,train/lbl/anhui_116_31_03_8192_11776.png
+train,train/img/anhui_116_31_03_2048_13312.png,train/lbl/anhui_116_31_03_2048_13312.png
+train,train/img/anhui_116.3_32.8_04_10240_7680.png,train/lbl/anhui_116.3_32.8_04_10240_7680.png
+train,train/img/anhui_116_31_03_4608_8192.png,train/lbl/anhui_116_31_03_4608_8192.png
+train,train/img/anhui_116.3_32.8_04_4096_11776.png,train/lbl/anhui_116.3_32.8_04_4096_11776.png
+train,train/img/anhui_116_31_03_13824_1536.png,train/lbl/anhui_116_31_03_13824_1536.png
+train,train/img/anhui_116.3_32.8_04_11264_7680.png,train/lbl/anhui_116.3_32.8_04_11264_7680.png
+train,train/img/anhui_116_31_03_1536_11264.png,train/lbl/anhui_116_31_03_1536_11264.png
+train,train/img/anhui_116.3_32.8_04_4608_15360.png,train/lbl/anhui_116.3_32.8_04_4608_15360.png
+train,train/img/anhui_116_31_03_0_21504.png,train/lbl/anhui_116_31_03_0_21504.png
+train,train/img/anhui_116_31_03_8704_22016.png,train/lbl/anhui_116_31_03_8704_22016.png
+train,train/img/anhui_116_31_03_9216_16384.png,train/lbl/anhui_116_31_03_9216_16384.png
+train,train/img/anhui_116.3_32.8_04_3584_17920.png,train/lbl/anhui_116.3_32.8_04_3584_17920.png
+train,train/img/anhui_116.3_32.8_04_6144_11776.png,train/lbl/anhui_116.3_32.8_04_6144_11776.png
+train,train/img/anhui_116_31_03_3072_12288.png,train/lbl/anhui_116_31_03_3072_12288.png
+train,train/img/anhui_116_31_03_10240_18432.png,train/lbl/anhui_116_31_03_10240_18432.png
+train,train/img/anhui_116.3_32.8_04_3584_11264.png,train/lbl/anhui_116.3_32.8_04_3584_11264.png
+train,train/img/anhui_116_31_03_9216_12800.png,train/lbl/anhui_116_31_03_9216_12800.png
+train,train/img/anhui_116_31_03_7168_8192.png,train/lbl/anhui_116_31_03_7168_8192.png
+train,train/img/anhui_116.3_32.8_04_11776_20480.png,train/lbl/anhui_116.3_32.8_04_11776_20480.png
+train,train/img/anhui_116_31_03_2048_8192.png,train/lbl/anhui_116_31_03_2048_8192.png
+train,train/img/anhui_116.3_32.8_04_8192_10240.png,train/lbl/anhui_116.3_32.8_04_8192_10240.png
+train,train/img/anhui_116_31_03_5120_20992.png,train/lbl/anhui_116_31_03_5120_20992.png
+train,train/img/anhui_116.3_32.8_04_5120_16896.png,train/lbl/anhui_116.3_32.8_04_5120_16896.png
+train,train/img/anhui_116.3_32.8_04_12800_11264.png,train/lbl/anhui_116.3_32.8_04_12800_11264.png
+train,train/img/anhui_116_31_03_3072_17920.png,train/lbl/anhui_116_31_03_3072_17920.png
+train,train/img/anhui_116.3_32.8_04_4608_12800.png,train/lbl/anhui_116.3_32.8_04_4608_12800.png
+train,train/img/anhui_116.3_32.8_04_512_512.png,train/lbl/anhui_116.3_32.8_04_512_512.png
+train,train/img/anhui_116.3_32.8_04_13312_15360.png,train/lbl/anhui_116.3_32.8_04_13312_15360.png
+train,train/img/anhui_116_31_03_6144_18432.png,train/lbl/anhui_116_31_03_6144_18432.png
+train,train/img/anhui_116.3_32.8_04_12288_13824.png,train/lbl/anhui_116.3_32.8_04_12288_13824.png
+train,train/img/anhui_116_31_03_8192_19456.png,train/lbl/anhui_116_31_03_8192_19456.png
+train,train/img/anhui_116_31_03_4096_0.png,train/lbl/anhui_116_31_03_4096_0.png
+train,train/img/anhui_116.3_32.8_04_5120_7680.png,train/lbl/anhui_116.3_32.8_04_5120_7680.png
+train,train/img/anhui_116.3_32.8_04_5632_23040.png,train/lbl/anhui_116.3_32.8_04_5632_23040.png
+train,train/img/anhui_116.3_32.8_04_13312_1024.png,train/lbl/anhui_116.3_32.8_04_13312_1024.png
+train,train/img/anhui_116_31_03_6656_22528.png,train/lbl/anhui_116_31_03_6656_22528.png
+train,train/img/anhui_116_31_03_11264_12288.png,train/lbl/anhui_116_31_03_11264_12288.png
+train,train/img/anhui_116_31_03_3072_17408.png,train/lbl/anhui_116_31_03_3072_17408.png
+train,train/img/anhui_116_31_03_14336_15872.png,train/lbl/anhui_116_31_03_14336_15872.png
+train,train/img/anhui_116.3_32.8_04_0_17408.png,train/lbl/anhui_116.3_32.8_04_0_17408.png
+train,train/img/anhui_116.3_32.8_04_12288_16896.png,train/lbl/anhui_116.3_32.8_04_12288_16896.png
+train,train/img/anhui_116.3_32.8_04_7168_15872.png,train/lbl/anhui_116.3_32.8_04_7168_15872.png
+train,train/img/anhui_116.3_32.8_04_3072_6144.png,train/lbl/anhui_116.3_32.8_04_3072_6144.png
+train,train/img/anhui_116.3_32.8_04_3584_2048.png,train/lbl/anhui_116.3_32.8_04_3584_2048.png
+train,train/img/anhui_116.3_32.8_04_9216_22016.png,train/lbl/anhui_116.3_32.8_04_9216_22016.png
+train,train/img/anhui_116.3_32.8_04_3584_13824.png,train/lbl/anhui_116.3_32.8_04_3584_13824.png
+train,train/img/anhui_116.3_32.8_04_9216_11264.png,train/lbl/anhui_116.3_32.8_04_9216_11264.png
+train,train/img/anhui_116_31_03_2560_14848.png,train/lbl/anhui_116_31_03_2560_14848.png
+train,train/img/anhui_116_31_03_6656_20992.png,train/lbl/anhui_116_31_03_6656_20992.png
+train,train/img/anhui_116.3_32.8_04_7680_14848.png,train/lbl/anhui_116.3_32.8_04_7680_14848.png
+train,train/img/anhui_116.3_32.8_04_8704_10752.png,train/lbl/anhui_116.3_32.8_04_8704_10752.png
+train,train/img/anhui_116.3_32.8_04_4096_7680.png,train/lbl/anhui_116.3_32.8_04_4096_7680.png
+train,train/img/anhui_116_31_03_5632_10752.png,train/lbl/anhui_116_31_03_5632_10752.png
+train,train/img/anhui_116_31_03_2560_11776.png,train/lbl/anhui_116_31_03_2560_11776.png
+train,train/img/anhui_116_31_03_7168_12288.png,train/lbl/anhui_116_31_03_7168_12288.png
+train,train/img/anhui_116_31_03_512_9216.png,train/lbl/anhui_116_31_03_512_9216.png
+train,train/img/anhui_116.3_32.8_04_12288_1024.png,train/lbl/anhui_116.3_32.8_04_12288_1024.png
+train,train/img/anhui_116_31_03_3584_13824.png,train/lbl/anhui_116_31_03_3584_13824.png
+train,train/img/anhui_116_31_03_14848_6144.png,train/lbl/anhui_116_31_03_14848_6144.png
+train,train/img/anhui_116_31_03_6656_11776.png,train/lbl/anhui_116_31_03_6656_11776.png
+train,train/img/anhui_116_31_03_0_11776.png,train/lbl/anhui_116_31_03_0_11776.png
+train,train/img/anhui_116_31_03_4096_15360.png,train/lbl/anhui_116_31_03_4096_15360.png
+train,train/img/anhui_116_31_03_10752_8192.png,train/lbl/anhui_116_31_03_10752_8192.png
+train,train/img/anhui_116_31_03_0_16384.png,train/lbl/anhui_116_31_03_0_16384.png
+train,train/img/anhui_116.3_32.8_04_12288_23040.png,train/lbl/anhui_116.3_32.8_04_12288_23040.png
+train,train/img/anhui_116_31_03_6656_8704.png,train/lbl/anhui_116_31_03_6656_8704.png
+train,train/img/anhui_116_31_03_9216_11776.png,train/lbl/anhui_116_31_03_9216_11776.png
+train,train/img/anhui_116_31_03_2560_0.png,train/lbl/anhui_116_31_03_2560_0.png
+train,train/img/anhui_116_31_03_1024_14848.png,train/lbl/anhui_116_31_03_1024_14848.png
+train,train/img/anhui_116_31_03_9728_15360.png,train/lbl/anhui_116_31_03_9728_15360.png
+train,train/img/anhui_116.3_32.8_04_6656_0.png,train/lbl/anhui_116.3_32.8_04_6656_0.png
+train,train/img/anhui_116.3_32.8_04_7680_512.png,train/lbl/anhui_116.3_32.8_04_7680_512.png
+train,train/img/anhui_116_31_03_4096_17920.png,train/lbl/anhui_116_31_03_4096_17920.png
+train,train/img/anhui_116_31_03_11264_19968.png,train/lbl/anhui_116_31_03_11264_19968.png
+train,train/img/anhui_116_31_03_2560_12800.png,train/lbl/anhui_116_31_03_2560_12800.png
+train,train/img/anhui_116_31_03_3584_4096.png,train/lbl/anhui_116_31_03_3584_4096.png
+train,train/img/anhui_116_31_03_14336_16896.png,train/lbl/anhui_116_31_03_14336_16896.png
+train,train/img/anhui_116.3_32.8_04_11264_12288.png,train/lbl/anhui_116.3_32.8_04_11264_12288.png
+train,train/img/anhui_116_31_03_9728_5632.png,train/lbl/anhui_116_31_03_9728_5632.png
+train,train/img/anhui_116_31_03_7168_9216.png,train/lbl/anhui_116_31_03_7168_9216.png
+train,train/img/anhui_116_31_03_12288_8704.png,train/lbl/anhui_116_31_03_12288_8704.png
+train,train/img/anhui_116.3_32.8_04_9216_16384.png,train/lbl/anhui_116.3_32.8_04_9216_16384.png
+train,train/img/anhui_116.3_32.8_04_12288_21504.png,train/lbl/anhui_116.3_32.8_04_12288_21504.png
+train,train/img/anhui_116.3_32.8_04_9216_6656.png,train/lbl/anhui_116.3_32.8_04_9216_6656.png
+train,train/img/anhui_116.3_32.8_04_9728_22016.png,train/lbl/anhui_116.3_32.8_04_9728_22016.png
+train,train/img/anhui_116.3_32.8_04_6144_17408.png,train/lbl/anhui_116.3_32.8_04_6144_17408.png
+train,train/img/anhui_116_31_03_12800_1024.png,train/lbl/anhui_116_31_03_12800_1024.png
+train,train/img/anhui_116.3_32.8_04_512_22528.png,train/lbl/anhui_116.3_32.8_04_512_22528.png
+train,train/img/anhui_116_31_03_12800_8192.png,train/lbl/anhui_116_31_03_12800_8192.png
+train,train/img/anhui_116_31_03_13312_10752.png,train/lbl/anhui_116_31_03_13312_10752.png
+train,train/img/anhui_116_31_03_6656_5120.png,train/lbl/anhui_116_31_03_6656_5120.png
+train,train/img/anhui_116.3_32.8_04_9728_18432.png,train/lbl/anhui_116.3_32.8_04_9728_18432.png
+train,train/img/anhui_116_31_03_3072_13312.png,train/lbl/anhui_116_31_03_3072_13312.png
+train,train/img/anhui_116_31_03_7680_17408.png,train/lbl/anhui_116_31_03_7680_17408.png
+train,train/img/anhui_116.3_32.8_04_4096_1024.png,train/lbl/anhui_116.3_32.8_04_4096_1024.png
+train,train/img/anhui_116_31_03_3072_8704.png,train/lbl/anhui_116_31_03_3072_8704.png
+train,train/img/anhui_116.3_32.8_04_9728_14336.png,train/lbl/anhui_116.3_32.8_04_9728_14336.png
+train,train/img/anhui_116_31_03_5632_9216.png,train/lbl/anhui_116_31_03_5632_9216.png
+train,train/img/anhui_116_31_03_2560_16896.png,train/lbl/anhui_116_31_03_2560_16896.png
+train,train/img/anhui_116_31_03_11776_10240.png,train/lbl/anhui_116_31_03_11776_10240.png
+train,train/img/anhui_116_31_03_4096_11264.png,train/lbl/anhui_116_31_03_4096_11264.png
+train,train/img/anhui_116.3_32.8_04_4608_7168.png,train/lbl/anhui_116.3_32.8_04_4608_7168.png
+train,train/img/anhui_116.3_32.8_04_11776_19968.png,train/lbl/anhui_116.3_32.8_04_11776_19968.png
+train,train/img/anhui_116.3_32.8_04_12800_18944.png,train/lbl/anhui_116.3_32.8_04_12800_18944.png
+train,train/img/anhui_116.3_32.8_04_3584_11776.png,train/lbl/anhui_116.3_32.8_04_3584_11776.png
+train,train/img/anhui_116_31_03_9216_15360.png,train/lbl/anhui_116_31_03_9216_15360.png
+train,train/img/anhui_116_31_03_6144_12800.png,train/lbl/anhui_116_31_03_6144_12800.png
+train,train/img/anhui_116.3_32.8_04_3584_16896.png,train/lbl/anhui_116.3_32.8_04_3584_16896.png
+train,train/img/anhui_116_31_03_9216_20480.png,train/lbl/anhui_116_31_03_9216_20480.png
+train,train/img/anhui_116_31_03_7168_2560.png,train/lbl/anhui_116_31_03_7168_2560.png
+train,train/img/anhui_116_31_03_3584_10752.png,train/lbl/anhui_116_31_03_3584_10752.png
+train,train/img/anhui_116.3_32.8_04_6144_3072.png,train/lbl/anhui_116.3_32.8_04_6144_3072.png
+train,train/img/anhui_116_31_03_6656_16384.png,train/lbl/anhui_116_31_03_6656_16384.png
+train,train/img/anhui_116.3_32.8_04_1536_11776.png,train/lbl/anhui_116.3_32.8_04_1536_11776.png
+train,train/img/anhui_116.3_32.8_04_10752_4096.png,train/lbl/anhui_116.3_32.8_04_10752_4096.png
+train,train/img/anhui_116_31_03_13824_22528.png,train/lbl/anhui_116_31_03_13824_22528.png
+train,train/img/anhui_116_31_03_1536_6144.png,train/lbl/anhui_116_31_03_1536_6144.png
+train,train/img/anhui_116_31_03_6144_1024.png,train/lbl/anhui_116_31_03_6144_1024.png
+train,train/img/anhui_116_31_03_0_12288.png,train/lbl/anhui_116_31_03_0_12288.png
+train,train/img/anhui_116_31_03_9216_17920.png,train/lbl/anhui_116_31_03_9216_17920.png
+train,train/img/anhui_116_31_03_9216_3072.png,train/lbl/anhui_116_31_03_9216_3072.png
+train,train/img/anhui_116_31_03_2560_14336.png,train/lbl/anhui_116_31_03_2560_14336.png
+train,train/img/anhui_116_31_03_7168_12800.png,train/lbl/anhui_116_31_03_7168_12800.png
+train,train/img/anhui_116_31_03_12800_2560.png,train/lbl/anhui_116_31_03_12800_2560.png
+train,train/img/anhui_116.3_32.8_04_3584_13312.png,train/lbl/anhui_116.3_32.8_04_3584_13312.png
+train,train/img/anhui_116.3_32.8_04_3584_10752.png,train/lbl/anhui_116.3_32.8_04_3584_10752.png
+train,train/img/anhui_116_31_03_12288_13824.png,train/lbl/anhui_116_31_03_12288_13824.png
+train,train/img/anhui_116_31_03_8704_20480.png,train/lbl/anhui_116_31_03_8704_20480.png
+train,train/img/anhui_116.3_32.8_04_9216_1024.png,train/lbl/anhui_116.3_32.8_04_9216_1024.png
+train,train/img/anhui_116_31_03_13312_2048.png,train/lbl/anhui_116_31_03_13312_2048.png
+train,train/img/anhui_116.3_32.8_04_3072_10752.png,train/lbl/anhui_116.3_32.8_04_3072_10752.png
+train,train/img/anhui_116.3_32.8_04_4096_3584.png,train/lbl/anhui_116.3_32.8_04_4096_3584.png
+train,train/img/anhui_116.3_32.8_04_4608_3584.png,train/lbl/anhui_116.3_32.8_04_4608_3584.png
+train,train/img/anhui_116.3_32.8_04_6656_3584.png,train/lbl/anhui_116.3_32.8_04_6656_3584.png
+train,train/img/anhui_116.3_32.8_04_1024_11776.png,train/lbl/anhui_116.3_32.8_04_1024_11776.png
+train,train/img/anhui_116.3_32.8_04_5632_17920.png,train/lbl/anhui_116.3_32.8_04_5632_17920.png
+train,train/img/anhui_116_31_03_3072_5632.png,train/lbl/anhui_116_31_03_3072_5632.png
+train,train/img/anhui_116_31_03_8704_16896.png,train/lbl/anhui_116_31_03_8704_16896.png
+train,train/img/anhui_116_31_03_13824_6144.png,train/lbl/anhui_116_31_03_13824_6144.png
+train,train/img/anhui_116_31_03_2560_3072.png,train/lbl/anhui_116_31_03_2560_3072.png
+train,train/img/anhui_116_31_03_1536_17408.png,train/lbl/anhui_116_31_03_1536_17408.png
+train,train/img/anhui_116_31_03_2560_1536.png,train/lbl/anhui_116_31_03_2560_1536.png
+train,train/img/anhui_116_31_03_13824_1024.png,train/lbl/anhui_116_31_03_13824_1024.png
+train,train/img/anhui_116_31_03_2048_9216.png,train/lbl/anhui_116_31_03_2048_9216.png
+train,train/img/anhui_116_31_03_4096_1024.png,train/lbl/anhui_116_31_03_4096_1024.png
+train,train/img/anhui_116.3_32.8_04_4096_9216.png,train/lbl/anhui_116.3_32.8_04_4096_9216.png
+train,train/img/anhui_116.3_32.8_04_6656_1024.png,train/lbl/anhui_116.3_32.8_04_6656_1024.png
+train,train/img/anhui_116_31_03_10752_17408.png,train/lbl/anhui_116_31_03_10752_17408.png
+train,train/img/anhui_116_31_03_8192_8704.png,train/lbl/anhui_116_31_03_8192_8704.png
+train,train/img/anhui_116_31_03_9728_5120.png,train/lbl/anhui_116_31_03_9728_5120.png
+train,train/img/anhui_116_31_03_1024_13824.png,train/lbl/anhui_116_31_03_1024_13824.png
+train,train/img/anhui_116_31_03_12800_13312.png,train/lbl/anhui_116_31_03_12800_13312.png
+train,train/img/anhui_116_31_03_6144_15360.png,train/lbl/anhui_116_31_03_6144_15360.png
+train,train/img/anhui_116_31_03_4096_10240.png,train/lbl/anhui_116_31_03_4096_10240.png
+train,train/img/anhui_116_31_03_8192_22016.png,train/lbl/anhui_116_31_03_8192_22016.png
+train,train/img/anhui_116_31_03_13824_9728.png,train/lbl/anhui_116_31_03_13824_9728.png
+train,train/img/anhui_116_31_03_7168_10240.png,train/lbl/anhui_116_31_03_7168_10240.png
+train,train/img/anhui_116.3_32.8_04_5632_13312.png,train/lbl/anhui_116.3_32.8_04_5632_13312.png
+train,train/img/anhui_116.3_32.8_04_7168_12800.png,train/lbl/anhui_116.3_32.8_04_7168_12800.png
+train,train/img/anhui_116_31_03_1536_16896.png,train/lbl/anhui_116_31_03_1536_16896.png
+train,train/img/anhui_116.3_32.8_04_9728_17408.png,train/lbl/anhui_116.3_32.8_04_9728_17408.png
+train,train/img/anhui_116.3_32.8_04_4096_4096.png,train/lbl/anhui_116.3_32.8_04_4096_4096.png
+train,train/img/anhui_116.3_32.8_04_11264_15360.png,train/lbl/anhui_116.3_32.8_04_11264_15360.png
+train,train/img/anhui_116.3_32.8_04_4096_15872.png,train/lbl/anhui_116.3_32.8_04_4096_15872.png
+train,train/img/anhui_116_31_03_9216_8704.png,train/lbl/anhui_116_31_03_9216_8704.png
+train,train/img/anhui_116.3_32.8_04_10752_17408.png,train/lbl/anhui_116.3_32.8_04_10752_17408.png
+train,train/img/anhui_116.3_32.8_04_11776_5632.png,train/lbl/anhui_116.3_32.8_04_11776_5632.png
+train,train/img/anhui_116_31_03_3072_1024.png,train/lbl/anhui_116_31_03_3072_1024.png
+train,train/img/anhui_116.3_32.8_04_0_18432.png,train/lbl/anhui_116.3_32.8_04_0_18432.png
+train,train/img/anhui_116_31_03_0_11264.png,train/lbl/anhui_116_31_03_0_11264.png
+train,train/img/anhui_116.3_32.8_04_12800_11776.png,train/lbl/anhui_116.3_32.8_04_12800_11776.png
+train,train/img/anhui_116_31_03_7168_15360.png,train/lbl/anhui_116_31_03_7168_15360.png
+train,train/img/anhui_116_31_03_8192_12288.png,train/lbl/anhui_116_31_03_8192_12288.png
+train,train/img/anhui_116.3_32.8_04_2560_20480.png,train/lbl/anhui_116.3_32.8_04_2560_20480.png
+train,train/img/anhui_116_31_03_11776_19968.png,train/lbl/anhui_116_31_03_11776_19968.png
+train,train/img/anhui_116_31_03_4096_7680.png,train/lbl/anhui_116_31_03_4096_7680.png
+train,train/img/anhui_116_31_03_11776_2560.png,train/lbl/anhui_116_31_03_11776_2560.png
+train,train/img/anhui_116_31_03_8192_5120.png,train/lbl/anhui_116_31_03_8192_5120.png
+train,train/img/anhui_116_31_03_3072_7680.png,train/lbl/anhui_116_31_03_3072_7680.png
+train,train/img/anhui_116.3_32.8_04_4096_8192.png,train/lbl/anhui_116.3_32.8_04_4096_8192.png
+train,train/img/anhui_116.3_32.8_04_4608_9216.png,train/lbl/anhui_116.3_32.8_04_4608_9216.png
+train,train/img/anhui_116.3_32.8_04_12288_12288.png,train/lbl/anhui_116.3_32.8_04_12288_12288.png
+train,train/img/anhui_116.3_32.8_04_512_12800.png,train/lbl/anhui_116.3_32.8_04_512_12800.png
+train,train/img/anhui_116.3_32.8_04_3584_14848.png,train/lbl/anhui_116.3_32.8_04_3584_14848.png
+train,train/img/anhui_116_31_03_5632_18432.png,train/lbl/anhui_116_31_03_5632_18432.png
+train,train/img/anhui_116.3_32.8_04_9216_18432.png,train/lbl/anhui_116.3_32.8_04_9216_18432.png
+train,train/img/anhui_116.3_32.8_04_12288_14336.png,train/lbl/anhui_116.3_32.8_04_12288_14336.png
+train,train/img/anhui_116_31_03_12288_15872.png,train/lbl/anhui_116_31_03_12288_15872.png
+train,train/img/anhui_116_31_03_5632_21504.png,train/lbl/anhui_116_31_03_5632_21504.png
+train,train/img/anhui_116_31_03_0_7680.png,train/lbl/anhui_116_31_03_0_7680.png
+train,train/img/anhui_116.3_32.8_04_12288_12800.png,train/lbl/anhui_116.3_32.8_04_12288_12800.png
+train,train/img/anhui_116_31_03_7168_16384.png,train/lbl/anhui_116_31_03_7168_16384.png
+train,train/img/anhui_116_31_03_5120_22528.png,train/lbl/anhui_116_31_03_5120_22528.png
+train,train/img/anhui_116.3_32.8_04_13312_5120.png,train/lbl/anhui_116.3_32.8_04_13312_5120.png
+train,train/img/anhui_116.3_32.8_04_9728_12288.png,train/lbl/anhui_116.3_32.8_04_9728_12288.png
+train,train/img/anhui_116.3_32.8_04_3072_16896.png,train/lbl/anhui_116.3_32.8_04_3072_16896.png
+train,train/img/anhui_116.3_32.8_04_4096_18944.png,train/lbl/anhui_116.3_32.8_04_4096_18944.png
+train,train/img/anhui_116_31_03_8192_5632.png,train/lbl/anhui_116_31_03_8192_5632.png
+train,train/img/anhui_116.3_32.8_04_5632_22016.png,train/lbl/anhui_116.3_32.8_04_5632_22016.png
+train,train/img/anhui_116.3_32.8_04_4096_2048.png,train/lbl/anhui_116.3_32.8_04_4096_2048.png
+train,train/img/anhui_116_31_03_7680_8704.png,train/lbl/anhui_116_31_03_7680_8704.png
+train,train/img/anhui_116.3_32.8_04_3584_2560.png,train/lbl/anhui_116.3_32.8_04_3584_2560.png
+train,train/img/anhui_116_31_03_12800_6144.png,train/lbl/anhui_116_31_03_12800_6144.png
+train,train/img/anhui_116_31_03_5120_19968.png,train/lbl/anhui_116_31_03_5120_19968.png
+train,train/img/anhui_116_31_03_8192_3072.png,train/lbl/anhui_116_31_03_8192_3072.png
+train,train/img/anhui_116_31_03_8192_22528.png,train/lbl/anhui_116_31_03_8192_22528.png
+train,train/img/anhui_116_31_03_512_7168.png,train/lbl/anhui_116_31_03_512_7168.png
+train,train/img/anhui_116_31_03_9728_18432.png,train/lbl/anhui_116_31_03_9728_18432.png
+train,train/img/anhui_116.3_32.8_04_8192_2560.png,train/lbl/anhui_116.3_32.8_04_8192_2560.png
+train,train/img/anhui_116_31_03_10752_22528.png,train/lbl/anhui_116_31_03_10752_22528.png
+train,train/img/anhui_116.3_32.8_04_0_11264.png,train/lbl/anhui_116.3_32.8_04_0_11264.png
+train,train/img/anhui_116_31_03_10752_11776.png,train/lbl/anhui_116_31_03_10752_11776.png
+train,train/img/anhui_116.3_32.8_04_7168_4608.png,train/lbl/anhui_116.3_32.8_04_7168_4608.png
+train,train/img/anhui_116.3_32.8_04_4096_17920.png,train/lbl/anhui_116.3_32.8_04_4096_17920.png
+train,train/img/anhui_116.3_32.8_04_0_12288.png,train/lbl/anhui_116.3_32.8_04_0_12288.png
+train,train/img/anhui_116_31_03_4096_14848.png,train/lbl/anhui_116_31_03_4096_14848.png
+train,train/img/anhui_116_31_03_2048_16896.png,train/lbl/anhui_116_31_03_2048_16896.png
+train,train/img/anhui_116.3_32.8_04_10240_16896.png,train/lbl/anhui_116.3_32.8_04_10240_16896.png
+train,train/img/anhui_116.3_32.8_04_1536_17408.png,train/lbl/anhui_116.3_32.8_04_1536_17408.png
+train,train/img/anhui_116.3_32.8_04_12288_10240.png,train/lbl/anhui_116.3_32.8_04_12288_10240.png
+train,train/img/anhui_116_31_03_10240_15360.png,train/lbl/anhui_116_31_03_10240_15360.png
+train,train/img/anhui_116_31_03_512_12800.png,train/lbl/anhui_116_31_03_512_12800.png
+train,train/img/anhui_116_31_03_0_512.png,train/lbl/anhui_116_31_03_0_512.png
+train,train/img/anhui_116_31_03_5632_22528.png,train/lbl/anhui_116_31_03_5632_22528.png
+train,train/img/anhui_116_31_03_8704_18432.png,train/lbl/anhui_116_31_03_8704_18432.png
+train,train/img/anhui_116_31_03_2048_7168.png,train/lbl/anhui_116_31_03_2048_7168.png
+train,train/img/anhui_116_31_03_7680_19456.png,train/lbl/anhui_116_31_03_7680_19456.png
+train,train/img/anhui_116_31_03_8704_5120.png,train/lbl/anhui_116_31_03_8704_5120.png
+train,train/img/anhui_116.3_32.8_04_5120_9216.png,train/lbl/anhui_116.3_32.8_04_5120_9216.png
+train,train/img/anhui_116.3_32.8_04_4096_13312.png,train/lbl/anhui_116.3_32.8_04_4096_13312.png
+train,train/img/anhui_116.3_32.8_04_6656_15872.png,train/lbl/anhui_116.3_32.8_04_6656_15872.png
+train,train/img/anhui_116.3_32.8_04_4096_16384.png,train/lbl/anhui_116.3_32.8_04_4096_16384.png
+train,train/img/anhui_116_31_03_11776_12800.png,train/lbl/anhui_116_31_03_11776_12800.png
+train,train/img/anhui_116_31_03_11264_2560.png,train/lbl/anhui_116_31_03_11264_2560.png
+train,train/img/anhui_116.3_32.8_04_6144_2048.png,train/lbl/anhui_116.3_32.8_04_6144_2048.png
+train,train/img/anhui_116_31_03_13312_1536.png,train/lbl/anhui_116_31_03_13312_1536.png
+train,train/img/anhui_116_31_03_4608_9728.png,train/lbl/anhui_116_31_03_4608_9728.png
+train,train/img/anhui_116_31_03_5632_2048.png,train/lbl/anhui_116_31_03_5632_2048.png
+train,train/img/anhui_116.3_32.8_04_9216_7680.png,train/lbl/anhui_116.3_32.8_04_9216_7680.png
+train,train/img/anhui_116.3_32.8_04_13312_7168.png,train/lbl/anhui_116.3_32.8_04_13312_7168.png
+train,train/img/anhui_116_31_03_10240_8704.png,train/lbl/anhui_116_31_03_10240_8704.png
+train,train/img/anhui_116_31_03_11776_14848.png,train/lbl/anhui_116_31_03_11776_14848.png
+train,train/img/anhui_116_31_03_14848_18432.png,train/lbl/anhui_116_31_03_14848_18432.png
+train,train/img/anhui_116_31_03_10240_13312.png,train/lbl/anhui_116_31_03_10240_13312.png
+train,train/img/anhui_116.3_32.8_04_1024_18432.png,train/lbl/anhui_116.3_32.8_04_1024_18432.png
+train,train/img/anhui_116_31_03_512_16384.png,train/lbl/anhui_116_31_03_512_16384.png
+train,train/img/anhui_116_31_03_14848_4608.png,train/lbl/anhui_116_31_03_14848_4608.png
+train,train/img/anhui_116.3_32.8_04_13312_16384.png,train/lbl/anhui_116.3_32.8_04_13312_16384.png
+train,train/img/anhui_116_31_03_2048_10752.png,train/lbl/anhui_116_31_03_2048_10752.png
+train,train/img/anhui_116_31_03_11264_17920.png,train/lbl/anhui_116_31_03_11264_17920.png
+train,train/img/anhui_116.3_32.8_04_9216_15360.png,train/lbl/anhui_116.3_32.8_04_9216_15360.png
+train,train/img/anhui_116_31_03_1024_0.png,train/lbl/anhui_116_31_03_1024_0.png
+train,train/img/anhui_116_31_03_0_13312.png,train/lbl/anhui_116_31_03_0_13312.png
+train,train/img/anhui_116.3_32.8_04_10752_20480.png,train/lbl/anhui_116.3_32.8_04_10752_20480.png
+train,train/img/anhui_116_31_03_7680_14848.png,train/lbl/anhui_116_31_03_7680_14848.png
+train,train/img/anhui_116_31_03_1536_7168.png,train/lbl/anhui_116_31_03_1536_7168.png
+train,train/img/anhui_116_31_03_13824_0.png,train/lbl/anhui_116_31_03_13824_0.png
+train,train/img/anhui_116_31_03_0_12800.png,train/lbl/anhui_116_31_03_0_12800.png
+train,train/img/anhui_116_31_03_7680_1536.png,train/lbl/anhui_116_31_03_7680_1536.png
+train,train/img/anhui_116_31_03_2048_3584.png,train/lbl/anhui_116_31_03_2048_3584.png
+train,train/img/anhui_116_31_03_8192_7168.png,train/lbl/anhui_116_31_03_8192_7168.png
+train,train/img/anhui_116_31_03_1536_5120.png,train/lbl/anhui_116_31_03_1536_5120.png
+train,train/img/anhui_116.3_32.8_04_3072_16384.png,train/lbl/anhui_116.3_32.8_04_3072_16384.png
+train,train/img/anhui_116_31_03_3584_17920.png,train/lbl/anhui_116_31_03_3584_17920.png
+train,train/img/anhui_116.3_32.8_04_5120_16384.png,train/lbl/anhui_116.3_32.8_04_5120_16384.png
+train,train/img/anhui_116.3_32.8_04_0_10752.png,train/lbl/anhui_116.3_32.8_04_0_10752.png
+train,train/img/anhui_116.3_32.8_04_0_12800.png,train/lbl/anhui_116.3_32.8_04_0_12800.png
+train,train/img/anhui_116.3_32.8_04_4096_11264.png,train/lbl/anhui_116.3_32.8_04_4096_11264.png
+train,train/img/anhui_116_31_03_6144_13824.png,train/lbl/anhui_116_31_03_6144_13824.png
+train,train/img/anhui_116_31_03_13824_9216.png,train/lbl/anhui_116_31_03_13824_9216.png
+train,train/img/anhui_116_31_03_9728_15872.png,train/lbl/anhui_116_31_03_9728_15872.png
+train,train/img/anhui_116.3_32.8_04_13312_19456.png,train/lbl/anhui_116.3_32.8_04_13312_19456.png
+train,train/img/anhui_116_31_03_10240_0.png,train/lbl/anhui_116_31_03_10240_0.png
+train,train/img/anhui_116.3_32.8_04_0_7168.png,train/lbl/anhui_116.3_32.8_04_0_7168.png
+train,train/img/anhui_116_31_03_6144_7680.png,train/lbl/anhui_116_31_03_6144_7680.png
+train,train/img/anhui_116_31_03_12800_12288.png,train/lbl/anhui_116_31_03_12800_12288.png
+train,train/img/anhui_116_31_03_0_5632.png,train/lbl/anhui_116_31_03_0_5632.png
+train,train/img/anhui_116_31_03_10752_14336.png,train/lbl/anhui_116_31_03_10752_14336.png
+train,train/img/anhui_116_31_03_1536_4608.png,train/lbl/anhui_116_31_03_1536_4608.png
+train,train/img/anhui_116_31_03_7680_14336.png,train/lbl/anhui_116_31_03_7680_14336.png
+train,train/img/anhui_116.3_32.8_04_2048_22016.png,train/lbl/anhui_116.3_32.8_04_2048_22016.png
+train,train/img/anhui_116.3_32.8_04_0_5120.png,train/lbl/anhui_116.3_32.8_04_0_5120.png
+train,train/img/anhui_116.3_32.8_04_4608_10240.png,train/lbl/anhui_116.3_32.8_04_4608_10240.png
+train,train/img/anhui_116.3_32.8_04_9728_3072.png,train/lbl/anhui_116.3_32.8_04_9728_3072.png
+train,train/img/anhui_116.3_32.8_04_10240_22528.png,train/lbl/anhui_116.3_32.8_04_10240_22528.png
+train,train/img/anhui_116.3_32.8_04_11264_512.png,train/lbl/anhui_116.3_32.8_04_11264_512.png
+train,train/img/anhui_116.3_32.8_04_4608_4096.png,train/lbl/anhui_116.3_32.8_04_4608_4096.png
+train,train/img/anhui_116.3_32.8_04_10240_9216.png,train/lbl/anhui_116.3_32.8_04_10240_9216.png
+train,train/img/anhui_116_31_03_13824_10240.png,train/lbl/anhui_116_31_03_13824_10240.png
+train,train/img/anhui_116.3_32.8_04_13312_17920.png,train/lbl/anhui_116.3_32.8_04_13312_17920.png
+train,train/img/anhui_116.3_32.8_04_11776_15360.png,train/lbl/anhui_116.3_32.8_04_11776_15360.png
+train,train/img/anhui_116_31_03_12800_14848.png,train/lbl/anhui_116_31_03_12800_14848.png
+train,train/img/anhui_116_31_03_1024_5632.png,train/lbl/anhui_116_31_03_1024_5632.png
+train,train/img/anhui_116.3_32.8_04_1024_22528.png,train/lbl/anhui_116.3_32.8_04_1024_22528.png
+train,train/img/anhui_116_31_03_3072_18432.png,train/lbl/anhui_116_31_03_3072_18432.png
+train,train/img/anhui_116_31_03_4608_10752.png,train/lbl/anhui_116_31_03_4608_10752.png
+train,train/img/anhui_116.3_32.8_04_10240_21504.png,train/lbl/anhui_116.3_32.8_04_10240_21504.png
+train,train/img/anhui_116_31_03_9728_13824.png,train/lbl/anhui_116_31_03_9728_13824.png
+train,train/img/anhui_116.3_32.8_04_8704_2560.png,train/lbl/anhui_116.3_32.8_04_8704_2560.png
+train,train/img/anhui_116_31_03_6656_9216.png,train/lbl/anhui_116_31_03_6656_9216.png
+train,train/img/anhui_116_31_03_3584_12800.png,train/lbl/anhui_116_31_03_3584_12800.png
+train,train/img/anhui_116_31_03_11264_3072.png,train/lbl/anhui_116_31_03_11264_3072.png
+train,train/img/anhui_116.3_32.8_04_9216_13824.png,train/lbl/anhui_116.3_32.8_04_9216_13824.png
+train,train/img/anhui_116_31_03_0_8192.png,train/lbl/anhui_116_31_03_0_8192.png
+train,train/img/anhui_116.3_32.8_04_7168_3072.png,train/lbl/anhui_116.3_32.8_04_7168_3072.png
+train,train/img/anhui_116_31_03_8704_16384.png,train/lbl/anhui_116_31_03_8704_16384.png
+train,train/img/anhui_116_31_03_6656_18944.png,train/lbl/anhui_116_31_03_6656_18944.png
+train,train/img/anhui_116_31_03_9216_5120.png,train/lbl/anhui_116_31_03_9216_5120.png
+train,train/img/anhui_116.3_32.8_04_1024_12288.png,train/lbl/anhui_116.3_32.8_04_1024_12288.png
+train,train/img/anhui_116.3_32.8_04_10752_9216.png,train/lbl/anhui_116.3_32.8_04_10752_9216.png
+train,train/img/anhui_116_31_03_10240_3584.png,train/lbl/anhui_116_31_03_10240_3584.png
+train,train/img/anhui_116.3_32.8_04_12800_6656.png,train/lbl/anhui_116.3_32.8_04_12800_6656.png
+train,train/img/anhui_116.3_32.8_04_3072_3072.png,train/lbl/anhui_116.3_32.8_04_3072_3072.png
+train,train/img/anhui_116.3_32.8_04_5120_10752.png,train/lbl/anhui_116.3_32.8_04_5120_10752.png
+train,train/img/anhui_116.3_32.8_04_8704_1536.png,train/lbl/anhui_116.3_32.8_04_8704_1536.png
+train,train/img/anhui_116_31_03_1536_14336.png,train/lbl/anhui_116_31_03_1536_14336.png
+train,train/img/anhui_116_31_03_10752_9728.png,train/lbl/anhui_116_31_03_10752_9728.png
+train,train/img/anhui_116.3_32.8_04_12800_20992.png,train/lbl/anhui_116.3_32.8_04_12800_20992.png
+train,train/img/anhui_116.3_32.8_04_11264_8704.png,train/lbl/anhui_116.3_32.8_04_11264_8704.png
+train,train/img/anhui_116_31_03_3072_0.png,train/lbl/anhui_116_31_03_3072_0.png
+train,train/img/anhui_116_31_03_13312_9728.png,train/lbl/anhui_116_31_03_13312_9728.png
+train,train/img/anhui_116.3_32.8_04_13312_12800.png,train/lbl/anhui_116.3_32.8_04_13312_12800.png
+train,train/img/anhui_116_31_03_14336_8704.png,train/lbl/anhui_116_31_03_14336_8704.png
+train,train/img/anhui_116.3_32.8_04_10240_5632.png,train/lbl/anhui_116.3_32.8_04_10240_5632.png
+train,train/img/anhui_116.3_32.8_04_9216_3072.png,train/lbl/anhui_116.3_32.8_04_9216_3072.png
+train,train/img/anhui_116_31_03_4608_17920.png,train/lbl/anhui_116_31_03_4608_17920.png
+train,train/img/anhui_116_31_03_4096_1536.png,train/lbl/anhui_116_31_03_4096_1536.png
+train,train/img/anhui_116_31_03_12288_4096.png,train/lbl/anhui_116_31_03_12288_4096.png
+train,train/img/anhui_116_31_03_10752_15872.png,train/lbl/anhui_116_31_03_10752_15872.png
+train,train/img/anhui_116.3_32.8_04_12800_21504.png,train/lbl/anhui_116.3_32.8_04_12800_21504.png
+train,train/img/anhui_116.3_32.8_04_12288_10752.png,train/lbl/anhui_116.3_32.8_04_12288_10752.png
+train,train/img/anhui_116_31_03_14848_11264.png,train/lbl/anhui_116_31_03_14848_11264.png
+train,train/img/anhui_116.3_32.8_04_10752_13312.png,train/lbl/anhui_116.3_32.8_04_10752_13312.png
+train,train/img/anhui_116_31_03_5632_17408.png,train/lbl/anhui_116_31_03_5632_17408.png
+train,train/img/anhui_116.3_32.8_04_11264_4608.png,train/lbl/anhui_116.3_32.8_04_11264_4608.png
+train,train/img/anhui_116.3_32.8_04_9216_17920.png,train/lbl/anhui_116.3_32.8_04_9216_17920.png
+train,train/img/anhui_116_31_03_1024_7680.png,train/lbl/anhui_116_31_03_1024_7680.png
+train,train/img/anhui_116.3_32.8_04_7680_15872.png,train/lbl/anhui_116.3_32.8_04_7680_15872.png
+train,train/img/anhui_116.3_32.8_04_12288_6656.png,train/lbl/anhui_116.3_32.8_04_12288_6656.png
+train,train/img/anhui_116.3_32.8_04_1536_22528.png,train/lbl/anhui_116.3_32.8_04_1536_22528.png
+train,train/img/anhui_116.3_32.8_04_4096_0.png,train/lbl/anhui_116.3_32.8_04_4096_0.png
+train,train/img/anhui_116.3_32.8_04_6656_3072.png,train/lbl/anhui_116.3_32.8_04_6656_3072.png
+train,train/img/anhui_116_31_03_13312_22528.png,train/lbl/anhui_116_31_03_13312_22528.png
+train,train/img/anhui_116.3_32.8_04_4096_9728.png,train/lbl/anhui_116.3_32.8_04_4096_9728.png
+train,train/img/anhui_116.3_32.8_04_11264_13312.png,train/lbl/anhui_116.3_32.8_04_11264_13312.png
+train,train/img/anhui_116_31_03_12800_7168.png,train/lbl/anhui_116_31_03_12800_7168.png
+train,train/img/anhui_116_31_03_14336_10240.png,train/lbl/anhui_116_31_03_14336_10240.png
+train,train/img/anhui_116.3_32.8_04_11264_20992.png,train/lbl/anhui_116.3_32.8_04_11264_20992.png
+train,train/img/anhui_116.3_32.8_04_6656_10752.png,train/lbl/anhui_116.3_32.8_04_6656_10752.png
+train,train/img/anhui_116_31_03_7168_6656.png,train/lbl/anhui_116_31_03_7168_6656.png
+train,train/img/anhui_116_31_03_7680_0.png,train/lbl/anhui_116_31_03_7680_0.png
+train,train/img/anhui_116_31_03_12800_19968.png,train/lbl/anhui_116_31_03_12800_19968.png
+train,train/img/anhui_116_31_03_7680_3584.png,train/lbl/anhui_116_31_03_7680_3584.png
+train,train/img/anhui_116.3_32.8_04_3584_4096.png,train/lbl/anhui_116.3_32.8_04_3584_4096.png
+train,train/img/anhui_116_31_03_7680_10240.png,train/lbl/anhui_116_31_03_7680_10240.png
+train,train/img/anhui_116_31_03_5632_3072.png,train/lbl/anhui_116_31_03_5632_3072.png
+train,train/img/anhui_116.3_32.8_04_512_19968.png,train/lbl/anhui_116.3_32.8_04_512_19968.png
+train,train/img/anhui_116.3_32.8_04_13824_512.png,train/lbl/anhui_116.3_32.8_04_13824_512.png
+train,train/img/anhui_116_31_03_6144_17408.png,train/lbl/anhui_116_31_03_6144_17408.png
+train,train/img/anhui_116_31_03_3072_12800.png,train/lbl/anhui_116_31_03_3072_12800.png
+train,train/img/anhui_116.3_32.8_04_3584_7680.png,train/lbl/anhui_116.3_32.8_04_3584_7680.png
+train,train/img/anhui_116.3_32.8_04_11776_12800.png,train/lbl/anhui_116.3_32.8_04_11776_12800.png
+train,train/img/anhui_116_31_03_7168_20480.png,train/lbl/anhui_116_31_03_7168_20480.png
+train,train/img/anhui_116_31_03_10752_2560.png,train/lbl/anhui_116_31_03_10752_2560.png
+train,train/img/anhui_116.3_32.8_04_1536_23040.png,train/lbl/anhui_116.3_32.8_04_1536_23040.png
+train,train/img/anhui_116_31_03_7680_8192.png,train/lbl/anhui_116_31_03_7680_8192.png
+train,train/img/anhui_116_31_03_3584_5120.png,train/lbl/anhui_116_31_03_3584_5120.png
+train,train/img/anhui_116.3_32.8_04_1024_22016.png,train/lbl/anhui_116.3_32.8_04_1024_22016.png
+train,train/img/anhui_116.3_32.8_04_11264_0.png,train/lbl/anhui_116.3_32.8_04_11264_0.png
+train,train/img/anhui_116_31_03_12288_16896.png,train/lbl/anhui_116_31_03_12288_16896.png
+train,train/img/anhui_116.3_32.8_04_10240_12288.png,train/lbl/anhui_116.3_32.8_04_10240_12288.png
+train,train/img/anhui_116_31_03_4096_17408.png,train/lbl/anhui_116_31_03_4096_17408.png
+train,train/img/anhui_116.3_32.8_04_6656_4096.png,train/lbl/anhui_116.3_32.8_04_6656_4096.png
+train,train/img/anhui_116.3_32.8_04_6656_2048.png,train/lbl/anhui_116.3_32.8_04_6656_2048.png
+train,train/img/anhui_116_31_03_12800_7680.png,train/lbl/anhui_116_31_03_12800_7680.png
+train,train/img/anhui_116_31_03_5120_15872.png,train/lbl/anhui_116_31_03_5120_15872.png
+train,train/img/anhui_116_31_03_1536_14848.png,train/lbl/anhui_116_31_03_1536_14848.png
+train,train/img/anhui_116_31_03_2048_4608.png,train/lbl/anhui_116_31_03_2048_4608.png
+train,train/img/anhui_116.3_32.8_04_10752_1024.png,train/lbl/anhui_116.3_32.8_04_10752_1024.png
+train,train/img/anhui_116.3_32.8_04_10752_2048.png,train/lbl/anhui_116.3_32.8_04_10752_2048.png
+train,train/img/anhui_116_31_03_4608_15872.png,train/lbl/anhui_116_31_03_4608_15872.png
+train,train/img/anhui_116.3_32.8_04_10752_1536.png,train/lbl/anhui_116.3_32.8_04_10752_1536.png
+train,train/img/anhui_116.3_32.8_04_7168_11776.png,train/lbl/anhui_116.3_32.8_04_7168_11776.png
+train,train/img/anhui_116_31_03_10752_7168.png,train/lbl/anhui_116_31_03_10752_7168.png
+train,train/img/anhui_116_31_03_7680_512.png,train/lbl/anhui_116_31_03_7680_512.png
+train,train/img/anhui_116_31_03_3584_2560.png,train/lbl/anhui_116_31_03_3584_2560.png
+train,train/img/anhui_116.3_32.8_04_6656_11776.png,train/lbl/anhui_116.3_32.8_04_6656_11776.png
+train,train/img/anhui_116_31_03_1024_21504.png,train/lbl/anhui_116_31_03_1024_21504.png
+train,train/img/anhui_116_31_03_13312_20992.png,train/lbl/anhui_116_31_03_13312_20992.png
+train,train/img/anhui_116_31_03_512_8704.png,train/lbl/anhui_116_31_03_512_8704.png
+train,train/img/anhui_116.3_32.8_04_5632_17408.png,train/lbl/anhui_116.3_32.8_04_5632_17408.png
+train,train/img/anhui_116_31_03_7168_14336.png,train/lbl/anhui_116_31_03_7168_14336.png
+train,train/img/anhui_116_31_03_13824_5120.png,train/lbl/anhui_116_31_03_13824_5120.png
+train,train/img/anhui_116_31_03_14848_8192.png,train/lbl/anhui_116_31_03_14848_8192.png
+train,train/img/anhui_116.3_32.8_04_11264_22528.png,train/lbl/anhui_116.3_32.8_04_11264_22528.png
+train,train/img/anhui_116_31_03_10240_12800.png,train/lbl/anhui_116_31_03_10240_12800.png
+train,train/img/anhui_116_31_03_2048_2560.png,train/lbl/anhui_116_31_03_2048_2560.png
+train,train/img/anhui_116_31_03_2560_15872.png,train/lbl/anhui_116_31_03_2560_15872.png
+train,train/img/anhui_116_31_03_4608_13312.png,train/lbl/anhui_116_31_03_4608_13312.png
+train,train/img/anhui_116.3_32.8_04_1024_14848.png,train/lbl/anhui_116.3_32.8_04_1024_14848.png
+train,train/img/anhui_116.3_32.8_04_3072_3584.png,train/lbl/anhui_116.3_32.8_04_3072_3584.png
+train,train/img/anhui_116_31_03_1536_20992.png,train/lbl/anhui_116_31_03_1536_20992.png
+train,train/img/anhui_116.3_32.8_04_1536_15360.png,train/lbl/anhui_116.3_32.8_04_1536_15360.png
+train,train/img/anhui_116.3_32.8_04_13312_512.png,train/lbl/anhui_116.3_32.8_04_13312_512.png
+train,train/img/anhui_116.3_32.8_04_12288_15872.png,train/lbl/anhui_116.3_32.8_04_12288_15872.png
+train,train/img/anhui_116_31_03_8192_6656.png,train/lbl/anhui_116_31_03_8192_6656.png
+train,train/img/anhui_116.3_32.8_04_5120_4608.png,train/lbl/anhui_116.3_32.8_04_5120_4608.png
+train,train/img/anhui_116.3_32.8_04_11776_13824.png,train/lbl/anhui_116.3_32.8_04_11776_13824.png
+train,train/img/anhui_116_31_03_7680_11776.png,train/lbl/anhui_116_31_03_7680_11776.png
+train,train/img/anhui_116.3_32.8_04_1536_3072.png,train/lbl/anhui_116.3_32.8_04_1536_3072.png
+train,train/img/anhui_116_31_03_9216_1536.png,train/lbl/anhui_116_31_03_9216_1536.png
+train,train/img/anhui_116.3_32.8_04_0_15872.png,train/lbl/anhui_116.3_32.8_04_0_15872.png
+train,train/img/anhui_116.3_32.8_04_6656_4608.png,train/lbl/anhui_116.3_32.8_04_6656_4608.png
+train,train/img/anhui_116_31_03_11264_8704.png,train/lbl/anhui_116_31_03_11264_8704.png
+train,train/img/anhui_116.3_32.8_04_2048_21504.png,train/lbl/anhui_116.3_32.8_04_2048_21504.png
+train,train/img/anhui_116_31_03_0_22528.png,train/lbl/anhui_116_31_03_0_22528.png
+train,train/img/anhui_116.3_32.8_04_512_2048.png,train/lbl/anhui_116.3_32.8_04_512_2048.png
+train,train/img/anhui_116_31_03_14336_20992.png,train/lbl/anhui_116_31_03_14336_20992.png
+train,train/img/anhui_116_31_03_5632_11264.png,train/lbl/anhui_116_31_03_5632_11264.png
+train,train/img/anhui_116.3_32.8_04_9728_10752.png,train/lbl/anhui_116.3_32.8_04_9728_10752.png
+train,train/img/anhui_116.3_32.8_04_7168_1536.png,train/lbl/anhui_116.3_32.8_04_7168_1536.png
+train,train/img/anhui_116_31_03_11776_2048.png,train/lbl/anhui_116_31_03_11776_2048.png
+train,train/img/anhui_116_31_03_8192_16896.png,train/lbl/anhui_116_31_03_8192_16896.png
+train,train/img/anhui_116.3_32.8_04_12288_15360.png,train/lbl/anhui_116.3_32.8_04_12288_15360.png
+train,train/img/anhui_116.3_32.8_04_8192_15872.png,train/lbl/anhui_116.3_32.8_04_8192_15872.png
+train,train/img/anhui_116_31_03_4096_15872.png,train/lbl/anhui_116_31_03_4096_15872.png
+train,train/img/anhui_116_31_03_8704_19968.png,train/lbl/anhui_116_31_03_8704_19968.png
+train,train/img/anhui_116_31_03_11776_512.png,train/lbl/anhui_116_31_03_11776_512.png
+train,train/img/anhui_116.3_32.8_04_9216_16896.png,train/lbl/anhui_116.3_32.8_04_9216_16896.png
+train,train/img/anhui_116.3_32.8_04_12800_15872.png,train/lbl/anhui_116.3_32.8_04_12800_15872.png
+train,train/img/anhui_116_31_03_9216_15872.png,train/lbl/anhui_116_31_03_9216_15872.png
+train,train/img/anhui_116_31_03_11264_20480.png,train/lbl/anhui_116_31_03_11264_20480.png
+train,train/img/anhui_116_31_03_9728_6656.png,train/lbl/anhui_116_31_03_9728_6656.png
+train,train/img/anhui_116_31_03_2560_18432.png,train/lbl/anhui_116_31_03_2560_18432.png
+train,train/img/anhui_116_31_03_4608_19968.png,train/lbl/anhui_116_31_03_4608_19968.png
+train,train/img/anhui_116_31_03_13312_18432.png,train/lbl/anhui_116_31_03_13312_18432.png
+train,train/img/anhui_116_31_03_9728_6144.png,train/lbl/anhui_116_31_03_9728_6144.png
+train,train/img/anhui_116.3_32.8_04_0_13824.png,train/lbl/anhui_116.3_32.8_04_0_13824.png
+train,train/img/anhui_116_31_03_8192_1536.png,train/lbl/anhui_116_31_03_8192_1536.png
+train,train/img/anhui_116_31_03_10752_16384.png,train/lbl/anhui_116_31_03_10752_16384.png
+train,train/img/anhui_116_31_03_5120_5120.png,train/lbl/anhui_116_31_03_5120_5120.png
+train,train/img/anhui_116.3_32.8_04_5120_1024.png,train/lbl/anhui_116.3_32.8_04_5120_1024.png
+train,train/img/anhui_116_31_03_2048_15360.png,train/lbl/anhui_116_31_03_2048_15360.png
+train,train/img/anhui_116.3_32.8_04_4096_5120.png,train/lbl/anhui_116.3_32.8_04_4096_5120.png
+train,train/img/anhui_116_31_03_9728_8192.png,train/lbl/anhui_116_31_03_9728_8192.png
+train,train/img/anhui_116_31_03_5120_18432.png,train/lbl/anhui_116_31_03_5120_18432.png
+train,train/img/anhui_116_31_03_4608_12288.png,train/lbl/anhui_116_31_03_4608_12288.png
+train,train/img/anhui_116.3_32.8_04_2560_19456.png,train/lbl/anhui_116.3_32.8_04_2560_19456.png
+train,train/img/anhui_116_31_03_512_1536.png,train/lbl/anhui_116_31_03_512_1536.png
+train,train/img/anhui_116.3_32.8_04_5120_4096.png,train/lbl/anhui_116.3_32.8_04_5120_4096.png
+train,train/img/anhui_116_31_03_7680_2560.png,train/lbl/anhui_116_31_03_7680_2560.png
+train,train/img/anhui_116_31_03_13824_16896.png,train/lbl/anhui_116_31_03_13824_16896.png
+train,train/img/anhui_116.3_32.8_04_12288_14848.png,train/lbl/anhui_116.3_32.8_04_12288_14848.png
+train,train/img/anhui_116.3_32.8_04_8704_7680.png,train/lbl/anhui_116.3_32.8_04_8704_7680.png
+train,train/img/anhui_116_31_03_5120_10240.png,train/lbl/anhui_116_31_03_5120_10240.png
+train,train/img/anhui_116_31_03_1536_17920.png,train/lbl/anhui_116_31_03_1536_17920.png
+train,train/img/anhui_116_31_03_4608_14848.png,train/lbl/anhui_116_31_03_4608_14848.png
+train,train/img/anhui_116_31_03_9728_18944.png,train/lbl/anhui_116_31_03_9728_18944.png
+train,train/img/anhui_116.3_32.8_04_6656_14848.png,train/lbl/anhui_116.3_32.8_04_6656_14848.png
+train,train/img/anhui_116.3_32.8_04_9216_12288.png,train/lbl/anhui_116.3_32.8_04_9216_12288.png
+train,train/img/anhui_116_31_03_4096_11776.png,train/lbl/anhui_116_31_03_4096_11776.png
+train,train/img/anhui_116.3_32.8_04_13312_6656.png,train/lbl/anhui_116.3_32.8_04_13312_6656.png
+train,train/img/anhui_116_31_03_3072_15872.png,train/lbl/anhui_116_31_03_3072_15872.png
+train,train/img/anhui_116.3_32.8_04_13312_9216.png,train/lbl/anhui_116.3_32.8_04_13312_9216.png
+train,train/img/anhui_116_31_03_6656_19968.png,train/lbl/anhui_116_31_03_6656_19968.png
+train,train/img/anhui_116_31_03_7168_10752.png,train/lbl/anhui_116_31_03_7168_10752.png
+train,train/img/anhui_116.3_32.8_04_13312_16896.png,train/lbl/anhui_116.3_32.8_04_13312_16896.png
+train,train/img/anhui_116.3_32.8_04_10752_12800.png,train/lbl/anhui_116.3_32.8_04_10752_12800.png
+train,train/img/anhui_116.3_32.8_04_12288_17408.png,train/lbl/anhui_116.3_32.8_04_12288_17408.png
+train,train/img/anhui_116_31_03_9728_17408.png,train/lbl/anhui_116_31_03_9728_17408.png
+train,train/img/anhui_116_31_03_10752_20480.png,train/lbl/anhui_116_31_03_10752_20480.png
+train,train/img/anhui_116_31_03_5120_23040.png,train/lbl/anhui_116_31_03_5120_23040.png
+train,train/img/anhui_116_31_03_2560_9728.png,train/lbl/anhui_116_31_03_2560_9728.png
+train,train/img/anhui_116_31_03_5632_4608.png,train/lbl/anhui_116_31_03_5632_4608.png
+train,train/img/anhui_116.3_32.8_04_11776_8704.png,train/lbl/anhui_116.3_32.8_04_11776_8704.png
+train,train/img/anhui_116_31_03_4096_7168.png,train/lbl/anhui_116_31_03_4096_7168.png
+train,train/img/anhui_116.3_32.8_04_5632_2048.png,train/lbl/anhui_116.3_32.8_04_5632_2048.png
+train,train/img/anhui_116_31_03_3584_7680.png,train/lbl/anhui_116_31_03_3584_7680.png
+train,train/img/anhui_116.3_32.8_04_8192_7168.png,train/lbl/anhui_116.3_32.8_04_8192_7168.png
+train,train/img/anhui_116_31_03_7680_1024.png,train/lbl/anhui_116_31_03_7680_1024.png
+train,train/img/anhui_116.3_32.8_04_8192_3072.png,train/lbl/anhui_116.3_32.8_04_8192_3072.png
+train,train/img/anhui_116_31_03_2048_16384.png,train/lbl/anhui_116_31_03_2048_16384.png
+train,train/img/anhui_116.3_32.8_04_4608_3072.png,train/lbl/anhui_116.3_32.8_04_4608_3072.png
+train,train/img/anhui_116.3_32.8_04_512_17408.png,train/lbl/anhui_116.3_32.8_04_512_17408.png
+train,train/img/anhui_116.3_32.8_04_0_1024.png,train/lbl/anhui_116.3_32.8_04_0_1024.png
+train,train/img/anhui_116.3_32.8_04_5120_12288.png,train/lbl/anhui_116.3_32.8_04_5120_12288.png
+train,train/img/anhui_116_31_03_8704_18944.png,train/lbl/anhui_116_31_03_8704_18944.png
+train,train/img/anhui_116.3_32.8_04_7680_1024.png,train/lbl/anhui_116.3_32.8_04_7680_1024.png
+train,train/img/anhui_116_31_03_6656_2048.png,train/lbl/anhui_116_31_03_6656_2048.png
+train,train/img/anhui_116.3_32.8_04_1024_0.png,train/lbl/anhui_116.3_32.8_04_1024_0.png
+train,train/img/anhui_116_31_03_1024_14336.png,train/lbl/anhui_116_31_03_1024_14336.png
+train,train/img/anhui_116_31_03_7168_1536.png,train/lbl/anhui_116_31_03_7168_1536.png
+train,train/img/anhui_116_31_03_2560_3584.png,train/lbl/anhui_116_31_03_2560_3584.png
+train,train/img/anhui_116_31_03_5120_16896.png,train/lbl/anhui_116_31_03_5120_16896.png
+train,train/img/anhui_116.3_32.8_04_12800_12288.png,train/lbl/anhui_116.3_32.8_04_12800_12288.png
+train,train/img/anhui_116.3_32.8_04_6656_512.png,train/lbl/anhui_116.3_32.8_04_6656_512.png
+train,train/img/anhui_116.3_32.8_04_11776_2048.png,train/lbl/anhui_116.3_32.8_04_11776_2048.png
+train,train/img/anhui_116_31_03_1536_9728.png,train/lbl/anhui_116_31_03_1536_9728.png
+train,train/img/anhui_116.3_32.8_04_9216_11776.png,train/lbl/anhui_116.3_32.8_04_9216_11776.png
+train,train/img/anhui_116_31_03_11776_13824.png,train/lbl/anhui_116_31_03_11776_13824.png
+train,train/img/anhui_116.3_32.8_04_10752_6656.png,train/lbl/anhui_116.3_32.8_04_10752_6656.png
+train,train/img/anhui_116_31_03_9216_19456.png,train/lbl/anhui_116_31_03_9216_19456.png
+train,train/img/anhui_116.3_32.8_04_12800_20480.png,train/lbl/anhui_116.3_32.8_04_12800_20480.png
+train,train/img/anhui_116_31_03_1536_18432.png,train/lbl/anhui_116_31_03_1536_18432.png
+train,train/img/anhui_116_31_03_13312_11776.png,train/lbl/anhui_116_31_03_13312_11776.png
+train,train/img/anhui_116.3_32.8_04_5632_7680.png,train/lbl/anhui_116.3_32.8_04_5632_7680.png
+train,train/img/anhui_116.3_32.8_04_2048_17920.png,train/lbl/anhui_116.3_32.8_04_2048_17920.png
+train,train/img/anhui_116.3_32.8_04_1024_20992.png,train/lbl/anhui_116.3_32.8_04_1024_20992.png
+train,train/img/anhui_116_31_03_13312_5120.png,train/lbl/anhui_116_31_03_13312_5120.png
+train,train/img/anhui_116.3_32.8_04_11776_7168.png,train/lbl/anhui_116.3_32.8_04_11776_7168.png
+train,train/img/anhui_116.3_32.8_04_3584_3072.png,train/lbl/anhui_116.3_32.8_04_3584_3072.png
+train,train/img/anhui_116_31_03_3072_18944.png,train/lbl/anhui_116_31_03_3072_18944.png
+train,train/img/anhui_116.3_32.8_04_4096_3072.png,train/lbl/anhui_116.3_32.8_04_4096_3072.png
+train,train/img/anhui_116_31_03_9216_8192.png,train/lbl/anhui_116_31_03_9216_8192.png
+train,train/img/anhui_116_31_03_4608_10240.png,train/lbl/anhui_116_31_03_4608_10240.png
+train,train/img/anhui_116.3_32.8_04_8192_14848.png,train/lbl/anhui_116.3_32.8_04_8192_14848.png
+train,train/img/anhui_116_31_03_3072_15360.png,train/lbl/anhui_116_31_03_3072_15360.png
+train,train/img/anhui_116.3_32.8_04_5120_17408.png,train/lbl/anhui_116.3_32.8_04_5120_17408.png
+train,train/img/anhui_116.3_32.8_04_8192_10752.png,train/lbl/anhui_116.3_32.8_04_8192_10752.png
+train,train/img/anhui_116_31_03_8192_512.png,train/lbl/anhui_116_31_03_8192_512.png
+train,train/img/anhui_116.3_32.8_04_4608_12288.png,train/lbl/anhui_116.3_32.8_04_4608_12288.png
+train,train/img/anhui_116.3_32.8_04_6144_13312.png,train/lbl/anhui_116.3_32.8_04_6144_13312.png
+train,train/img/anhui_116.3_32.8_04_12288_6144.png,train/lbl/anhui_116.3_32.8_04_12288_6144.png
+train,train/img/anhui_116.3_32.8_04_0_7680.png,train/lbl/anhui_116.3_32.8_04_0_7680.png
+train,train/img/anhui_116.3_32.8_04_8704_13312.png,train/lbl/anhui_116.3_32.8_04_8704_13312.png
+train,train/img/anhui_116.3_32.8_04_12800_6144.png,train/lbl/anhui_116.3_32.8_04_12800_6144.png
+train,train/img/anhui_116_31_03_14848_13312.png,train/lbl/anhui_116_31_03_14848_13312.png
+train,train/img/anhui_116_31_03_7680_4608.png,train/lbl/anhui_116_31_03_7680_4608.png
+train,train/img/anhui_116_31_03_7680_4096.png,train/lbl/anhui_116_31_03_7680_4096.png
+train,train/img/anhui_116.3_32.8_04_12800_10752.png,train/lbl/anhui_116.3_32.8_04_12800_10752.png
+train,train/img/anhui_116_31_03_3072_10752.png,train/lbl/anhui_116_31_03_3072_10752.png
+train,train/img/anhui_116_31_03_1024_6656.png,train/lbl/anhui_116_31_03_1024_6656.png
+train,train/img/anhui_116.3_32.8_04_12800_13824.png,train/lbl/anhui_116.3_32.8_04_12800_13824.png
+train,train/img/anhui_116.3_32.8_04_8704_14848.png,train/lbl/anhui_116.3_32.8_04_8704_14848.png
+train,train/img/anhui_116_31_03_5632_17920.png,train/lbl/anhui_116_31_03_5632_17920.png
+train,train/img/anhui_116_31_03_9216_12288.png,train/lbl/anhui_116_31_03_9216_12288.png
+train,train/img/anhui_116.3_32.8_04_7680_9728.png,train/lbl/anhui_116.3_32.8_04_7680_9728.png
+train,train/img/anhui_116.3_32.8_04_1024_2560.png,train/lbl/anhui_116.3_32.8_04_1024_2560.png
+train,train/img/anhui_116_31_03_6144_22016.png,train/lbl/anhui_116_31_03_6144_22016.png
+train,train/img/anhui_116_31_03_0_1536.png,train/lbl/anhui_116_31_03_0_1536.png
+train,train/img/anhui_116_31_03_12288_19456.png,train/lbl/anhui_116_31_03_12288_19456.png
+train,train/img/anhui_116_31_03_1024_9728.png,train/lbl/anhui_116_31_03_1024_9728.png
+train,train/img/anhui_116_31_03_14336_18944.png,train/lbl/anhui_116_31_03_14336_18944.png
+train,train/img/anhui_116.3_32.8_04_13824_4608.png,train/lbl/anhui_116.3_32.8_04_13824_4608.png
+train,train/img/anhui_116_31_03_11776_7680.png,train/lbl/anhui_116_31_03_11776_7680.png
+train,train/img/anhui_116.3_32.8_04_13312_18432.png,train/lbl/anhui_116.3_32.8_04_13312_18432.png
+train,train/img/anhui_116.3_32.8_04_12288_4608.png,train/lbl/anhui_116.3_32.8_04_12288_4608.png
+train,train/img/anhui_116.3_32.8_04_11776_8192.png,train/lbl/anhui_116.3_32.8_04_11776_8192.png
+train,train/img/anhui_116_31_03_4096_512.png,train/lbl/anhui_116_31_03_4096_512.png
+train,train/img/anhui_116_31_03_3584_14848.png,train/lbl/anhui_116_31_03_3584_14848.png
+train,train/img/anhui_116_31_03_5632_4096.png,train/lbl/anhui_116_31_03_5632_4096.png
+train,train/img/anhui_116.3_32.8_04_12800_22528.png,train/lbl/anhui_116.3_32.8_04_12800_22528.png
+train,train/img/anhui_116.3_32.8_04_10240_17920.png,train/lbl/anhui_116.3_32.8_04_10240_17920.png
+train,train/img/anhui_116_31_03_11264_18432.png,train/lbl/anhui_116_31_03_11264_18432.png
+train,train/img/anhui_116.3_32.8_04_11264_5632.png,train/lbl/anhui_116.3_32.8_04_11264_5632.png
+train,train/img/anhui_116.3_32.8_04_10240_15360.png,train/lbl/anhui_116.3_32.8_04_10240_15360.png
+train,train/img/anhui_116.3_32.8_04_9728_18944.png,train/lbl/anhui_116.3_32.8_04_9728_18944.png
+train,train/img/anhui_116_31_03_5632_8192.png,train/lbl/anhui_116_31_03_5632_8192.png
+train,train/img/anhui_116_31_03_6656_10240.png,train/lbl/anhui_116_31_03_6656_10240.png
+train,train/img/anhui_116_31_03_9216_14336.png,train/lbl/anhui_116_31_03_9216_14336.png
+train,train/img/anhui_116.3_32.8_04_7680_4096.png,train/lbl/anhui_116.3_32.8_04_7680_4096.png
+train,train/img/anhui_116.3_32.8_04_7168_5632.png,train/lbl/anhui_116.3_32.8_04_7168_5632.png
+train,train/img/anhui_116.3_32.8_04_0_4608.png,train/lbl/anhui_116.3_32.8_04_0_4608.png
+train,train/img/anhui_116_31_03_9216_4096.png,train/lbl/anhui_116_31_03_9216_4096.png
+train,train/img/anhui_116_31_03_5120_5632.png,train/lbl/anhui_116_31_03_5120_5632.png
+train,train/img/anhui_116.3_32.8_04_1024_2048.png,train/lbl/anhui_116.3_32.8_04_1024_2048.png
+train,train/img/anhui_116_31_03_6144_9728.png,train/lbl/anhui_116_31_03_6144_9728.png
+train,train/img/anhui_116.3_32.8_04_5120_18944.png,train/lbl/anhui_116.3_32.8_04_5120_18944.png
+train,train/img/anhui_116.3_32.8_04_8192_512.png,train/lbl/anhui_116.3_32.8_04_8192_512.png
+train,train/img/anhui_116_31_03_14336_512.png,train/lbl/anhui_116_31_03_14336_512.png
+train,train/img/anhui_116_31_03_7168_21504.png,train/lbl/anhui_116_31_03_7168_21504.png
+train,train/img/anhui_116.3_32.8_04_512_1536.png,train/lbl/anhui_116.3_32.8_04_512_1536.png
+train,train/img/anhui_116_31_03_11776_9216.png,train/lbl/anhui_116_31_03_11776_9216.png
+train,train/img/anhui_116_31_03_11776_15872.png,train/lbl/anhui_116_31_03_11776_15872.png
+train,train/img/anhui_116_31_03_7168_7680.png,train/lbl/anhui_116_31_03_7168_7680.png
+train,train/img/anhui_116.3_32.8_04_7168_1024.png,train/lbl/anhui_116.3_32.8_04_7168_1024.png
+train,train/img/anhui_116.3_32.8_04_2560_3072.png,train/lbl/anhui_116.3_32.8_04_2560_3072.png
+train,train/img/anhui_116.3_32.8_04_1024_512.png,train/lbl/anhui_116.3_32.8_04_1024_512.png
+train,train/img/anhui_116.3_32.8_04_13824_3584.png,train/lbl/anhui_116.3_32.8_04_13824_3584.png
+train,train/img/anhui_116.3_32.8_04_6656_16896.png,train/lbl/anhui_116.3_32.8_04_6656_16896.png
+train,train/img/anhui_116.3_32.8_04_5632_1024.png,train/lbl/anhui_116.3_32.8_04_5632_1024.png
+train,train/img/anhui_116_31_03_4096_5632.png,train/lbl/anhui_116_31_03_4096_5632.png
+train,train/img/anhui_116.3_32.8_04_12800_1536.png,train/lbl/anhui_116.3_32.8_04_12800_1536.png
+train,train/img/anhui_116.3_32.8_04_0_21504.png,train/lbl/anhui_116.3_32.8_04_0_21504.png
+train,train/img/anhui_116_31_03_7168_16896.png,train/lbl/anhui_116_31_03_7168_16896.png
+train,train/img/anhui_116_31_03_7680_9728.png,train/lbl/anhui_116_31_03_7680_9728.png
+train,train/img/anhui_116.3_32.8_04_4608_14848.png,train/lbl/anhui_116.3_32.8_04_4608_14848.png
+train,train/img/anhui_116_31_03_2048_7680.png,train/lbl/anhui_116_31_03_2048_7680.png
+train,train/img/anhui_116_31_03_1536_1024.png,train/lbl/anhui_116_31_03_1536_1024.png
+train,train/img/anhui_116_31_03_0_3584.png,train/lbl/anhui_116_31_03_0_3584.png
+train,train/img/anhui_116.3_32.8_04_1024_14336.png,train/lbl/anhui_116.3_32.8_04_1024_14336.png
+train,train/img/anhui_116_31_03_6144_6656.png,train/lbl/anhui_116_31_03_6144_6656.png
+train,train/img/anhui_116.3_32.8_04_3072_15872.png,train/lbl/anhui_116.3_32.8_04_3072_15872.png
+train,train/img/anhui_116_31_03_5632_15360.png,train/lbl/anhui_116_31_03_5632_15360.png
+train,train/img/anhui_116_31_03_14848_4096.png,train/lbl/anhui_116_31_03_14848_4096.png
+train,train/img/anhui_116_31_03_4608_14336.png,train/lbl/anhui_116_31_03_4608_14336.png
+train,train/img/anhui_116_31_03_8704_11776.png,train/lbl/anhui_116_31_03_8704_11776.png
+train,train/img/anhui_116.3_32.8_04_3072_22016.png,train/lbl/anhui_116.3_32.8_04_3072_22016.png
+train,train/img/anhui_116_31_03_5120_4608.png,train/lbl/anhui_116_31_03_5120_4608.png
+train,train/img/anhui_116_31_03_11264_19456.png,train/lbl/anhui_116_31_03_11264_19456.png
+train,train/img/anhui_116.3_32.8_04_5120_19968.png,train/lbl/anhui_116.3_32.8_04_5120_19968.png
+train,train/img/anhui_116_31_03_8192_15872.png,train/lbl/anhui_116_31_03_8192_15872.png
+train,train/img/anhui_116.3_32.8_04_10240_13824.png,train/lbl/anhui_116.3_32.8_04_10240_13824.png
+train,train/img/anhui_116_31_03_11776_9728.png,train/lbl/anhui_116_31_03_11776_9728.png
+train,train/img/anhui_116_31_03_7168_6144.png,train/lbl/anhui_116_31_03_7168_6144.png
+train,train/img/anhui_116_31_03_10752_13312.png,train/lbl/anhui_116_31_03_10752_13312.png
+train,train/img/anhui_116_31_03_512_17408.png,train/lbl/anhui_116_31_03_512_17408.png
+train,train/img/anhui_116_31_03_7680_15872.png,train/lbl/anhui_116_31_03_7680_15872.png
+train,train/img/anhui_116.3_32.8_04_9216_5632.png,train/lbl/anhui_116.3_32.8_04_9216_5632.png
+train,train/img/anhui_116_31_03_512_7680.png,train/lbl/anhui_116_31_03_512_7680.png
+train,train/img/anhui_116_31_03_11264_16384.png,train/lbl/anhui_116_31_03_11264_16384.png
+train,train/img/anhui_116_31_03_12288_10240.png,train/lbl/anhui_116_31_03_12288_10240.png
+train,train/img/anhui_116.3_32.8_04_12800_5120.png,train/lbl/anhui_116.3_32.8_04_12800_5120.png
+train,train/img/anhui_116_31_03_2048_21504.png,train/lbl/anhui_116_31_03_2048_21504.png
+train,train/img/anhui_116.3_32.8_04_7168_11264.png,train/lbl/anhui_116.3_32.8_04_7168_11264.png
+train,train/img/anhui_116_31_03_14848_20992.png,train/lbl/anhui_116_31_03_14848_20992.png
+train,train/img/anhui_116.3_32.8_04_512_4096.png,train/lbl/anhui_116.3_32.8_04_512_4096.png
+train,train/img/anhui_116_31_03_10752_4608.png,train/lbl/anhui_116_31_03_10752_4608.png
+train,train/img/anhui_116_31_03_12288_9728.png,train/lbl/anhui_116_31_03_12288_9728.png
+train,train/img/anhui_116_31_03_9728_14336.png,train/lbl/anhui_116_31_03_9728_14336.png
+train,train/img/anhui_116_31_03_11776_3072.png,train/lbl/anhui_116_31_03_11776_3072.png
+train,train/img/anhui_116.3_32.8_04_6144_10240.png,train/lbl/anhui_116.3_32.8_04_6144_10240.png
+train,train/img/anhui_116.3_32.8_04_5120_8704.png,train/lbl/anhui_116.3_32.8_04_5120_8704.png
+train,train/img/anhui_116.3_32.8_04_5632_3072.png,train/lbl/anhui_116.3_32.8_04_5632_3072.png
+train,train/img/anhui_116.3_32.8_04_1024_4096.png,train/lbl/anhui_116.3_32.8_04_1024_4096.png
+train,train/img/anhui_116_31_03_8192_9728.png,train/lbl/anhui_116_31_03_8192_9728.png
+train,train/img/anhui_116_31_03_512_11776.png,train/lbl/anhui_116_31_03_512_11776.png
+train,train/img/anhui_116.3_32.8_04_8192_15360.png,train/lbl/anhui_116.3_32.8_04_8192_15360.png
+train,train/img/anhui_116_31_03_13824_5632.png,train/lbl/anhui_116_31_03_13824_5632.png
+train,train/img/anhui_116.3_32.8_04_12800_7680.png,train/lbl/anhui_116.3_32.8_04_12800_7680.png
+train,train/img/anhui_116_31_03_8192_4608.png,train/lbl/anhui_116_31_03_8192_4608.png
+train,train/img/anhui_116_31_03_10240_16896.png,train/lbl/anhui_116_31_03_10240_16896.png
+train,train/img/anhui_116.3_32.8_04_11776_10752.png,train/lbl/anhui_116.3_32.8_04_11776_10752.png
+train,train/img/anhui_116.3_32.8_04_6144_0.png,train/lbl/anhui_116.3_32.8_04_6144_0.png
+train,train/img/anhui_116_31_03_0_7168.png,train/lbl/anhui_116_31_03_0_7168.png
+train,train/img/anhui_116_31_03_2048_22528.png,train/lbl/anhui_116_31_03_2048_22528.png
+train,train/img/anhui_116_31_03_0_9728.png,train/lbl/anhui_116_31_03_0_9728.png
+train,train/img/anhui_116_31_03_9216_1024.png,train/lbl/anhui_116_31_03_9216_1024.png
+train,train/img/anhui_116.3_32.8_04_10752_5632.png,train/lbl/anhui_116.3_32.8_04_10752_5632.png
+train,train/img/anhui_116_31_03_14336_22016.png,train/lbl/anhui_116_31_03_14336_22016.png
+train,train/img/anhui_116_31_03_5120_17408.png,train/lbl/anhui_116_31_03_5120_17408.png
+train,train/img/anhui_116_31_03_9216_0.png,train/lbl/anhui_116_31_03_9216_0.png
+train,train/img/anhui_116_31_03_12288_22528.png,train/lbl/anhui_116_31_03_12288_22528.png
+train,train/img/anhui_116.3_32.8_04_8192_14336.png,train/lbl/anhui_116.3_32.8_04_8192_14336.png
+train,train/img/anhui_116_31_03_512_18432.png,train/lbl/anhui_116_31_03_512_18432.png
+train,train/img/anhui_116_31_03_9216_13312.png,train/lbl/anhui_116_31_03_9216_13312.png
+train,train/img/anhui_116_31_03_512_5120.png,train/lbl/anhui_116_31_03_512_5120.png
+train,train/img/anhui_116_31_03_512_3072.png,train/lbl/anhui_116_31_03_512_3072.png
+train,train/img/anhui_116.3_32.8_04_0_17920.png,train/lbl/anhui_116.3_32.8_04_0_17920.png
+train,train/img/anhui_116.3_32.8_04_5632_11776.png,train/lbl/anhui_116.3_32.8_04_5632_11776.png
+train,train/img/anhui_116.3_32.8_04_3584_10240.png,train/lbl/anhui_116.3_32.8_04_3584_10240.png
+train,train/img/anhui_116.3_32.8_04_9728_1024.png,train/lbl/anhui_116.3_32.8_04_9728_1024.png
+train,train/img/anhui_116.3_32.8_04_10240_2048.png,train/lbl/anhui_116.3_32.8_04_10240_2048.png
+train,train/img/anhui_116_31_03_14336_17920.png,train/lbl/anhui_116_31_03_14336_17920.png
+train,train/img/anhui_116.3_32.8_04_12288_9216.png,train/lbl/anhui_116.3_32.8_04_12288_9216.png
+train,train/img/anhui_116.3_32.8_04_5632_9728.png,train/lbl/anhui_116.3_32.8_04_5632_9728.png
+train,train/img/anhui_116.3_32.8_04_9728_8192.png,train/lbl/anhui_116.3_32.8_04_9728_8192.png
+train,train/img/anhui_116_31_03_14336_11264.png,train/lbl/anhui_116_31_03_14336_11264.png
+train,train/img/anhui_116.3_32.8_04_3072_12288.png,train/lbl/anhui_116.3_32.8_04_3072_12288.png
+train,train/img/anhui_116_31_03_4608_5120.png,train/lbl/anhui_116_31_03_4608_5120.png
+train,train/img/anhui_116.3_32.8_04_6144_4096.png,train/lbl/anhui_116.3_32.8_04_6144_4096.png
+train,train/img/anhui_116_31_03_11264_17408.png,train/lbl/anhui_116_31_03_11264_17408.png
+train,train/img/anhui_116_31_03_7168_13824.png,train/lbl/anhui_116_31_03_7168_13824.png
+train,train/img/anhui_116_31_03_6656_15360.png,train/lbl/anhui_116_31_03_6656_15360.png
+train,train/img/anhui_116.3_32.8_04_9216_22528.png,train/lbl/anhui_116.3_32.8_04_9216_22528.png
+train,train/img/anhui_116_31_03_8704_0.png,train/lbl/anhui_116_31_03_8704_0.png
+train,train/img/anhui_116_31_03_10752_3072.png,train/lbl/anhui_116_31_03_10752_3072.png
+train,train/img/anhui_116_31_03_11264_16896.png,train/lbl/anhui_116_31_03_11264_16896.png
+train,train/img/anhui_116_31_03_2048_1024.png,train/lbl/anhui_116_31_03_2048_1024.png
+train,train/img/anhui_116_31_03_7168_23040.png,train/lbl/anhui_116_31_03_7168_23040.png
+train,train/img/anhui_116_31_03_14336_5120.png,train/lbl/anhui_116_31_03_14336_5120.png
+train,train/img/anhui_116_31_03_9216_9216.png,train/lbl/anhui_116_31_03_9216_9216.png
+train,train/img/anhui_116.3_32.8_04_12288_2560.png,train/lbl/anhui_116.3_32.8_04_12288_2560.png
+train,train/img/anhui_116_31_03_1536_22528.png,train/lbl/anhui_116_31_03_1536_22528.png
+train,train/img/anhui_116_31_03_512_6144.png,train/lbl/anhui_116_31_03_512_6144.png
+train,train/img/anhui_116.3_32.8_04_2560_18432.png,train/lbl/anhui_116.3_32.8_04_2560_18432.png
+train,train/img/anhui_116_31_03_5120_7168.png,train/lbl/anhui_116_31_03_5120_7168.png
+train,train/img/anhui_116.3_32.8_04_4608_0.png,train/lbl/anhui_116.3_32.8_04_4608_0.png
+train,train/img/anhui_116_31_03_8704_12288.png,train/lbl/anhui_116_31_03_8704_12288.png
+train,train/img/anhui_116.3_32.8_04_0_2048.png,train/lbl/anhui_116.3_32.8_04_0_2048.png
+train,train/img/anhui_116.3_32.8_04_8704_12288.png,train/lbl/anhui_116.3_32.8_04_8704_12288.png
+train,train/img/anhui_116.3_32.8_04_4096_19456.png,train/lbl/anhui_116.3_32.8_04_4096_19456.png
+train,train/img/anhui_116_31_03_12800_1536.png,train/lbl/anhui_116_31_03_12800_1536.png
+train,train/img/anhui_116_31_03_10240_10240.png,train/lbl/anhui_116_31_03_10240_10240.png
+train,train/img/anhui_116_31_03_7168_22016.png,train/lbl/anhui_116_31_03_7168_22016.png
+train,train/img/anhui_116_31_03_9728_9728.png,train/lbl/anhui_116_31_03_9728_9728.png
+train,train/img/anhui_116_31_03_3584_20480.png,train/lbl/anhui_116_31_03_3584_20480.png
+train,train/img/anhui_116_31_03_1536_9216.png,train/lbl/anhui_116_31_03_1536_9216.png
+train,train/img/anhui_116.3_32.8_04_13312_4608.png,train/lbl/anhui_116.3_32.8_04_13312_4608.png
+train,train/img/anhui_116.3_32.8_04_12800_19456.png,train/lbl/anhui_116.3_32.8_04_12800_19456.png
+train,train/img/anhui_116_31_03_4096_2048.png,train/lbl/anhui_116_31_03_4096_2048.png
+train,train/img/anhui_116.3_32.8_04_11264_14336.png,train/lbl/anhui_116.3_32.8_04_11264_14336.png
+train,train/img/anhui_116_31_03_14336_13824.png,train/lbl/anhui_116_31_03_14336_13824.png
+train,train/img/anhui_116_31_03_12288_5632.png,train/lbl/anhui_116_31_03_12288_5632.png
+train,train/img/anhui_116.3_32.8_04_8704_16896.png,train/lbl/anhui_116.3_32.8_04_8704_16896.png
+train,train/img/anhui_116_31_03_12800_0.png,train/lbl/anhui_116_31_03_12800_0.png
+train,train/img/anhui_116.3_32.8_04_0_3072.png,train/lbl/anhui_116.3_32.8_04_0_3072.png
+train,train/img/anhui_116.3_32.8_04_4608_9728.png,train/lbl/anhui_116.3_32.8_04_4608_9728.png
+train,train/img/anhui_116_31_03_11776_8704.png,train/lbl/anhui_116_31_03_11776_8704.png
+train,train/img/anhui_116_31_03_8192_3584.png,train/lbl/anhui_116_31_03_8192_3584.png
+train,train/img/anhui_116_31_03_8192_20480.png,train/lbl/anhui_116_31_03_8192_20480.png
+train,train/img/anhui_116_31_03_10240_13824.png,train/lbl/anhui_116_31_03_10240_13824.png
+train,train/img/anhui_116_31_03_6656_1536.png,train/lbl/anhui_116_31_03_6656_1536.png
+train,train/img/anhui_116.3_32.8_04_4608_13824.png,train/lbl/anhui_116.3_32.8_04_4608_13824.png
+train,train/img/anhui_116.3_32.8_04_6144_9728.png,train/lbl/anhui_116.3_32.8_04_6144_9728.png
+train,train/img/anhui_116.3_32.8_04_7168_9728.png,train/lbl/anhui_116.3_32.8_04_7168_9728.png
+train,train/img/anhui_116.3_32.8_04_13312_2048.png,train/lbl/anhui_116.3_32.8_04_13312_2048.png
+train,train/img/anhui_116_31_03_2048_12288.png,train/lbl/anhui_116_31_03_2048_12288.png
+train,train/img/anhui_116.3_32.8_04_13312_12288.png,train/lbl/anhui_116.3_32.8_04_13312_12288.png
+train,train/img/anhui_116_31_03_8704_4608.png,train/lbl/anhui_116_31_03_8704_4608.png
+train,train/img/anhui_116_31_03_3584_4608.png,train/lbl/anhui_116_31_03_3584_4608.png
+train,train/img/anhui_116_31_03_9216_512.png,train/lbl/anhui_116_31_03_9216_512.png
+train,train/img/anhui_116_31_03_5632_18944.png,train/lbl/anhui_116_31_03_5632_18944.png
+train,train/img/anhui_116.3_32.8_04_10752_9728.png,train/lbl/anhui_116.3_32.8_04_10752_9728.png
+train,train/img/anhui_116_31_03_3584_3072.png,train/lbl/anhui_116_31_03_3584_3072.png
+train,train/img/anhui_116_31_03_11264_2048.png,train/lbl/anhui_116_31_03_11264_2048.png
+train,train/img/anhui_116_31_03_3584_12288.png,train/lbl/anhui_116_31_03_3584_12288.png
+train,train/img/anhui_116.3_32.8_04_12288_19968.png,train/lbl/anhui_116.3_32.8_04_12288_19968.png
+train,train/img/anhui_116_31_03_7168_11776.png,train/lbl/anhui_116_31_03_7168_11776.png
+train,train/img/anhui_116_31_03_9728_9216.png,train/lbl/anhui_116_31_03_9728_9216.png
+train,train/img/anhui_116_31_03_13312_15872.png,train/lbl/anhui_116_31_03_13312_15872.png
+train,train/img/anhui_116_31_03_0_10752.png,train/lbl/anhui_116_31_03_0_10752.png
+train,train/img/anhui_116_31_03_11264_512.png,train/lbl/anhui_116_31_03_11264_512.png
+train,train/img/anhui_116_31_03_6144_4608.png,train/lbl/anhui_116_31_03_6144_4608.png
+train,train/img/anhui_116.3_32.8_04_7680_6144.png,train/lbl/anhui_116.3_32.8_04_7680_6144.png
+train,train/img/anhui_116.3_32.8_04_9728_13312.png,train/lbl/anhui_116.3_32.8_04_9728_13312.png
+train,train/img/anhui_116_31_03_13312_3584.png,train/lbl/anhui_116_31_03_13312_3584.png
+train,train/img/anhui_116.3_32.8_04_8704_1024.png,train/lbl/anhui_116.3_32.8_04_8704_1024.png
+train,train/img/anhui_116_31_03_1024_11264.png,train/lbl/anhui_116_31_03_1024_11264.png
+train,train/img/anhui_116_31_03_7168_8704.png,train/lbl/anhui_116_31_03_7168_8704.png
+train,train/img/anhui_116_31_03_13312_16384.png,train/lbl/anhui_116_31_03_13312_16384.png
+train,train/img/anhui_116.3_32.8_04_11776_12288.png,train/lbl/anhui_116.3_32.8_04_11776_12288.png
+train,train/img/anhui_116_31_03_12288_12800.png,train/lbl/anhui_116_31_03_12288_12800.png
+train,train/img/anhui_116_31_03_14336_0.png,train/lbl/anhui_116_31_03_14336_0.png
+train,train/img/anhui_116.3_32.8_04_11776_1536.png,train/lbl/anhui_116.3_32.8_04_11776_1536.png
+train,train/img/anhui_116_31_03_1024_8704.png,train/lbl/anhui_116_31_03_1024_8704.png
+train,train/img/anhui_116_31_03_1024_12288.png,train/lbl/anhui_116_31_03_1024_12288.png
+train,train/img/anhui_116.3_32.8_04_5120_20480.png,train/lbl/anhui_116.3_32.8_04_5120_20480.png
+train,train/img/anhui_116.3_32.8_04_3072_13824.png,train/lbl/anhui_116.3_32.8_04_3072_13824.png
+train,train/img/anhui_116_31_03_1024_8192.png,train/lbl/anhui_116_31_03_1024_8192.png
+train,train/img/anhui_116_31_03_2560_1024.png,train/lbl/anhui_116_31_03_2560_1024.png
+train,train/img/anhui_116_31_03_13824_3072.png,train/lbl/anhui_116_31_03_13824_3072.png
+train,train/img/anhui_116_31_03_14848_19968.png,train/lbl/anhui_116_31_03_14848_19968.png
+train,train/img/anhui_116.3_32.8_04_10240_22016.png,train/lbl/anhui_116.3_32.8_04_10240_22016.png
+train,train/img/anhui_116_31_03_6656_5632.png,train/lbl/anhui_116_31_03_6656_5632.png
+train,train/img/anhui_116_31_03_3584_1024.png,train/lbl/anhui_116_31_03_3584_1024.png
+train,train/img/anhui_116_31_03_14848_8704.png,train/lbl/anhui_116_31_03_14848_8704.png
+train,train/img/anhui_116_31_03_12800_18944.png,train/lbl/anhui_116_31_03_12800_18944.png
+train,train/img/anhui_116.3_32.8_04_0_11776.png,train/lbl/anhui_116.3_32.8_04_0_11776.png
+train,train/img/anhui_116_31_03_3584_18944.png,train/lbl/anhui_116_31_03_3584_18944.png
+train,train/img/anhui_116.3_32.8_04_2560_22528.png,train/lbl/anhui_116.3_32.8_04_2560_22528.png
+train,train/img/anhui_116_31_03_512_2048.png,train/lbl/anhui_116_31_03_512_2048.png
+train,train/img/anhui_116_31_03_7680_9216.png,train/lbl/anhui_116_31_03_7680_9216.png
+train,train/img/anhui_116.3_32.8_04_6656_16384.png,train/lbl/anhui_116.3_32.8_04_6656_16384.png
+train,train/img/anhui_116_31_03_3584_18432.png,train/lbl/anhui_116_31_03_3584_18432.png
+train,train/img/anhui_116_31_03_14336_1536.png,train/lbl/anhui_116_31_03_14336_1536.png
+train,train/img/anhui_116_31_03_7168_9728.png,train/lbl/anhui_116_31_03_7168_9728.png
+train,train/img/anhui_116.3_32.8_04_3584_6656.png,train/lbl/anhui_116.3_32.8_04_3584_6656.png
+train,train/img/anhui_116_31_03_512_13824.png,train/lbl/anhui_116_31_03_512_13824.png
+train,train/img/anhui_116.3_32.8_04_4096_12800.png,train/lbl/anhui_116.3_32.8_04_4096_12800.png
+train,train/img/anhui_116.3_32.8_04_12288_17920.png,train/lbl/anhui_116.3_32.8_04_12288_17920.png
+train,train/img/anhui_116.3_32.8_04_9728_512.png,train/lbl/anhui_116.3_32.8_04_9728_512.png
+train,train/img/anhui_116.3_32.8_04_10240_4096.png,train/lbl/anhui_116.3_32.8_04_10240_4096.png
+train,train/img/anhui_116_31_03_512_11264.png,train/lbl/anhui_116_31_03_512_11264.png
+train,train/img/anhui_116_31_03_11776_23040.png,train/lbl/anhui_116_31_03_11776_23040.png
+train,train/img/anhui_116_31_03_14336_10752.png,train/lbl/anhui_116_31_03_14336_10752.png
+train,train/img/anhui_116.3_32.8_04_7168_7168.png,train/lbl/anhui_116.3_32.8_04_7168_7168.png
+train,train/img/anhui_116_31_03_3072_14848.png,train/lbl/anhui_116_31_03_3072_14848.png
+train,train/img/anhui_116_31_03_1024_7168.png,train/lbl/anhui_116_31_03_1024_7168.png
+train,train/img/anhui_116.3_32.8_04_5632_14336.png,train/lbl/anhui_116.3_32.8_04_5632_14336.png
+train,train/img/anhui_116.3_32.8_04_8704_0.png,train/lbl/anhui_116.3_32.8_04_8704_0.png
+train,train/img/anhui_116.3_32.8_04_4096_17408.png,train/lbl/anhui_116.3_32.8_04_4096_17408.png
+train,train/img/anhui_116.3_32.8_04_0_22016.png,train/lbl/anhui_116.3_32.8_04_0_22016.png
+train,train/img/anhui_116_31_03_11264_14336.png,train/lbl/anhui_116_31_03_11264_14336.png
+train,train/img/anhui_116.3_32.8_04_10240_13312.png,train/lbl/anhui_116.3_32.8_04_10240_13312.png
+train,train/img/anhui_116_31_03_1536_6656.png,train/lbl/anhui_116_31_03_1536_6656.png
+train,train/img/anhui_116_31_03_13824_8192.png,train/lbl/anhui_116_31_03_13824_8192.png
+train,train/img/anhui_116_31_03_7680_10752.png,train/lbl/anhui_116_31_03_7680_10752.png
+train,train/img/anhui_116.3_32.8_04_5632_19968.png,train/lbl/anhui_116.3_32.8_04_5632_19968.png
+train,train/img/anhui_116_31_03_2048_22016.png,train/lbl/anhui_116_31_03_2048_22016.png
+train,train/img/anhui_116.3_32.8_04_9216_15872.png,train/lbl/anhui_116.3_32.8_04_9216_15872.png
+train,train/img/anhui_116_31_03_12288_7680.png,train/lbl/anhui_116_31_03_12288_7680.png
+train,train/img/anhui_116_31_03_4608_512.png,train/lbl/anhui_116_31_03_4608_512.png
+train,train/img/anhui_116.3_32.8_04_1536_20480.png,train/lbl/anhui_116.3_32.8_04_1536_20480.png
+train,train/img/anhui_116_31_03_13312_1024.png,train/lbl/anhui_116_31_03_13312_1024.png
+train,train/img/anhui_116.3_32.8_04_7680_8192.png,train/lbl/anhui_116.3_32.8_04_7680_8192.png
+train,train/img/anhui_116.3_32.8_04_12288_2048.png,train/lbl/anhui_116.3_32.8_04_12288_2048.png
+train,train/img/anhui_116_31_03_2560_8192.png,train/lbl/anhui_116_31_03_2560_8192.png
+train,train/img/anhui_116_31_03_14336_6656.png,train/lbl/anhui_116_31_03_14336_6656.png
+train,train/img/anhui_116_31_03_10240_5632.png,train/lbl/anhui_116_31_03_10240_5632.png
+train,train/img/anhui_116_31_03_11264_1536.png,train/lbl/anhui_116_31_03_11264_1536.png
+train,train/img/anhui_116.3_32.8_04_9728_19456.png,train/lbl/anhui_116.3_32.8_04_9728_19456.png
+train,train/img/anhui_116_31_03_8704_512.png,train/lbl/anhui_116_31_03_8704_512.png
+train,train/img/anhui_116.3_32.8_04_0_20992.png,train/lbl/anhui_116.3_32.8_04_0_20992.png
+train,train/img/anhui_116.3_32.8_04_11776_20992.png,train/lbl/anhui_116.3_32.8_04_11776_20992.png
+train,train/img/anhui_116_31_03_2048_5632.png,train/lbl/anhui_116_31_03_2048_5632.png
+train,train/img/anhui_116_31_03_3072_2048.png,train/lbl/anhui_116_31_03_3072_2048.png
+train,train/img/anhui_116_31_03_9728_10752.png,train/lbl/anhui_116_31_03_9728_10752.png
+train,train/img/anhui_116.3_32.8_04_12800_512.png,train/lbl/anhui_116.3_32.8_04_12800_512.png
+train,train/img/anhui_116_31_03_3584_10240.png,train/lbl/anhui_116_31_03_3584_10240.png
+train,train/img/anhui_116_31_03_9216_7168.png,train/lbl/anhui_116_31_03_9216_7168.png
+train,train/img/anhui_116_31_03_10240_1024.png,train/lbl/anhui_116_31_03_10240_1024.png
+train,train/img/anhui_116.3_32.8_04_12800_2048.png,train/lbl/anhui_116.3_32.8_04_12800_2048.png
+train,train/img/anhui_116.3_32.8_04_3584_3584.png,train/lbl/anhui_116.3_32.8_04_3584_3584.png
+train,train/img/anhui_116.3_32.8_04_8192_13312.png,train/lbl/anhui_116.3_32.8_04_8192_13312.png
+train,train/img/anhui_116_31_03_6656_8192.png,train/lbl/anhui_116_31_03_6656_8192.png
+train,train/img/anhui_116_31_03_6144_3072.png,train/lbl/anhui_116_31_03_6144_3072.png
+train,train/img/anhui_116_31_03_6144_0.png,train/lbl/anhui_116_31_03_6144_0.png
+train,train/img/anhui_116.3_32.8_04_8704_14336.png,train/lbl/anhui_116.3_32.8_04_8704_14336.png
+train,train/img/anhui_116_31_03_5120_13824.png,train/lbl/anhui_116_31_03_5120_13824.png
+train,train/img/anhui_116.3_32.8_04_7680_12800.png,train/lbl/anhui_116.3_32.8_04_7680_12800.png
+train,train/img/anhui_116.3_32.8_04_12288_22528.png,train/lbl/anhui_116.3_32.8_04_12288_22528.png
+train,train/img/anhui_116.3_32.8_04_0_20480.png,train/lbl/anhui_116.3_32.8_04_0_20480.png
+train,train/img/anhui_116_31_03_5120_15360.png,train/lbl/anhui_116_31_03_5120_15360.png
+train,train/img/anhui_116.3_32.8_04_9216_512.png,train/lbl/anhui_116.3_32.8_04_9216_512.png
+train,train/img/anhui_116_31_03_10752_0.png,train/lbl/anhui_116_31_03_10752_0.png
+train,train/img/anhui_116_31_03_5632_3584.png,train/lbl/anhui_116_31_03_5632_3584.png
+train,train/img/anhui_116_31_03_3584_8192.png,train/lbl/anhui_116_31_03_3584_8192.png
+train,train/img/anhui_116_31_03_6144_3584.png,train/lbl/anhui_116_31_03_6144_3584.png
+train,train/img/anhui_116_31_03_2560_6656.png,train/lbl/anhui_116_31_03_2560_6656.png
+train,train/img/anhui_116_31_03_8704_1536.png,train/lbl/anhui_116_31_03_8704_1536.png
+train,train/img/anhui_116.3_32.8_04_3584_1024.png,train/lbl/anhui_116.3_32.8_04_3584_1024.png
+train,train/img/anhui_116_31_03_13312_20480.png,train/lbl/anhui_116_31_03_13312_20480.png
+train,train/img/anhui_116.3_32.8_04_13312_6144.png,train/lbl/anhui_116.3_32.8_04_13312_6144.png
+train,train/img/anhui_116.3_32.8_04_0_6144.png,train/lbl/anhui_116.3_32.8_04_0_6144.png
+train,train/img/anhui_116.3_32.8_04_6656_12800.png,train/lbl/anhui_116.3_32.8_04_6656_12800.png
+train,train/img/anhui_116_31_03_9216_4608.png,train/lbl/anhui_116_31_03_9216_4608.png
+train,train/img/anhui_116.3_32.8_04_13312_9728.png,train/lbl/anhui_116.3_32.8_04_13312_9728.png
+train,train/img/anhui_116.3_32.8_04_10240_14848.png,train/lbl/anhui_116.3_32.8_04_10240_14848.png
+train,train/img/anhui_116_31_03_12288_18944.png,train/lbl/anhui_116_31_03_12288_18944.png
+train,train/img/anhui_116_31_03_4608_1024.png,train/lbl/anhui_116_31_03_4608_1024.png
+train,train/img/anhui_116.3_32.8_04_7168_6656.png,train/lbl/anhui_116.3_32.8_04_7168_6656.png
+train,train/img/anhui_116_31_03_6656_19456.png,train/lbl/anhui_116_31_03_6656_19456.png
+train,train/img/anhui_116_31_03_9728_12288.png,train/lbl/anhui_116_31_03_9728_12288.png
+train,train/img/anhui_116_31_03_11264_15872.png,train/lbl/anhui_116_31_03_11264_15872.png
+train,train/img/anhui_116_31_03_8192_14848.png,train/lbl/anhui_116_31_03_8192_14848.png
+train,train/img/anhui_116_31_03_1024_15360.png,train/lbl/anhui_116_31_03_1024_15360.png
+train,train/img/anhui_116_31_03_6656_9728.png,train/lbl/anhui_116_31_03_6656_9728.png
+train,train/img/anhui_116_31_03_6144_2048.png,train/lbl/anhui_116_31_03_6144_2048.png
+train,train/img/anhui_116_31_03_7680_5632.png,train/lbl/anhui_116_31_03_7680_5632.png
+train,train/img/anhui_116_31_03_13312_2560.png,train/lbl/anhui_116_31_03_13312_2560.png
+train,train/img/anhui_116.3_32.8_04_12288_3072.png,train/lbl/anhui_116.3_32.8_04_12288_3072.png
+train,train/img/anhui_116_31_03_2560_512.png,train/lbl/anhui_116_31_03_2560_512.png
+train,train/img/anhui_116_31_03_13824_2560.png,train/lbl/anhui_116_31_03_13824_2560.png
+train,train/img/anhui_116_31_03_6656_14848.png,train/lbl/anhui_116_31_03_6656_14848.png
+train,train/img/anhui_116_31_03_14848_9216.png,train/lbl/anhui_116_31_03_14848_9216.png
+train,train/img/anhui_116_31_03_2048_13824.png,train/lbl/anhui_116_31_03_2048_13824.png
+train,train/img/anhui_116.3_32.8_04_12288_19456.png,train/lbl/anhui_116.3_32.8_04_12288_19456.png
+train,train/img/anhui_116_31_03_8192_11264.png,train/lbl/anhui_116_31_03_8192_11264.png
+train,train/img/anhui_116.3_32.8_04_8192_8192.png,train/lbl/anhui_116.3_32.8_04_8192_8192.png
+train,train/img/anhui_116_31_03_5632_16384.png,train/lbl/anhui_116_31_03_5632_16384.png
+train,train/img/anhui_116_31_03_6144_4096.png,train/lbl/anhui_116_31_03_6144_4096.png
+train,train/img/anhui_116.3_32.8_04_11264_22016.png,train/lbl/anhui_116.3_32.8_04_11264_22016.png
+train,train/img/anhui_116_31_03_0_14848.png,train/lbl/anhui_116_31_03_0_14848.png
+train,train/img/anhui_116_31_03_7168_5120.png,train/lbl/anhui_116_31_03_7168_5120.png
+train,train/img/anhui_116_31_03_5632_20480.png,train/lbl/anhui_116_31_03_5632_20480.png
+train,train/img/anhui_116.3_32.8_04_10240_7168.png,train/lbl/anhui_116.3_32.8_04_10240_7168.png
+train,train/img/anhui_116.3_32.8_04_12288_18944.png,train/lbl/anhui_116.3_32.8_04_12288_18944.png
+train,train/img/anhui_116.3_32.8_04_5632_16384.png,train/lbl/anhui_116.3_32.8_04_5632_16384.png
+train,train/img/anhui_116_31_03_9216_22528.png,train/lbl/anhui_116_31_03_9216_22528.png
+train,train/img/anhui_116.3_32.8_04_13312_14336.png,train/lbl/anhui_116.3_32.8_04_13312_14336.png
+train,train/img/anhui_116_31_03_8704_2048.png,train/lbl/anhui_116_31_03_8704_2048.png
+train,train/img/anhui_116_31_03_5632_1024.png,train/lbl/anhui_116_31_03_5632_1024.png
+train,train/img/anhui_116.3_32.8_04_0_14848.png,train/lbl/anhui_116.3_32.8_04_0_14848.png
+train,train/img/anhui_116_31_03_3584_5632.png,train/lbl/anhui_116_31_03_3584_5632.png
+train,train/img/anhui_116_31_03_4608_3072.png,train/lbl/anhui_116_31_03_4608_3072.png
+train,train/img/anhui_116.3_32.8_04_6656_8192.png,train/lbl/anhui_116.3_32.8_04_6656_8192.png
+train,train/img/anhui_116.3_32.8_04_2048_20480.png,train/lbl/anhui_116.3_32.8_04_2048_20480.png
+train,train/img/anhui_116_31_03_1536_3072.png,train/lbl/anhui_116_31_03_1536_3072.png
+train,train/img/anhui_116_31_03_7168_15872.png,train/lbl/anhui_116_31_03_7168_15872.png
+train,train/img/anhui_116_31_03_1536_10240.png,train/lbl/anhui_116_31_03_1536_10240.png
+train,train/img/anhui_116_31_03_8704_17408.png,train/lbl/anhui_116_31_03_8704_17408.png
+train,train/img/anhui_116_31_03_10240_4096.png,train/lbl/anhui_116_31_03_10240_4096.png
+train,train/img/anhui_116.3_32.8_04_4608_18944.png,train/lbl/anhui_116.3_32.8_04_4608_18944.png
+train,train/img/anhui_116_31_03_6656_4096.png,train/lbl/anhui_116_31_03_6656_4096.png
+train,train/img/anhui_116.3_32.8_04_2560_22016.png,train/lbl/anhui_116.3_32.8_04_2560_22016.png
+train,train/img/anhui_116.3_32.8_04_12288_18432.png,train/lbl/anhui_116.3_32.8_04_12288_18432.png
+train,train/img/anhui_116.3_32.8_04_7168_9216.png,train/lbl/anhui_116.3_32.8_04_7168_9216.png
+train,train/img/anhui_116_31_03_1024_15872.png,train/lbl/anhui_116_31_03_1024_15872.png
+train,train/img/anhui_116_31_03_9728_19968.png,train/lbl/anhui_116_31_03_9728_19968.png
+train,train/img/anhui_116_31_03_8704_15360.png,train/lbl/anhui_116_31_03_8704_15360.png
+train,train/img/anhui_116.3_32.8_04_9216_7168.png,train/lbl/anhui_116.3_32.8_04_9216_7168.png
+train,train/img/anhui_116_31_03_2048_6144.png,train/lbl/anhui_116_31_03_2048_6144.png
+train,train/img/anhui_116.3_32.8_04_7680_6656.png,train/lbl/anhui_116.3_32.8_04_7680_6656.png
+train,train/img/anhui_116_31_03_7680_19968.png,train/lbl/anhui_116_31_03_7680_19968.png
+train,train/img/anhui_116_31_03_6144_19456.png,train/lbl/anhui_116_31_03_6144_19456.png
+train,train/img/anhui_116.3_32.8_04_12288_16384.png,train/lbl/anhui_116.3_32.8_04_12288_16384.png
+train,train/img/anhui_116.3_32.8_04_5632_15872.png,train/lbl/anhui_116.3_32.8_04_5632_15872.png
+train,train/img/anhui_116_31_03_2560_4096.png,train/lbl/anhui_116_31_03_2560_4096.png
+train,train/img/anhui_116_31_03_8704_10240.png,train/lbl/anhui_116_31_03_8704_10240.png
+train,train/img/anhui_116_31_03_10752_1024.png,train/lbl/anhui_116_31_03_10752_1024.png
+train,train/img/anhui_116.3_32.8_04_7168_2048.png,train/lbl/anhui_116.3_32.8_04_7168_2048.png
+train,train/img/anhui_116.3_32.8_04_12800_2560.png,train/lbl/anhui_116.3_32.8_04_12800_2560.png
+train,train/img/anhui_116_31_03_5632_2560.png,train/lbl/anhui_116_31_03_5632_2560.png
+train,train/img/anhui_116_31_03_10240_12288.png,train/lbl/anhui_116_31_03_10240_12288.png
+train,train/img/anhui_116.3_32.8_04_12288_1536.png,train/lbl/anhui_116.3_32.8_04_12288_1536.png
+train,train/img/anhui_116_31_03_12288_19968.png,train/lbl/anhui_116_31_03_12288_19968.png
+train,train/img/anhui_116_31_03_3072_3072.png,train/lbl/anhui_116_31_03_3072_3072.png
+train,train/img/anhui_116.3_32.8_04_12800_9216.png,train/lbl/anhui_116.3_32.8_04_12800_9216.png
+train,train/img/anhui_116_31_03_1536_13824.png,train/lbl/anhui_116_31_03_1536_13824.png
+train,train/img/anhui_116.3_32.8_04_3072_2560.png,train/lbl/anhui_116.3_32.8_04_3072_2560.png
+train,train/img/anhui_116.3_32.8_04_3584_16384.png,train/lbl/anhui_116.3_32.8_04_3584_16384.png
+train,train/img/anhui_116_31_03_7680_6144.png,train/lbl/anhui_116_31_03_7680_6144.png
+train,train/img/anhui_116.3_32.8_04_5632_1536.png,train/lbl/anhui_116.3_32.8_04_5632_1536.png
+train,train/img/anhui_116.3_32.8_04_11776_17408.png,train/lbl/anhui_116.3_32.8_04_11776_17408.png
+train,train/img/anhui_116_31_03_6656_4608.png,train/lbl/anhui_116_31_03_6656_4608.png
+train,train/img/anhui_116.3_32.8_04_13312_11776.png,train/lbl/anhui_116.3_32.8_04_13312_11776.png
+train,train/img/anhui_116_31_03_14336_13312.png,train/lbl/anhui_116_31_03_14336_13312.png
+train,train/img/anhui_116.3_32.8_04_1536_21504.png,train/lbl/anhui_116.3_32.8_04_1536_21504.png
+train,train/img/anhui_116_31_03_8704_3072.png,train/lbl/anhui_116_31_03_8704_3072.png
+train,train/img/anhui_116_31_03_8704_12800.png,train/lbl/anhui_116_31_03_8704_12800.png
+train,train/img/anhui_116_31_03_5632_5120.png,train/lbl/anhui_116_31_03_5632_5120.png
+train,train/img/anhui_116.3_32.8_04_512_15360.png,train/lbl/anhui_116.3_32.8_04_512_15360.png
+train,train/img/anhui_116_31_03_14336_7680.png,train/lbl/anhui_116_31_03_14336_7680.png
+train,train/img/anhui_116.3_32.8_04_13312_22528.png,train/lbl/anhui_116.3_32.8_04_13312_22528.png
+train,train/img/anhui_116_31_03_1024_16384.png,train/lbl/anhui_116_31_03_1024_16384.png
+train,train/img/anhui_116.3_32.8_04_0_10240.png,train/lbl/anhui_116.3_32.8_04_0_10240.png
+train,train/img/anhui_116.3_32.8_04_11776_1024.png,train/lbl/anhui_116.3_32.8_04_11776_1024.png
+train,train/img/anhui_116_31_03_11264_22528.png,train/lbl/anhui_116_31_03_11264_22528.png
+train,train/img/anhui_116_31_03_8704_6656.png,train/lbl/anhui_116_31_03_8704_6656.png
+train,train/img/anhui_116_31_03_2560_19456.png,train/lbl/anhui_116_31_03_2560_19456.png
+train,train/img/anhui_116_31_03_7168_22528.png,train/lbl/anhui_116_31_03_7168_22528.png
+train,train/img/anhui_116_31_03_7680_18432.png,train/lbl/anhui_116_31_03_7680_18432.png
+train,train/img/anhui_116.3_32.8_04_6656_1536.png,train/lbl/anhui_116.3_32.8_04_6656_1536.png
+train,train/img/anhui_116_31_03_5632_16896.png,train/lbl/anhui_116_31_03_5632_16896.png
+train,train/img/anhui_116_31_03_10752_13824.png,train/lbl/anhui_116_31_03_10752_13824.png
+train,train/img/anhui_116_31_03_8192_10752.png,train/lbl/anhui_116_31_03_8192_10752.png
+train,train/img/anhui_116.3_32.8_04_4096_15360.png,train/lbl/anhui_116.3_32.8_04_4096_15360.png
+train,train/img/anhui_116_31_03_1024_3584.png,train/lbl/anhui_116_31_03_1024_3584.png
+train,train/img/anhui_116_31_03_11776_0.png,train/lbl/anhui_116_31_03_11776_0.png
+train,train/img/anhui_116_31_03_3072_1536.png,train/lbl/anhui_116_31_03_3072_1536.png
+train,train/img/anhui_116_31_03_10240_6656.png,train/lbl/anhui_116_31_03_10240_6656.png
+train,train/img/anhui_116_31_03_1024_10752.png,train/lbl/anhui_116_31_03_1024_10752.png
+train,train/img/anhui_116_31_03_9216_6144.png,train/lbl/anhui_116_31_03_9216_6144.png
+train,train/img/anhui_116_31_03_8192_17920.png,train/lbl/anhui_116_31_03_8192_17920.png
+train,train/img/anhui_116_31_03_13312_19968.png,train/lbl/anhui_116_31_03_13312_19968.png
+train,train/img/anhui_116_31_03_1024_22016.png,train/lbl/anhui_116_31_03_1024_22016.png
+train,train/img/anhui_116_31_03_3584_512.png,train/lbl/anhui_116_31_03_3584_512.png
+train,train/img/anhui_116.3_32.8_04_9728_10240.png,train/lbl/anhui_116.3_32.8_04_9728_10240.png
+train,train/img/anhui_116_31_03_11264_10752.png,train/lbl/anhui_116_31_03_11264_10752.png
+train,train/img/anhui_116.3_32.8_04_9728_8704.png,train/lbl/anhui_116.3_32.8_04_9728_8704.png
+train,train/img/anhui_116_31_03_512_18944.png,train/lbl/anhui_116_31_03_512_18944.png
+train,train/img/anhui_116_31_03_6144_8704.png,train/lbl/anhui_116_31_03_6144_8704.png
+train,train/img/anhui_116.3_32.8_04_8704_3584.png,train/lbl/anhui_116.3_32.8_04_8704_3584.png
+train,train/img/anhui_116_31_03_4608_2048.png,train/lbl/anhui_116_31_03_4608_2048.png
+train,train/img/anhui_116.3_32.8_04_9216_17408.png,train/lbl/anhui_116.3_32.8_04_9216_17408.png
+train,train/img/anhui_116_31_03_6656_15872.png,train/lbl/anhui_116_31_03_6656_15872.png
+train,train/img/anhui_116_31_03_12288_17920.png,train/lbl/anhui_116_31_03_12288_17920.png
+train,train/img/anhui_116_31_03_8192_19968.png,train/lbl/anhui_116_31_03_8192_19968.png
+train,train/img/anhui_116.3_32.8_04_7680_4608.png,train/lbl/anhui_116.3_32.8_04_7680_4608.png
+train,train/img/anhui_116.3_32.8_04_11264_1024.png,train/lbl/anhui_116.3_32.8_04_11264_1024.png
+train,train/img/anhui_116_31_03_3584_8704.png,train/lbl/anhui_116_31_03_3584_8704.png
+train,train/img/anhui_116.3_32.8_04_9728_15872.png,train/lbl/anhui_116.3_32.8_04_9728_15872.png
+train,train/img/anhui_116_31_03_7680_18944.png,train/lbl/anhui_116_31_03_7680_18944.png
+train,train/img/anhui_116_31_03_12288_1536.png,train/lbl/anhui_116_31_03_12288_1536.png
+train,train/img/anhui_116_31_03_14848_17408.png,train/lbl/anhui_116_31_03_14848_17408.png
+train,train/img/anhui_116_31_03_1536_2048.png,train/lbl/anhui_116_31_03_1536_2048.png
+train,train/img/anhui_116_31_03_4096_3072.png,train/lbl/anhui_116_31_03_4096_3072.png
+train,train/img/anhui_116.3_32.8_04_13312_13824.png,train/lbl/anhui_116.3_32.8_04_13312_13824.png
+train,train/img/anhui_116.3_32.8_04_512_3584.png,train/lbl/anhui_116.3_32.8_04_512_3584.png
+train,train/img/anhui_116_31_03_13312_18944.png,train/lbl/anhui_116_31_03_13312_18944.png
+train,train/img/anhui_116_31_03_14848_22528.png,train/lbl/anhui_116_31_03_14848_22528.png
+train,train/img/anhui_116.3_32.8_04_5632_12800.png,train/lbl/anhui_116.3_32.8_04_5632_12800.png
+train,train/img/anhui_116_31_03_12800_14336.png,train/lbl/anhui_116_31_03_12800_14336.png
+train,train/img/anhui_116_31_03_8192_12800.png,train/lbl/anhui_116_31_03_8192_12800.png
+train,train/img/anhui_116_31_03_7168_512.png,train/lbl/anhui_116_31_03_7168_512.png
+train,train/img/anhui_116_31_03_4096_13312.png,train/lbl/anhui_116_31_03_4096_13312.png
+train,train/img/anhui_116_31_03_1024_17920.png,train/lbl/anhui_116_31_03_1024_17920.png
+train,train/img/anhui_116_31_03_10240_14336.png,train/lbl/anhui_116_31_03_10240_14336.png
+train,train/img/anhui_116_31_03_2560_7168.png,train/lbl/anhui_116_31_03_2560_7168.png
+train,train/img/anhui_116_31_03_11776_22528.png,train/lbl/anhui_116_31_03_11776_22528.png
+train,train/img/anhui_116_31_03_11264_13824.png,train/lbl/anhui_116_31_03_11264_13824.png
+train,train/img/anhui_116.3_32.8_04_11264_13824.png,train/lbl/anhui_116.3_32.8_04_11264_13824.png
+train,train/img/anhui_116_31_03_13312_5632.png,train/lbl/anhui_116_31_03_13312_5632.png
+train,train/img/anhui_116.3_32.8_04_5632_18432.png,train/lbl/anhui_116.3_32.8_04_5632_18432.png
+train,train/img/anhui_116.3_32.8_04_8192_2048.png,train/lbl/anhui_116.3_32.8_04_8192_2048.png
+train,train/img/anhui_116_31_03_5120_1536.png,train/lbl/anhui_116_31_03_5120_1536.png
+train,train/img/anhui_116_31_03_4608_16896.png,train/lbl/anhui_116_31_03_4608_16896.png
+train,train/img/anhui_116_31_03_2048_6656.png,train/lbl/anhui_116_31_03_2048_6656.png
+train,train/img/anhui_116_31_03_12800_5632.png,train/lbl/anhui_116_31_03_12800_5632.png
+train,train/img/anhui_116.3_32.8_04_13312_10240.png,train/lbl/anhui_116.3_32.8_04_13312_10240.png
+train,train/img/anhui_116.3_32.8_04_11776_9216.png,train/lbl/anhui_116.3_32.8_04_11776_9216.png
+train,train/img/anhui_116_31_03_4608_12800.png,train/lbl/anhui_116_31_03_4608_12800.png
+train,train/img/anhui_116.3_32.8_04_10240_17408.png,train/lbl/anhui_116.3_32.8_04_10240_17408.png
+train,train/img/anhui_116_31_03_3584_7168.png,train/lbl/anhui_116_31_03_3584_7168.png
+train,train/img/anhui_116.3_32.8_04_13824_0.png,train/lbl/anhui_116.3_32.8_04_13824_0.png
+train,train/img/anhui_116.3_32.8_04_512_1024.png,train/lbl/anhui_116.3_32.8_04_512_1024.png
+train,train/img/anhui_116.3_32.8_04_3584_12288.png,train/lbl/anhui_116.3_32.8_04_3584_12288.png
+train,train/img/anhui_116.3_32.8_04_6144_1024.png,train/lbl/anhui_116.3_32.8_04_6144_1024.png
+train,train/img/anhui_116.3_32.8_04_512_2560.png,train/lbl/anhui_116.3_32.8_04_512_2560.png
+train,train/img/anhui_116_31_03_0_22016.png,train/lbl/anhui_116_31_03_0_22016.png
+train,train/img/anhui_116_31_03_6144_11776.png,train/lbl/anhui_116_31_03_6144_11776.png
+train,train/img/anhui_116_31_03_5120_3584.png,train/lbl/anhui_116_31_03_5120_3584.png
+train,train/img/anhui_116_31_03_1024_3072.png,train/lbl/anhui_116_31_03_1024_3072.png
+train,train/img/anhui_116_31_03_5632_512.png,train/lbl/anhui_116_31_03_5632_512.png
+train,train/img/anhui_116.3_32.8_04_8704_15360.png,train/lbl/anhui_116.3_32.8_04_8704_15360.png
+train,train/img/anhui_116.3_32.8_04_1024_15872.png,train/lbl/anhui_116.3_32.8_04_1024_15872.png
+train,train/img/anhui_116.3_32.8_04_0_19968.png,train/lbl/anhui_116.3_32.8_04_0_19968.png
+train,train/img/anhui_116_31_03_6144_512.png,train/lbl/anhui_116_31_03_6144_512.png
+train,train/img/anhui_116_31_03_4608_6144.png,train/lbl/anhui_116_31_03_4608_6144.png
+train,train/img/anhui_116.3_32.8_04_8192_0.png,train/lbl/anhui_116.3_32.8_04_8192_0.png
+train,train/img/anhui_116.3_32.8_04_512_11776.png,train/lbl/anhui_116.3_32.8_04_512_11776.png
+train,train/img/anhui_116.3_32.8_04_12800_3072.png,train/lbl/anhui_116.3_32.8_04_12800_3072.png
+train,train/img/anhui_116_31_03_12800_11776.png,train/lbl/anhui_116_31_03_12800_11776.png
+train,train/img/anhui_116.3_32.8_04_13312_19968.png,train/lbl/anhui_116.3_32.8_04_13312_19968.png
+train,train/img/anhui_116_31_03_13312_17408.png,train/lbl/anhui_116_31_03_13312_17408.png
+train,train/img/anhui_116_31_03_5120_17920.png,train/lbl/anhui_116_31_03_5120_17920.png
+train,train/img/anhui_116_31_03_1536_0.png,train/lbl/anhui_116_31_03_1536_0.png
+train,train/img/anhui_116.3_32.8_04_4608_11264.png,train/lbl/anhui_116.3_32.8_04_4608_11264.png
+train,train/img/anhui_116_31_03_11776_17408.png,train/lbl/anhui_116_31_03_11776_17408.png
+train,train/img/anhui_116.3_32.8_04_3584_17408.png,train/lbl/anhui_116.3_32.8_04_3584_17408.png
+train,train/img/anhui_116_31_03_3584_6656.png,train/lbl/anhui_116_31_03_3584_6656.png
+train,train/img/anhui_116_31_03_7680_6656.png,train/lbl/anhui_116_31_03_7680_6656.png
+train,train/img/anhui_116.3_32.8_04_7168_10752.png,train/lbl/anhui_116.3_32.8_04_7168_10752.png
+train,train/img/anhui_116_31_03_9728_8704.png,train/lbl/anhui_116_31_03_9728_8704.png
+train,train/img/anhui_116_31_03_13824_15872.png,train/lbl/anhui_116_31_03_13824_15872.png
+train,train/img/anhui_116.3_32.8_04_3072_14336.png,train/lbl/anhui_116.3_32.8_04_3072_14336.png
+train,train/img/anhui_116_31_03_3584_11776.png,train/lbl/anhui_116_31_03_3584_11776.png
+train,train/img/anhui_116.3_32.8_04_13312_11264.png,train/lbl/anhui_116.3_32.8_04_13312_11264.png
+train,train/img/anhui_116.3_32.8_04_12288_3584.png,train/lbl/anhui_116.3_32.8_04_12288_3584.png
+train,train/img/anhui_116_31_03_11776_3584.png,train/lbl/anhui_116_31_03_11776_3584.png
+train,train/img/anhui_116.3_32.8_04_5632_15360.png,train/lbl/anhui_116.3_32.8_04_5632_15360.png
+train,train/img/anhui_116_31_03_11264_3584.png,train/lbl/anhui_116_31_03_11264_3584.png
+train,train/img/anhui_116_31_03_5632_13312.png,train/lbl/anhui_116_31_03_5632_13312.png
+train,train/img/anhui_116.3_32.8_04_9728_16896.png,train/lbl/anhui_116.3_32.8_04_9728_16896.png
+train,train/img/anhui_116_31_03_3584_9728.png,train/lbl/anhui_116_31_03_3584_9728.png
+train,train/img/anhui_116_31_03_4096_10752.png,train/lbl/anhui_116_31_03_4096_10752.png
+train,train/img/anhui_116_31_03_512_15360.png,train/lbl/anhui_116_31_03_512_15360.png
+train,train/img/anhui_116.3_32.8_04_13312_13312.png,train/lbl/anhui_116.3_32.8_04_13312_13312.png
+train,train/img/anhui_116.3_32.8_04_10240_12800.png,train/lbl/anhui_116.3_32.8_04_10240_12800.png
+train,train/img/anhui_116_31_03_12800_20480.png,train/lbl/anhui_116_31_03_12800_20480.png
+train,train/img/anhui_116.3_32.8_04_8192_7680.png,train/lbl/anhui_116.3_32.8_04_8192_7680.png
+train,train/img/anhui_116_31_03_9728_14848.png,train/lbl/anhui_116_31_03_9728_14848.png
+train,train/img/anhui_116.3_32.8_04_10752_7168.png,train/lbl/anhui_116.3_32.8_04_10752_7168.png
+train,train/img/anhui_116_31_03_1536_3584.png,train/lbl/anhui_116_31_03_1536_3584.png
+train,train/img/anhui_116.3_32.8_04_9728_16384.png,train/lbl/anhui_116.3_32.8_04_9728_16384.png
+train,train/img/anhui_116_31_03_12800_22528.png,train/lbl/anhui_116_31_03_12800_22528.png
+train,train/img/anhui_116.3_32.8_04_1536_16896.png,train/lbl/anhui_116.3_32.8_04_1536_16896.png
+train,train/img/anhui_116.3_32.8_04_0_19456.png,train/lbl/anhui_116.3_32.8_04_0_19456.png
+train,train/img/anhui_116.3_32.8_04_4096_14848.png,train/lbl/anhui_116.3_32.8_04_4096_14848.png
+train,train/img/anhui_116_31_03_0_6656.png,train/lbl/anhui_116_31_03_0_6656.png
+train,train/img/anhui_116.3_32.8_04_512_19456.png,train/lbl/anhui_116.3_32.8_04_512_19456.png
+train,train/img/anhui_116_31_03_8192_2048.png,train/lbl/anhui_116_31_03_8192_2048.png
+train,train/img/anhui_116.3_32.8_04_12288_7168.png,train/lbl/anhui_116.3_32.8_04_12288_7168.png
+train,train/img/anhui_116_31_03_14336_17408.png,train/lbl/anhui_116_31_03_14336_17408.png
+train,train/img/anhui_116.3_32.8_04_0_23040.png,train/lbl/anhui_116.3_32.8_04_0_23040.png
+train,train/img/anhui_116_31_03_1024_22528.png,train/lbl/anhui_116_31_03_1024_22528.png
+train,train/img/anhui_116_31_03_5632_5632.png,train/lbl/anhui_116_31_03_5632_5632.png
+train,train/img/anhui_116_31_03_14336_1024.png,train/lbl/anhui_116_31_03_14336_1024.png
+train,train/img/anhui_116_31_03_7680_20480.png,train/lbl/anhui_116_31_03_7680_20480.png
+train,train/img/anhui_116.3_32.8_04_9728_15360.png,train/lbl/anhui_116.3_32.8_04_9728_15360.png
+train,train/img/anhui_116_31_03_9216_5632.png,train/lbl/anhui_116_31_03_9216_5632.png
+train,train/img/anhui_116_31_03_11264_15360.png,train/lbl/anhui_116_31_03_11264_15360.png
+train,train/img/anhui_116_31_03_2560_5120.png,train/lbl/anhui_116_31_03_2560_5120.png
+train,train/img/anhui_116.3_32.8_04_12800_4096.png,train/lbl/anhui_116.3_32.8_04_12800_4096.png
+train,train/img/anhui_116_31_03_3072_16896.png,train/lbl/anhui_116_31_03_3072_16896.png
+train,train/img/anhui_116_31_03_11264_23040.png,train/lbl/anhui_116_31_03_11264_23040.png
+train,train/img/anhui_116.3_32.8_04_8192_9216.png,train/lbl/anhui_116.3_32.8_04_8192_9216.png
+train,train/img/anhui_116_31_03_5120_22016.png,train/lbl/anhui_116_31_03_5120_22016.png
+train,train/img/anhui_116.3_32.8_04_7680_0.png,train/lbl/anhui_116.3_32.8_04_7680_0.png
+train,train/img/anhui_116_31_03_14336_9728.png,train/lbl/anhui_116_31_03_14336_9728.png
+train,train/img/anhui_116_31_03_12288_17408.png,train/lbl/anhui_116_31_03_12288_17408.png
+train,train/img/anhui_116.3_32.8_04_2048_18432.png,train/lbl/anhui_116.3_32.8_04_2048_18432.png
+train,train/img/anhui_116.3_32.8_04_0_2560.png,train/lbl/anhui_116.3_32.8_04_0_2560.png
+train,train/img/anhui_116_31_03_8704_5632.png,train/lbl/anhui_116_31_03_8704_5632.png
+train,train/img/anhui_116.3_32.8_04_7168_14848.png,train/lbl/anhui_116.3_32.8_04_7168_14848.png
+train,train/img/anhui_116_31_03_6144_9216.png,train/lbl/anhui_116_31_03_6144_9216.png
+train,train/img/anhui_116.3_32.8_04_3072_19456.png,train/lbl/anhui_116.3_32.8_04_3072_19456.png
+train,train/img/anhui_116_31_03_2560_4608.png,train/lbl/anhui_116_31_03_2560_4608.png
+train,train/img/anhui_116_31_03_7168_1024.png,train/lbl/anhui_116_31_03_7168_1024.png
+train,train/img/anhui_116.3_32.8_04_512_16384.png,train/lbl/anhui_116.3_32.8_04_512_16384.png
+train,train/img/anhui_116_31_03_13312_6144.png,train/lbl/anhui_116_31_03_13312_6144.png
+train,train/img/anhui_116.3_32.8_04_4608_16384.png,train/lbl/anhui_116.3_32.8_04_4608_16384.png
+train,train/img/anhui_116_31_03_12800_15360.png,train/lbl/anhui_116_31_03_12800_15360.png
+train,train/img/anhui_116_31_03_8704_3584.png,train/lbl/anhui_116_31_03_8704_3584.png
+train,train/img/anhui_116.3_32.8_04_11776_6656.png,train/lbl/anhui_116.3_32.8_04_11776_6656.png
+train,train/img/anhui_116_31_03_14848_3584.png,train/lbl/anhui_116_31_03_14848_3584.png
+train,train/img/anhui_116_31_03_5632_10240.png,train/lbl/anhui_116_31_03_5632_10240.png
+train,train/img/anhui_116.3_32.8_04_10752_2560.png,train/lbl/anhui_116.3_32.8_04_10752_2560.png
+train,train/img/anhui_116.3_32.8_04_4096_5632.png,train/lbl/anhui_116.3_32.8_04_4096_5632.png
+train,train/img/anhui_116_31_03_7168_3072.png,train/lbl/anhui_116_31_03_7168_3072.png
+train,train/img/anhui_116.3_32.8_04_7168_4096.png,train/lbl/anhui_116.3_32.8_04_7168_4096.png
+train,train/img/anhui_116.3_32.8_04_11776_15872.png,train/lbl/anhui_116.3_32.8_04_11776_15872.png
+train,train/img/anhui_116_31_03_4096_8192.png,train/lbl/anhui_116_31_03_4096_8192.png
+train,train/img/anhui_116_31_03_5120_8704.png,train/lbl/anhui_116_31_03_5120_8704.png
+train,train/img/anhui_116_31_03_5632_13824.png,train/lbl/anhui_116_31_03_5632_13824.png
+train,train/img/anhui_116_31_03_8192_18944.png,train/lbl/anhui_116_31_03_8192_18944.png
+train,train/img/anhui_116_31_03_14848_13824.png,train/lbl/anhui_116_31_03_14848_13824.png
+train,train/img/anhui_116_31_03_5632_11776.png,train/lbl/anhui_116_31_03_5632_11776.png
+val,train/img/anhui_116_31_03_10752_14848.png,train/lbl/anhui_116_31_03_10752_14848.png
+val,train/img/anhui_116_31_03_10240_4608.png,train/lbl/anhui_116_31_03_10240_4608.png
+val,train/img/anhui_116.3_32.8_04_11776_11264.png,train/lbl/anhui_116.3_32.8_04_11776_11264.png
+val,train/img/anhui_116.3_32.8_04_7680_1536.png,train/lbl/anhui_116.3_32.8_04_7680_1536.png
+val,train/img/anhui_116.3_32.8_04_13824_4096.png,train/lbl/anhui_116.3_32.8_04_13824_4096.png
+val,train/img/anhui_116_31_03_11776_20480.png,train/lbl/anhui_116_31_03_11776_20480.png
+val,train/img/anhui_116.3_32.8_04_13312_14848.png,train/lbl/anhui_116.3_32.8_04_13312_14848.png
+val,train/img/anhui_116_31_03_14848_2048.png,train/lbl/anhui_116_31_03_14848_2048.png
+val,train/img/anhui_116_31_03_2560_12288.png,train/lbl/anhui_116_31_03_2560_12288.png
+val,train/img/anhui_116.3_32.8_04_7680_15360.png,train/lbl/anhui_116.3_32.8_04_7680_15360.png
+val,train/img/anhui_116_31_03_3072_5120.png,train/lbl/anhui_116_31_03_3072_5120.png
+val,train/img/anhui_116_31_03_1536_5632.png,train/lbl/anhui_116_31_03_1536_5632.png
+val,train/img/anhui_116_31_03_12800_4608.png,train/lbl/anhui_116_31_03_12800_4608.png
+val,train/img/anhui_116_31_03_11264_6656.png,train/lbl/anhui_116_31_03_11264_6656.png
+val,train/img/anhui_116.3_32.8_04_512_12288.png,train/lbl/anhui_116.3_32.8_04_512_12288.png
+val,train/img/anhui_116.3_32.8_04_5120_19456.png,train/lbl/anhui_116.3_32.8_04_5120_19456.png
+val,train/img/anhui_116.3_32.8_04_9216_13312.png,train/lbl/anhui_116.3_32.8_04_9216_13312.png
+val,train/img/anhui_116_31_03_10240_6144.png,train/lbl/anhui_116_31_03_10240_6144.png
+val,train/img/anhui_116.3_32.8_04_2048_20992.png,train/lbl/anhui_116.3_32.8_04_2048_20992.png
+val,train/img/anhui_116.3_32.8_04_10752_11776.png,train/lbl/anhui_116.3_32.8_04_10752_11776.png
+val,train/img/anhui_116.3_32.8_04_0_8192.png,train/lbl/anhui_116.3_32.8_04_0_8192.png
+val,train/img/anhui_116.3_32.8_04_13312_3072.png,train/lbl/anhui_116.3_32.8_04_13312_3072.png
+val,train/img/anhui_116.3_32.8_04_1536_15872.png,train/lbl/anhui_116.3_32.8_04_1536_15872.png
+val,train/img/anhui_116_31_03_11264_10240.png,train/lbl/anhui_116_31_03_11264_10240.png
+val,train/img/anhui_116.3_32.8_04_10240_3072.png,train/lbl/anhui_116.3_32.8_04_10240_3072.png
+val,train/img/anhui_116.3_32.8_04_10240_512.png,train/lbl/anhui_116.3_32.8_04_10240_512.png
+val,train/img/anhui_116.3_32.8_04_10240_20992.png,train/lbl/anhui_116.3_32.8_04_10240_20992.png
+val,train/img/anhui_116_31_03_4096_6656.png,train/lbl/anhui_116_31_03_4096_6656.png
+val,train/img/anhui_116_31_03_5120_4096.png,train/lbl/anhui_116_31_03_5120_4096.png
+val,train/img/anhui_116.3_32.8_04_6144_6144.png,train/lbl/anhui_116.3_32.8_04_6144_6144.png
+val,train/img/anhui_116_31_03_11264_6144.png,train/lbl/anhui_116_31_03_11264_6144.png
+val,train/img/anhui_116.3_32.8_04_8704_8192.png,train/lbl/anhui_116.3_32.8_04_8704_8192.png
+val,train/img/anhui_116_31_03_14848_0.png,train/lbl/anhui_116_31_03_14848_0.png
+val,train/img/anhui_116_31_03_12800_18432.png,train/lbl/anhui_116_31_03_12800_18432.png
+val,train/img/anhui_116.3_32.8_04_11264_17920.png,train/lbl/anhui_116.3_32.8_04_11264_17920.png
+val,train/img/anhui_116.3_32.8_04_6144_1536.png,train/lbl/anhui_116.3_32.8_04_6144_1536.png
+val,train/img/anhui_116.3_32.8_04_1536_18432.png,train/lbl/anhui_116.3_32.8_04_1536_18432.png
+val,train/img/anhui_116_31_03_11264_8192.png,train/lbl/anhui_116_31_03_11264_8192.png
+val,train/img/anhui_116_31_03_9728_7680.png,train/lbl/anhui_116_31_03_9728_7680.png
+val,train/img/anhui_116_31_03_3584_3584.png,train/lbl/anhui_116_31_03_3584_3584.png
+val,train/img/anhui_116.3_32.8_04_1024_19456.png,train/lbl/anhui_116.3_32.8_04_1024_19456.png
+val,train/img/anhui_116_31_03_5120_8192.png,train/lbl/anhui_116_31_03_5120_8192.png
+val,train/img/anhui_116.3_32.8_04_8704_11776.png,train/lbl/anhui_116.3_32.8_04_8704_11776.png
+val,train/img/anhui_116_31_03_14848_1536.png,train/lbl/anhui_116_31_03_14848_1536.png
+val,train/img/anhui_116.3_32.8_04_4608_8192.png,train/lbl/anhui_116.3_32.8_04_4608_8192.png
+val,train/img/anhui_116_31_03_2560_5632.png,train/lbl/anhui_116_31_03_2560_5632.png
+val,train/img/anhui_116_31_03_4608_11264.png,train/lbl/anhui_116_31_03_4608_11264.png
+val,train/img/anhui_116_31_03_13824_14336.png,train/lbl/anhui_116_31_03_13824_14336.png
+val,train/img/anhui_116.3_32.8_04_10752_0.png,train/lbl/anhui_116.3_32.8_04_10752_0.png
+val,train/img/anhui_116_31_03_12288_512.png,train/lbl/anhui_116_31_03_12288_512.png
+val,train/img/anhui_116_31_03_13312_17920.png,train/lbl/anhui_116_31_03_13312_17920.png
+val,train/img/anhui_116.3_32.8_04_1024_21504.png,train/lbl/anhui_116.3_32.8_04_1024_21504.png
+val,train/img/anhui_116_31_03_0_1024.png,train/lbl/anhui_116_31_03_0_1024.png
+val,train/img/anhui_116_31_03_5632_20992.png,train/lbl/anhui_116_31_03_5632_20992.png
+val,train/img/anhui_116_31_03_512_6656.png,train/lbl/anhui_116_31_03_512_6656.png
+val,train/img/anhui_116.3_32.8_04_9728_6656.png,train/lbl/anhui_116.3_32.8_04_9728_6656.png
+val,train/img/anhui_116.3_32.8_04_4608_18432.png,train/lbl/anhui_116.3_32.8_04_4608_18432.png
+val,train/img/anhui_116_31_03_13824_512.png,train/lbl/anhui_116_31_03_13824_512.png
+val,train/img/anhui_116.3_32.8_04_3072_21504.png,train/lbl/anhui_116.3_32.8_04_3072_21504.png
+val,train/img/anhui_116.3_32.8_04_7680_9216.png,train/lbl/anhui_116.3_32.8_04_7680_9216.png
+val,train/img/anhui_116.3_32.8_04_13312_22016.png,train/lbl/anhui_116.3_32.8_04_13312_22016.png
+val,train/img/anhui_116.3_32.8_04_13312_0.png,train/lbl/anhui_116.3_32.8_04_13312_0.png
+val,train/img/anhui_116_31_03_1536_15872.png,train/lbl/anhui_116_31_03_1536_15872.png
+val,train/img/anhui_116_31_03_3072_9216.png,train/lbl/anhui_116_31_03_3072_9216.png
+val,train/img/anhui_116.3_32.8_04_7168_2560.png,train/lbl/anhui_116.3_32.8_04_7168_2560.png
+val,train/img/anhui_116_31_03_2048_17920.png,train/lbl/anhui_116_31_03_2048_17920.png
+val,train/img/anhui_116_31_03_5632_15872.png,train/lbl/anhui_116_31_03_5632_15872.png
+val,train/img/anhui_116.3_32.8_04_2560_21504.png,train/lbl/anhui_116.3_32.8_04_2560_21504.png
+val,train/img/anhui_116.3_32.8_04_4608_19456.png,train/lbl/anhui_116.3_32.8_04_4608_19456.png
+val,train/img/anhui_116_31_03_2560_10240.png,train/lbl/anhui_116_31_03_2560_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_0_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_0_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_10240_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_10240_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_10240_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_10240_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_10240_8192.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_10240_8192.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_1024_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_1024_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_10752_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_10752_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11264_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11264_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11264_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11264_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11264_6656.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11264_6656.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11264_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11264_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11264_8192.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11264_8192.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_11776_4608.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_11776_4608.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12288_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12288_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12288_22016.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12288_22016.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12288_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12288_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12288_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12288_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12800_16384.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12800_16384.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_12800_4608.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_12800_4608.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_17408.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_17408.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_20480.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_20480.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_21504.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_21504.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13312_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13312_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_13824_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_13824_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_1536_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_1536_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_1536_20992.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_1536_20992.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_2560_18944.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_2560_18944.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_2560_20992.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_2560_20992.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3072_13312.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3072_13312.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3072_18432.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3072_18432.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3072_22528.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3072_22528.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3584_0.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3584_0.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3584_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3584_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_3584_19456.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_3584_19456.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_4096_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_4096_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_4608_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_4608_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_4608_15872.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_4608_15872.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5120_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5120_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5120_11776.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5120_11776.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5120_15872.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5120_15872.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5120_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5120_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5120_8192.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5120_8192.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_512_13824.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_512_13824.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_0.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_0.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_13824.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_13824.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_5632_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_5632_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6144_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6144_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6144_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6144_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6144_15360.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6144_15360.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6144_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6144_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_15360.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_15360.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_5632.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_5632.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_6656_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_6656_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_7168_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_7168_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_7168_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_7168_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_7680_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_7680_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_7680_13824.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_7680_13824.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_7680_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_7680_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_8192_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_8192_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_8704_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_8704_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_8704_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_8704_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9216_19456.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9216_19456.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9216_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9216_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9216_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9216_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9728_0.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9728_0.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9728_17920.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9728_17920.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9728_22528.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9728_22528.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9728_5632.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9728_5632.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116.3_32.8_04_9728_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116.3_32.8_04_9728_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_0_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_0_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_0_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_0_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_0_17920.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_0_17920.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_0_20992.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_0_20992.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_0_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_0_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10240_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10240_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10240_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10240_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10240_19968.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10240_19968.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10240_2048.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10240_2048.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10240_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10240_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_1024_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_1024_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_1024_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_1024_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_1024_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_1024_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10752_17920.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10752_17920.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10752_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10752_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10752_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10752_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_10752_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_10752_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_12800.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_12800.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_13312.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_13312.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11264_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11264_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11776_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11776_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11776_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11776_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_11776_6144.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_11776_6144.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12288_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12288_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12288_22016.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12288_22016.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12288_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12288_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12288_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12288_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_2048.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_2048.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_22016.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_22016.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_6656.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_6656.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_12800_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_12800_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13312_4608.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13312_4608.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13312_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13312_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13312_8192.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13312_8192.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13824_18944.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13824_18944.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13824_2048.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13824_2048.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13824_20992.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13824_20992.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_13824_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_13824_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14336_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14336_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14336_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14336_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14336_16384.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14336_16384.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14336_6144.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14336_6144.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14848_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14848_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14848_18944.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14848_18944.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14848_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14848_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_14848_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_14848_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_1536_16384.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_1536_16384.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2048_14848.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2048_14848.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2048_15872.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2048_15872.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2048_23040.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2048_23040.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2560_13312.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2560_13312.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2560_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2560_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2560_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2560_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_2560_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_2560_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3072_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3072_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3072_19456.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3072_19456.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3072_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3072_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3584_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3584_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3584_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3584_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_3584_15360.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_3584_15360.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4096_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4096_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4096_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4096_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4096_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4096_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_16384.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_16384.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_18432.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_18432.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_4608_8704.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_4608_8704.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5120_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5120_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5120_14848.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5120_14848.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5120_21504.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5120_21504.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5120_9728.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5120_9728.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_512_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_512_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_512_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_512_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_512_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_512_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_512_8192.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_512_8192.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5632_0.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5632_0.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5632_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5632_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5632_19968.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5632_19968.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_5632_7680.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_5632_7680.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_13312.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_13312.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_19968.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_19968.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_6144.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_6144.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6144_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6144_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6656_1024.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6656_1024.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6656_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6656_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6656_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6656_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6656_3072.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6656_3072.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_6656_6656.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_6656_6656.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_7168_17920.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_7168_17920.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_7680_12288.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_7680_12288.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_7680_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_7680_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_7680_3072.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_7680_3072.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_7680_5120.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_7680_5120.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8192_13312.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8192_13312.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8192_14336.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8192_14336.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8192_16384.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8192_16384.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8192_6144.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8192_6144.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8192_9216.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8192_9216.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8704_14848.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8704_14848.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8704_17920.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8704_17920.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8704_19456.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8704_19456.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_8704_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_8704_7168.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9216_10240.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9216_10240.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9216_10752.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9216_10752.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9216_11264.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9216_11264.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9216_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9216_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9216_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9216_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_1536.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_1536.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_16896.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_16896.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_2560.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_2560.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_3584.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_3584.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_4096.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_4096.png
+test,test/Yangtze River Middle and Lower Reaches Plain/img/anhui_116_31_03_9728_7168.png,test/Yangtze River Middle and Lower Reaches Plain/lbl/anhui_116_31_03_9728_7168.png

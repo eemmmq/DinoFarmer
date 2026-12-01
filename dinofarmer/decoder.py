@@ -257,20 +257,51 @@ class UpsampleModule(nn.Module):
         return x
 
 
-class ViTMergeDecoder(nn.Module):
+class UpsampleOnlyDecoder(nn.Module):
     def __init__(self, in_ch: int, out_ch: int) -> None:
         super().__init__()
-        # Keep the original frozen projection for M6 checkpoint compatibility.
+        self.base_proj = ConvBNAct(in_ch, in_ch)
+        self.up_refine_64 = ConvBNAct(in_ch, in_ch)
+        self.up_refine_128 = ConvBNAct(in_ch, in_ch)
+        self.up_refine_256 = nn.Sequential(
+            ConvBNAct(in_ch, out_ch, kernel_size=1, padding=0),
+            ConvBNAct(out_ch, out_ch),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        x = self.base_proj(x)
+        for refine in (self.up_refine_64, self.up_refine_128, self.up_refine_256):
+            x = refine(F.interpolate(x, scale_factor=2, mode="bilinear", align_corners=False))
+        return x
+
+
+class ViTMergeDecoder(nn.Module):
+    def __init__(
+        self, in_ch: int, out_ch: int, *, upsample_mode: str = "dysample",
+        mode: str = "ws_cascade", freeze_unused: bool = True,
+    ) -> None:
+        super().__init__()
+        self.mode = mode
         self.vit_to_s8 = nn.Sequential(
-            UpsampleModule(in_ch, mode="dySample"),
+            UpsampleModule(in_ch, mode="dySample" if upsample_mode == "dysample" else "bilinear"),
             ConvBNAct(in_ch, out_ch, kernel_size=1, padding=0),
             ConvBNAct(out_ch, out_ch, kernel_size=3, padding=1),
-        ).requires_grad_(False)
-        self.ws_cascade = UM2WSCascadeDecoder(in_ch, out_ch, upsample_mode="dysample")
+        ).requires_grad_(not freeze_unused)
+        if mode in {"ws_cascade", "ws_cascade_last"}:
+            self.ws_cascade = UM2WSCascadeDecoder(
+                in_ch, out_ch, upsample_mode=upsample_mode, base_from_last=mode == "ws_cascade_last"
+            )
+        elif mode in {"up_only", "up_only_last"}:
+            self.up_only = UpsampleOnlyDecoder(in_ch, out_ch)
+        else:
+            raise ValueError(f"unsupported decoder mode: {mode}")
         self.final_refine = nn.Sequential(
             ConvBNAct(out_ch, out_ch, kernel_size=3, padding=1),
             ConvBNAct(out_ch, out_ch, kernel_size=3, padding=1),
         )
 
     def forward(self, fused: torch.Tensor, layer_maps: list[torch.Tensor]) -> torch.Tensor:
+        if self.mode in {"up_only", "up_only_last"}:
+            base = layer_maps[-1] if self.mode == "up_only_last" else fused
+            return self.final_refine(self.up_only(base))
         return self.final_refine(self.ws_cascade(fused, layer_maps))

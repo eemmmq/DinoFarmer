@@ -1,0 +1,1322 @@
+split,image,mask
+train,train/img/ningxia_106_36.2_09_10752_16896.png,train/lbl/ningxia_106_36.2_09_10752_16896.png
+train,train/img/ningxia_106_36.2_09_10240_19456.png,train/lbl/ningxia_106_36.2_09_10240_19456.png
+train,train/img/ningxia_106_36.2_09_1024_6144.png,train/lbl/ningxia_106_36.2_09_1024_6144.png
+train,train/img/ningxia_106_36.3_09_10240_7680.png,train/lbl/ningxia_106_36.3_09_10240_7680.png
+train,train/img/ningxia_106_36_09_4608_7680.png,train/lbl/ningxia_106_36_09_4608_7680.png
+train,train/img/ningxia_106_36.2_09_1536_22528.png,train/lbl/ningxia_106_36.2_09_1536_22528.png
+train,train/img/ningxia_106_36.2_09_13824_7680.png,train/lbl/ningxia_106_36.2_09_13824_7680.png
+train,train/img/ningxia_106_36.3_09_14336_2560.png,train/lbl/ningxia_106_36.3_09_14336_2560.png
+train,train/img/ningxia_106_36.3_09_11264_19456.png,train/lbl/ningxia_106_36.3_09_11264_19456.png
+train,train/img/ningxia_106_36.3_09_5632_1536.png,train/lbl/ningxia_106_36.3_09_5632_1536.png
+train,train/img/ningxia_106_36_09_11264_17920.png,train/lbl/ningxia_106_36_09_11264_17920.png
+train,train/img/ningxia_106_36_09_2048_18432.png,train/lbl/ningxia_106_36_09_2048_18432.png
+train,train/img/ningxia_106_36.2_09_14848_19968.png,train/lbl/ningxia_106_36.2_09_14848_19968.png
+train,train/img/ningxia_106_36.3_09_0_5120.png,train/lbl/ningxia_106_36.3_09_0_5120.png
+train,train/img/ningxia_106_36_09_11264_17408.png,train/lbl/ningxia_106_36_09_11264_17408.png
+train,train/img/ningxia_106_36.2_09_10752_2048.png,train/lbl/ningxia_106_36.2_09_10752_2048.png
+train,train/img/ningxia_106_36_09_7680_13824.png,train/lbl/ningxia_106_36_09_7680_13824.png
+train,train/img/ningxia_106_36.3_09_0_5632.png,train/lbl/ningxia_106_36.3_09_0_5632.png
+train,train/img/ningxia_106_36_09_10240_20992.png,train/lbl/ningxia_106_36_09_10240_20992.png
+train,train/img/ningxia_106_36_09_2048_13312.png,train/lbl/ningxia_106_36_09_2048_13312.png
+train,train/img/ningxia_106_36.2_09_3584_20992.png,train/lbl/ningxia_106_36.2_09_3584_20992.png
+train,train/img/ningxia_106_36.3_09_10752_9728.png,train/lbl/ningxia_106_36.3_09_10752_9728.png
+train,train/img/ningxia_106_36.2_09_7680_12800.png,train/lbl/ningxia_106_36.2_09_7680_12800.png
+train,train/img/ningxia_106_36_09_9728_11776.png,train/lbl/ningxia_106_36_09_9728_11776.png
+train,train/img/ningxia_106_36.2_09_3072_7168.png,train/lbl/ningxia_106_36.2_09_3072_7168.png
+train,train/img/ningxia_106_36.2_09_12800_18432.png,train/lbl/ningxia_106_36.2_09_12800_18432.png
+train,train/img/ningxia_106_36.3_09_512_512.png,train/lbl/ningxia_106_36.3_09_512_512.png
+train,train/img/ningxia_106_36.3_09_6656_6656.png,train/lbl/ningxia_106_36.3_09_6656_6656.png
+train,train/img/ningxia_106_36.3_09_13312_8192.png,train/lbl/ningxia_106_36.3_09_13312_8192.png
+train,train/img/ningxia_106_36_09_7680_14848.png,train/lbl/ningxia_106_36_09_7680_14848.png
+train,train/img/ningxia_106_36.2_09_9216_6656.png,train/lbl/ningxia_106_36.2_09_9216_6656.png
+train,train/img/ningxia_106_36.2_09_4608_11264.png,train/lbl/ningxia_106_36.2_09_4608_11264.png
+train,train/img/ningxia_106_36.2_09_12288_5632.png,train/lbl/ningxia_106_36.2_09_12288_5632.png
+train,train/img/ningxia_106_36.2_09_4096_18944.png,train/lbl/ningxia_106_36.2_09_4096_18944.png
+train,train/img/ningxia_106_36_09_5632_7168.png,train/lbl/ningxia_106_36_09_5632_7168.png
+train,train/img/ningxia_106_36.2_09_3072_2560.png,train/lbl/ningxia_106_36.2_09_3072_2560.png
+train,train/img/ningxia_106_36.3_09_1536_6656.png,train/lbl/ningxia_106_36.3_09_1536_6656.png
+train,train/img/ningxia_106_36.2_09_3584_19968.png,train/lbl/ningxia_106_36.2_09_3584_19968.png
+train,train/img/ningxia_106_36.2_09_6656_3584.png,train/lbl/ningxia_106_36.2_09_6656_3584.png
+train,train/img/ningxia_106_36.2_09_12288_20992.png,train/lbl/ningxia_106_36.2_09_12288_20992.png
+train,train/img/ningxia_106_36.2_09_512_18432.png,train/lbl/ningxia_106_36.2_09_512_18432.png
+train,train/img/ningxia_106_36.2_09_512_19456.png,train/lbl/ningxia_106_36.2_09_512_19456.png
+train,train/img/ningxia_106_36_09_6144_12288.png,train/lbl/ningxia_106_36_09_6144_12288.png
+train,train/img/ningxia_106_36.2_09_12288_16896.png,train/lbl/ningxia_106_36.2_09_12288_16896.png
+train,train/img/ningxia_106_36.3_09_12288_19968.png,train/lbl/ningxia_106_36.3_09_12288_19968.png
+train,train/img/ningxia_106_36.3_09_13824_20992.png,train/lbl/ningxia_106_36.3_09_13824_20992.png
+train,train/img/ningxia_106_36.2_09_10240_6144.png,train/lbl/ningxia_106_36.2_09_10240_6144.png
+train,train/img/ningxia_106_36.2_09_3584_19456.png,train/lbl/ningxia_106_36.2_09_3584_19456.png
+train,train/img/ningxia_106_36.3_09_512_7680.png,train/lbl/ningxia_106_36.3_09_512_7680.png
+train,train/img/ningxia_106_36.2_09_6144_8192.png,train/lbl/ningxia_106_36.2_09_6144_8192.png
+train,train/img/ningxia_106_36.2_09_1536_4096.png,train/lbl/ningxia_106_36.2_09_1536_4096.png
+train,train/img/ningxia_106_36.3_09_10752_3584.png,train/lbl/ningxia_106_36.3_09_10752_3584.png
+train,train/img/ningxia_106_36_09_5120_7680.png,train/lbl/ningxia_106_36_09_5120_7680.png
+train,train/img/ningxia_106_36.3_09_1536_2560.png,train/lbl/ningxia_106_36.3_09_1536_2560.png
+train,train/img/ningxia_106_36.2_09_2560_21504.png,train/lbl/ningxia_106_36.2_09_2560_21504.png
+train,train/img/ningxia_106_36.2_09_2048_8192.png,train/lbl/ningxia_106_36.2_09_2048_8192.png
+train,train/img/ningxia_106_36.2_09_11776_21504.png,train/lbl/ningxia_106_36.2_09_11776_21504.png
+train,train/img/ningxia_106_36.3_09_13824_5632.png,train/lbl/ningxia_106_36.3_09_13824_5632.png
+train,train/img/ningxia_106_36.2_09_9728_5632.png,train/lbl/ningxia_106_36.2_09_9728_5632.png
+train,train/img/ningxia_106_36.3_09_10240_18432.png,train/lbl/ningxia_106_36.3_09_10240_18432.png
+train,train/img/ningxia_106_36.2_09_2560_2560.png,train/lbl/ningxia_106_36.2_09_2560_2560.png
+train,train/img/ningxia_106_36.2_09_2560_22528.png,train/lbl/ningxia_106_36.2_09_2560_22528.png
+train,train/img/ningxia_106_36.3_09_11264_3584.png,train/lbl/ningxia_106_36.3_09_11264_3584.png
+train,train/img/ningxia_106_36_09_11264_11264.png,train/lbl/ningxia_106_36_09_11264_11264.png
+train,train/img/ningxia_106_36.3_09_12288_10240.png,train/lbl/ningxia_106_36.3_09_12288_10240.png
+train,train/img/ningxia_106_36.2_09_5632_12800.png,train/lbl/ningxia_106_36.2_09_5632_12800.png
+train,train/img/ningxia_106_36.2_09_5632_11264.png,train/lbl/ningxia_106_36.2_09_5632_11264.png
+train,train/img/ningxia_106_36.3_09_5632_6144.png,train/lbl/ningxia_106_36.3_09_5632_6144.png
+train,train/img/ningxia_106_36.2_09_9216_15872.png,train/lbl/ningxia_106_36.2_09_9216_15872.png
+train,train/img/ningxia_106_36_09_9728_2048.png,train/lbl/ningxia_106_36_09_9728_2048.png
+train,train/img/ningxia_106_36.2_09_7680_13312.png,train/lbl/ningxia_106_36.2_09_7680_13312.png
+train,train/img/ningxia_106_36.2_09_0_9216.png,train/lbl/ningxia_106_36.2_09_0_9216.png
+train,train/img/ningxia_106_36_09_1024_21504.png,train/lbl/ningxia_106_36_09_1024_21504.png
+train,train/img/ningxia_106_36.2_09_4608_5120.png,train/lbl/ningxia_106_36.2_09_4608_5120.png
+train,train/img/ningxia_106_36_09_7168_13312.png,train/lbl/ningxia_106_36_09_7168_13312.png
+train,train/img/ningxia_106_36.2_09_10752_5632.png,train/lbl/ningxia_106_36.2_09_10752_5632.png
+train,train/img/ningxia_106_36.3_09_11264_18432.png,train/lbl/ningxia_106_36.3_09_11264_18432.png
+train,train/img/ningxia_106_36.2_09_1536_19456.png,train/lbl/ningxia_106_36.2_09_1536_19456.png
+train,train/img/ningxia_106_36.2_09_7680_17408.png,train/lbl/ningxia_106_36.2_09_7680_17408.png
+train,train/img/ningxia_106_36.2_09_8704_2048.png,train/lbl/ningxia_106_36.2_09_8704_2048.png
+train,train/img/ningxia_106_36_09_2048_17920.png,train/lbl/ningxia_106_36_09_2048_17920.png
+train,train/img/ningxia_106_36.2_09_3072_13824.png,train/lbl/ningxia_106_36.2_09_3072_13824.png
+train,train/img/ningxia_106_36.3_09_2048_1024.png,train/lbl/ningxia_106_36.3_09_2048_1024.png
+train,train/img/ningxia_106_36.3_09_10240_1536.png,train/lbl/ningxia_106_36.3_09_10240_1536.png
+train,train/img/ningxia_106_36.2_09_512_22016.png,train/lbl/ningxia_106_36.2_09_512_22016.png
+train,train/img/ningxia_106_36.3_09_5632_3072.png,train/lbl/ningxia_106_36.3_09_5632_3072.png
+train,train/img/ningxia_106_36.3_09_2560_2560.png,train/lbl/ningxia_106_36.3_09_2560_2560.png
+train,train/img/ningxia_106_36.3_09_7680_1024.png,train/lbl/ningxia_106_36.3_09_7680_1024.png
+train,train/img/ningxia_106_36.3_09_11264_3072.png,train/lbl/ningxia_106_36.3_09_11264_3072.png
+train,train/img/ningxia_106_36_09_5120_10752.png,train/lbl/ningxia_106_36_09_5120_10752.png
+train,train/img/ningxia_106_36.3_09_14848_21504.png,train/lbl/ningxia_106_36.3_09_14848_21504.png
+train,train/img/ningxia_106_36.3_09_0_1024.png,train/lbl/ningxia_106_36.3_09_0_1024.png
+train,train/img/ningxia_106_36.3_09_9728_512.png,train/lbl/ningxia_106_36.3_09_9728_512.png
+train,train/img/ningxia_106_36.3_09_7168_8704.png,train/lbl/ningxia_106_36.3_09_7168_8704.png
+train,train/img/ningxia_106_36.2_09_4096_17920.png,train/lbl/ningxia_106_36.2_09_4096_17920.png
+train,train/img/ningxia_106_36.2_09_2560_20480.png,train/lbl/ningxia_106_36.2_09_2560_20480.png
+train,train/img/ningxia_106_36.3_09_8192_4608.png,train/lbl/ningxia_106_36.3_09_8192_4608.png
+train,train/img/ningxia_106_36.2_09_8192_12800.png,train/lbl/ningxia_106_36.2_09_8192_12800.png
+train,train/img/ningxia_106_36.2_09_11776_16896.png,train/lbl/ningxia_106_36.2_09_11776_16896.png
+train,train/img/ningxia_106_36.2_09_4608_2560.png,train/lbl/ningxia_106_36.2_09_4608_2560.png
+train,train/img/ningxia_106_36.3_09_6656_8704.png,train/lbl/ningxia_106_36.3_09_6656_8704.png
+train,train/img/ningxia_106_36_09_2048_5632.png,train/lbl/ningxia_106_36_09_2048_5632.png
+train,train/img/ningxia_106_36.2_09_512_2048.png,train/lbl/ningxia_106_36.2_09_512_2048.png
+train,train/img/ningxia_106_36.3_09_11776_15872.png,train/lbl/ningxia_106_36.3_09_11776_15872.png
+train,train/img/ningxia_106_36.3_09_5632_6656.png,train/lbl/ningxia_106_36.3_09_5632_6656.png
+train,train/img/ningxia_106_36_09_8704_2048.png,train/lbl/ningxia_106_36_09_8704_2048.png
+train,train/img/ningxia_106_36_09_3072_8704.png,train/lbl/ningxia_106_36_09_3072_8704.png
+train,train/img/ningxia_106_36.3_09_6144_6656.png,train/lbl/ningxia_106_36.3_09_6144_6656.png
+train,train/img/ningxia_106_36.3_09_2560_5120.png,train/lbl/ningxia_106_36.3_09_2560_5120.png
+train,train/img/ningxia_106_36.2_09_11264_6656.png,train/lbl/ningxia_106_36.2_09_11264_6656.png
+train,train/img/ningxia_106_36_09_3584_22528.png,train/lbl/ningxia_106_36_09_3584_22528.png
+train,train/img/ningxia_106_36.2_09_13312_8704.png,train/lbl/ningxia_106_36.2_09_13312_8704.png
+train,train/img/ningxia_106_36.3_09_12800_8704.png,train/lbl/ningxia_106_36.3_09_12800_8704.png
+train,train/img/ningxia_106_36.3_09_12288_21504.png,train/lbl/ningxia_106_36.3_09_12288_21504.png
+train,train/img/ningxia_106_36.3_09_8192_9728.png,train/lbl/ningxia_106_36.3_09_8192_9728.png
+train,train/img/ningxia_106_36_09_0_10752.png,train/lbl/ningxia_106_36_09_0_10752.png
+train,train/img/ningxia_106_36.2_09_13824_10240.png,train/lbl/ningxia_106_36.2_09_13824_10240.png
+train,train/img/ningxia_106_36_09_11264_10240.png,train/lbl/ningxia_106_36_09_11264_10240.png
+train,train/img/ningxia_106_36_09_4096_10240.png,train/lbl/ningxia_106_36_09_4096_10240.png
+train,train/img/ningxia_106_36.2_09_5632_5632.png,train/lbl/ningxia_106_36.2_09_5632_5632.png
+train,train/img/ningxia_106_36.2_09_13312_9216.png,train/lbl/ningxia_106_36.2_09_13312_9216.png
+train,train/img/ningxia_106_36.2_09_1536_10240.png,train/lbl/ningxia_106_36.2_09_1536_10240.png
+train,train/img/ningxia_106_36_09_1536_9216.png,train/lbl/ningxia_106_36_09_1536_9216.png
+train,train/img/ningxia_106_36_09_11264_7680.png,train/lbl/ningxia_106_36_09_11264_7680.png
+train,train/img/ningxia_106_36.3_09_12288_6144.png,train/lbl/ningxia_106_36.3_09_12288_6144.png
+train,train/img/ningxia_106_36.2_09_1536_10752.png,train/lbl/ningxia_106_36.2_09_1536_10752.png
+train,train/img/ningxia_106_36.2_09_7680_17920.png,train/lbl/ningxia_106_36.2_09_7680_17920.png
+train,train/img/ningxia_106_36.3_09_11264_4608.png,train/lbl/ningxia_106_36.3_09_11264_4608.png
+train,train/img/ningxia_106_36.2_09_4096_8704.png,train/lbl/ningxia_106_36.2_09_4096_8704.png
+train,train/img/ningxia_106_36.2_09_1024_5632.png,train/lbl/ningxia_106_36.2_09_1024_5632.png
+train,train/img/ningxia_106_36.3_09_1536_7680.png,train/lbl/ningxia_106_36.3_09_1536_7680.png
+train,train/img/ningxia_106_36.2_09_7168_8704.png,train/lbl/ningxia_106_36.2_09_7168_8704.png
+train,train/img/ningxia_106_36.2_09_4608_12288.png,train/lbl/ningxia_106_36.2_09_4608_12288.png
+train,train/img/ningxia_106_36.3_09_14848_4608.png,train/lbl/ningxia_106_36.3_09_14848_4608.png
+train,train/img/ningxia_106_36.3_09_2048_5120.png,train/lbl/ningxia_106_36.3_09_2048_5120.png
+train,train/img/ningxia_106_36_09_4608_6656.png,train/lbl/ningxia_106_36_09_4608_6656.png
+train,train/img/ningxia_106_36.2_09_14848_11776.png,train/lbl/ningxia_106_36.2_09_14848_11776.png
+train,train/img/ningxia_106_36.2_09_7680_4096.png,train/lbl/ningxia_106_36.2_09_7680_4096.png
+train,train/img/ningxia_106_36.2_09_14336_4608.png,train/lbl/ningxia_106_36.2_09_14336_4608.png
+train,train/img/ningxia_106_36.3_09_7680_7168.png,train/lbl/ningxia_106_36.3_09_7680_7168.png
+train,train/img/ningxia_106_36_09_10752_2048.png,train/lbl/ningxia_106_36_09_10752_2048.png
+train,train/img/ningxia_106_36.2_09_6656_11264.png,train/lbl/ningxia_106_36.2_09_6656_11264.png
+train,train/img/ningxia_106_36.3_09_10240_14848.png,train/lbl/ningxia_106_36.3_09_10240_14848.png
+train,train/img/ningxia_106_36.2_09_11776_10240.png,train/lbl/ningxia_106_36.2_09_11776_10240.png
+train,train/img/ningxia_106_36.2_09_2048_11776.png,train/lbl/ningxia_106_36.2_09_2048_11776.png
+train,train/img/ningxia_106_36.2_09_1536_9728.png,train/lbl/ningxia_106_36.2_09_1536_9728.png
+train,train/img/ningxia_106_36.3_09_11264_15872.png,train/lbl/ningxia_106_36.3_09_11264_15872.png
+train,train/img/ningxia_106_36.2_09_7680_2560.png,train/lbl/ningxia_106_36.2_09_7680_2560.png
+train,train/img/ningxia_106_36.3_09_10240_6656.png,train/lbl/ningxia_106_36.3_09_10240_6656.png
+train,train/img/ningxia_106_36.3_09_5120_1536.png,train/lbl/ningxia_106_36.3_09_5120_1536.png
+train,train/img/ningxia_106_36.2_09_1024_11776.png,train/lbl/ningxia_106_36.2_09_1024_11776.png
+train,train/img/ningxia_106_36.2_09_10240_5632.png,train/lbl/ningxia_106_36.2_09_10240_5632.png
+train,train/img/ningxia_106_36_09_10240_20480.png,train/lbl/ningxia_106_36_09_10240_20480.png
+train,train/img/ningxia_106_36.2_09_13312_7680.png,train/lbl/ningxia_106_36.2_09_13312_7680.png
+train,train/img/ningxia_106_36.2_09_10752_18432.png,train/lbl/ningxia_106_36.2_09_10752_18432.png
+train,train/img/ningxia_106_36_09_10240_19968.png,train/lbl/ningxia_106_36_09_10240_19968.png
+train,train/img/ningxia_106_36.2_09_5120_15360.png,train/lbl/ningxia_106_36.2_09_5120_15360.png
+train,train/img/ningxia_106_36.3_09_11776_20992.png,train/lbl/ningxia_106_36.3_09_11776_20992.png
+train,train/img/ningxia_106_36_09_0_20480.png,train/lbl/ningxia_106_36_09_0_20480.png
+train,train/img/ningxia_106_36.3_09_10240_2048.png,train/lbl/ningxia_106_36.3_09_10240_2048.png
+train,train/img/ningxia_106_36.2_09_6144_10752.png,train/lbl/ningxia_106_36.2_09_6144_10752.png
+train,train/img/ningxia_106_36.3_09_14336_4096.png,train/lbl/ningxia_106_36.3_09_14336_4096.png
+train,train/img/ningxia_106_36.2_09_0_23040.png,train/lbl/ningxia_106_36.2_09_0_23040.png
+train,train/img/ningxia_106_36.2_09_7680_11264.png,train/lbl/ningxia_106_36.2_09_7680_11264.png
+train,train/img/ningxia_106_36.3_09_10752_15360.png,train/lbl/ningxia_106_36.3_09_10752_15360.png
+train,train/img/ningxia_106_36.3_09_10240_18944.png,train/lbl/ningxia_106_36.3_09_10240_18944.png
+train,train/img/ningxia_106_36_09_8704_15360.png,train/lbl/ningxia_106_36_09_8704_15360.png
+train,train/img/ningxia_106_36.3_09_3584_7680.png,train/lbl/ningxia_106_36.3_09_3584_7680.png
+train,train/img/ningxia_106_36_09_9728_10752.png,train/lbl/ningxia_106_36_09_9728_10752.png
+train,train/img/ningxia_106_36.3_09_8704_6656.png,train/lbl/ningxia_106_36.3_09_8704_6656.png
+train,train/img/ningxia_106_36.3_09_0_1536.png,train/lbl/ningxia_106_36.3_09_0_1536.png
+train,train/img/ningxia_106_36.2_09_6144_13312.png,train/lbl/ningxia_106_36.2_09_6144_13312.png
+train,train/img/ningxia_106_36_09_1536_6144.png,train/lbl/ningxia_106_36_09_1536_6144.png
+train,train/img/ningxia_106_36_09_3072_21504.png,train/lbl/ningxia_106_36_09_3072_21504.png
+train,train/img/ningxia_106_36.2_09_10752_4096.png,train/lbl/ningxia_106_36.2_09_10752_4096.png
+train,train/img/ningxia_106_36.2_09_5120_10240.png,train/lbl/ningxia_106_36.2_09_5120_10240.png
+train,train/img/ningxia_106_36.2_09_4608_8704.png,train/lbl/ningxia_106_36.2_09_4608_8704.png
+train,train/img/ningxia_106_36.3_09_8192_3584.png,train/lbl/ningxia_106_36.3_09_8192_3584.png
+train,train/img/ningxia_106_36.2_09_11264_11264.png,train/lbl/ningxia_106_36.2_09_11264_11264.png
+train,train/img/ningxia_106_36_09_10752_16896.png,train/lbl/ningxia_106_36_09_10752_16896.png
+train,train/img/ningxia_106_36.2_09_3584_3584.png,train/lbl/ningxia_106_36.2_09_3584_3584.png
+train,train/img/ningxia_106_36.2_09_7168_9216.png,train/lbl/ningxia_106_36.2_09_7168_9216.png
+train,train/img/ningxia_106_36.2_09_12288_20480.png,train/lbl/ningxia_106_36.2_09_12288_20480.png
+train,train/img/ningxia_106_36.2_09_14336_14336.png,train/lbl/ningxia_106_36.2_09_14336_14336.png
+train,train/img/ningxia_106_36.3_09_11264_7680.png,train/lbl/ningxia_106_36.3_09_11264_7680.png
+train,train/img/ningxia_106_36.3_09_14848_9216.png,train/lbl/ningxia_106_36.3_09_14848_9216.png
+train,train/img/ningxia_106_36.2_09_6144_4608.png,train/lbl/ningxia_106_36.2_09_6144_4608.png
+train,train/img/ningxia_106_36.2_09_9728_12288.png,train/lbl/ningxia_106_36.2_09_9728_12288.png
+train,train/img/ningxia_106_36.3_09_11264_17920.png,train/lbl/ningxia_106_36.3_09_11264_17920.png
+train,train/img/ningxia_106_36.2_09_3584_22528.png,train/lbl/ningxia_106_36.2_09_3584_22528.png
+train,train/img/ningxia_106_36.3_09_8704_3584.png,train/lbl/ningxia_106_36.3_09_8704_3584.png
+train,train/img/ningxia_106_36.3_09_512_8192.png,train/lbl/ningxia_106_36.3_09_512_8192.png
+train,train/img/ningxia_106_36_09_10240_2048.png,train/lbl/ningxia_106_36_09_10240_2048.png
+train,train/img/ningxia_106_36_09_11264_16896.png,train/lbl/ningxia_106_36_09_11264_16896.png
+train,train/img/ningxia_106_36.2_09_9216_2048.png,train/lbl/ningxia_106_36.2_09_9216_2048.png
+train,train/img/ningxia_106_36.2_09_3072_8192.png,train/lbl/ningxia_106_36.2_09_3072_8192.png
+train,train/img/ningxia_106_36.3_09_1024_7680.png,train/lbl/ningxia_106_36.3_09_1024_7680.png
+train,train/img/ningxia_106_36.3_09_11264_8704.png,train/lbl/ningxia_106_36.3_09_11264_8704.png
+train,train/img/ningxia_106_36.2_09_9216_6144.png,train/lbl/ningxia_106_36.2_09_9216_6144.png
+train,train/img/ningxia_106_36.2_09_11264_16896.png,train/lbl/ningxia_106_36.2_09_11264_16896.png
+train,train/img/ningxia_106_36.2_09_11264_19456.png,train/lbl/ningxia_106_36.2_09_11264_19456.png
+train,train/img/ningxia_106_36.3_09_3072_4096.png,train/lbl/ningxia_106_36.3_09_3072_4096.png
+train,train/img/ningxia_106_36_09_0_15872.png,train/lbl/ningxia_106_36_09_0_15872.png
+train,train/img/ningxia_106_36.2_09_10240_10240.png,train/lbl/ningxia_106_36.2_09_10240_10240.png
+train,train/img/ningxia_106_36.2_09_7168_15360.png,train/lbl/ningxia_106_36.2_09_7168_15360.png
+train,train/img/ningxia_106_36.3_09_11776_17408.png,train/lbl/ningxia_106_36.3_09_11776_17408.png
+train,train/img/ningxia_106_36.2_09_5120_8704.png,train/lbl/ningxia_106_36.2_09_5120_8704.png
+train,train/img/ningxia_106_36.3_09_14336_7168.png,train/lbl/ningxia_106_36.3_09_14336_7168.png
+train,train/img/ningxia_106_36_09_4608_7168.png,train/lbl/ningxia_106_36_09_4608_7168.png
+train,train/img/ningxia_106_36.2_09_6656_14848.png,train/lbl/ningxia_106_36.2_09_6656_14848.png
+train,train/img/ningxia_106_36_09_512_17920.png,train/lbl/ningxia_106_36_09_512_17920.png
+train,train/img/ningxia_106_36.3_09_13312_3072.png,train/lbl/ningxia_106_36.3_09_13312_3072.png
+train,train/img/ningxia_106_36.2_09_8192_15360.png,train/lbl/ningxia_106_36.2_09_8192_15360.png
+train,train/img/ningxia_106_36_09_4096_7680.png,train/lbl/ningxia_106_36_09_4096_7680.png
+train,train/img/ningxia_106_36_09_6144_22016.png,train/lbl/ningxia_106_36_09_6144_22016.png
+train,train/img/ningxia_106_36.3_09_0_4096.png,train/lbl/ningxia_106_36.3_09_0_4096.png
+train,train/img/ningxia_106_36.2_09_3072_5632.png,train/lbl/ningxia_106_36.2_09_3072_5632.png
+train,train/img/ningxia_106_36.2_09_6144_2048.png,train/lbl/ningxia_106_36.2_09_6144_2048.png
+train,train/img/ningxia_106_36.2_09_2560_18944.png,train/lbl/ningxia_106_36.2_09_2560_18944.png
+train,train/img/ningxia_106_36.3_09_5632_3584.png,train/lbl/ningxia_106_36.3_09_5632_3584.png
+train,train/img/ningxia_106_36.2_09_0_22528.png,train/lbl/ningxia_106_36.2_09_0_22528.png
+train,train/img/ningxia_106_36.2_09_0_3584.png,train/lbl/ningxia_106_36.2_09_0_3584.png
+train,train/img/ningxia_106_36_09_1536_11264.png,train/lbl/ningxia_106_36_09_1536_11264.png
+train,train/img/ningxia_106_36.2_09_3584_12800.png,train/lbl/ningxia_106_36.2_09_3584_12800.png
+train,train/img/ningxia_106_36.3_09_11264_512.png,train/lbl/ningxia_106_36.3_09_11264_512.png
+train,train/img/ningxia_106_36.2_09_1536_7680.png,train/lbl/ningxia_106_36.2_09_1536_7680.png
+train,train/img/ningxia_106_36.3_09_11776_23040.png,train/lbl/ningxia_106_36.3_09_11776_23040.png
+train,train/img/ningxia_106_36.3_09_11776_16384.png,train/lbl/ningxia_106_36.3_09_11776_16384.png
+train,train/img/ningxia_106_36_09_8704_10752.png,train/lbl/ningxia_106_36_09_8704_10752.png
+train,train/img/ningxia_106_36_09_1024_11264.png,train/lbl/ningxia_106_36_09_1024_11264.png
+train,train/img/ningxia_106_36_09_4096_14848.png,train/lbl/ningxia_106_36_09_4096_14848.png
+train,train/img/ningxia_106_36.3_09_1536_4096.png,train/lbl/ningxia_106_36.3_09_1536_4096.png
+train,train/img/ningxia_106_36.2_09_6144_13824.png,train/lbl/ningxia_106_36.2_09_6144_13824.png
+train,train/img/ningxia_106_36.3_09_13824_4608.png,train/lbl/ningxia_106_36.3_09_13824_4608.png
+train,train/img/ningxia_106_36.2_09_8704_15872.png,train/lbl/ningxia_106_36.2_09_8704_15872.png
+train,train/img/ningxia_106_36_09_2560_12288.png,train/lbl/ningxia_106_36_09_2560_12288.png
+train,train/img/ningxia_106_36.2_09_5632_12288.png,train/lbl/ningxia_106_36.2_09_5632_12288.png
+train,train/img/ningxia_106_36.2_09_3072_11264.png,train/lbl/ningxia_106_36.2_09_3072_11264.png
+train,train/img/ningxia_106_36.2_09_3584_2048.png,train/lbl/ningxia_106_36.2_09_3584_2048.png
+train,train/img/ningxia_106_36.2_09_10240_20480.png,train/lbl/ningxia_106_36.2_09_10240_20480.png
+train,train/img/ningxia_106_36.3_09_10752_2048.png,train/lbl/ningxia_106_36.3_09_10752_2048.png
+train,train/img/ningxia_106_36.2_09_1024_8704.png,train/lbl/ningxia_106_36.2_09_1024_8704.png
+train,train/img/ningxia_106_36.2_09_12288_5120.png,train/lbl/ningxia_106_36.2_09_12288_5120.png
+train,train/img/ningxia_106_36.2_09_10752_18944.png,train/lbl/ningxia_106_36.2_09_10752_18944.png
+train,train/img/ningxia_106_36.2_09_7680_9216.png,train/lbl/ningxia_106_36.2_09_7680_9216.png
+train,train/img/ningxia_106_36.2_09_1536_6656.png,train/lbl/ningxia_106_36.2_09_1536_6656.png
+train,train/img/ningxia_106_36.2_09_12800_8192.png,train/lbl/ningxia_106_36.2_09_12800_8192.png
+train,train/img/ningxia_106_36.3_09_11776_0.png,train/lbl/ningxia_106_36.3_09_11776_0.png
+train,train/img/ningxia_106_36.2_09_7168_8192.png,train/lbl/ningxia_106_36.2_09_7168_8192.png
+train,train/img/ningxia_106_36_09_4096_8192.png,train/lbl/ningxia_106_36_09_4096_8192.png
+train,train/img/ningxia_106_36.2_09_11264_3072.png,train/lbl/ningxia_106_36.2_09_11264_3072.png
+train,train/img/ningxia_106_36_09_512_12288.png,train/lbl/ningxia_106_36_09_512_12288.png
+train,train/img/ningxia_106_36.3_09_8704_512.png,train/lbl/ningxia_106_36.3_09_8704_512.png
+train,train/img/ningxia_106_36.2_09_7168_11264.png,train/lbl/ningxia_106_36.2_09_7168_11264.png
+train,train/img/ningxia_106_36.3_09_6656_5632.png,train/lbl/ningxia_106_36.3_09_6656_5632.png
+train,train/img/ningxia_106_36_09_9728_20480.png,train/lbl/ningxia_106_36_09_9728_20480.png
+train,train/img/ningxia_106_36_09_512_11776.png,train/lbl/ningxia_106_36_09_512_11776.png
+train,train/img/ningxia_106_36.3_09_4096_7680.png,train/lbl/ningxia_106_36.3_09_4096_7680.png
+train,train/img/ningxia_106_36.2_09_9216_4096.png,train/lbl/ningxia_106_36.2_09_9216_4096.png
+train,train/img/ningxia_106_36.2_09_7168_10240.png,train/lbl/ningxia_106_36.2_09_7168_10240.png
+train,train/img/ningxia_106_36.3_09_8704_3072.png,train/lbl/ningxia_106_36.3_09_8704_3072.png
+train,train/img/ningxia_106_36.2_09_4096_6144.png,train/lbl/ningxia_106_36.2_09_4096_6144.png
+train,train/img/ningxia_106_36.3_09_2560_5632.png,train/lbl/ningxia_106_36.3_09_2560_5632.png
+train,train/img/ningxia_106_36.3_09_4608_1536.png,train/lbl/ningxia_106_36.3_09_4608_1536.png
+train,train/img/ningxia_106_36.3_09_12288_5632.png,train/lbl/ningxia_106_36.3_09_12288_5632.png
+train,train/img/ningxia_106_36.3_09_12288_6656.png,train/lbl/ningxia_106_36.3_09_12288_6656.png
+train,train/img/ningxia_106_36_09_4096_20480.png,train/lbl/ningxia_106_36_09_4096_20480.png
+train,train/img/ningxia_106_36_09_4608_22016.png,train/lbl/ningxia_106_36_09_4608_22016.png
+train,train/img/ningxia_106_36.2_09_10752_6144.png,train/lbl/ningxia_106_36.2_09_10752_6144.png
+train,train/img/ningxia_106_36.3_09_4096_4608.png,train/lbl/ningxia_106_36.3_09_4096_4608.png
+train,train/img/ningxia_106_36.2_09_11776_9728.png,train/lbl/ningxia_106_36.2_09_11776_9728.png
+train,train/img/ningxia_106_36.3_09_5632_2048.png,train/lbl/ningxia_106_36.3_09_5632_2048.png
+train,train/img/ningxia_106_36.2_09_4608_8192.png,train/lbl/ningxia_106_36.2_09_4608_8192.png
+train,train/img/ningxia_106_36.3_09_9216_512.png,train/lbl/ningxia_106_36.3_09_9216_512.png
+train,train/img/ningxia_106_36.2_09_3072_9728.png,train/lbl/ningxia_106_36.2_09_3072_9728.png
+train,train/img/ningxia_106_36.3_09_512_2048.png,train/lbl/ningxia_106_36.3_09_512_2048.png
+train,train/img/ningxia_106_36.3_09_2048_4608.png,train/lbl/ningxia_106_36.3_09_2048_4608.png
+train,train/img/ningxia_106_36.3_09_8704_8192.png,train/lbl/ningxia_106_36.3_09_8704_8192.png
+train,train/img/ningxia_106_36.3_09_13312_8704.png,train/lbl/ningxia_106_36.3_09_13312_8704.png
+train,train/img/ningxia_106_36.2_09_14848_0.png,train/lbl/ningxia_106_36.2_09_14848_0.png
+train,train/img/ningxia_106_36_09_6144_13312.png,train/lbl/ningxia_106_36_09_6144_13312.png
+train,train/img/ningxia_106_36.3_09_13312_3584.png,train/lbl/ningxia_106_36.3_09_13312_3584.png
+train,train/img/ningxia_106_36.2_09_12288_9216.png,train/lbl/ningxia_106_36.2_09_12288_9216.png
+train,train/img/ningxia_106_36.3_09_8704_4096.png,train/lbl/ningxia_106_36.3_09_8704_4096.png
+train,train/img/ningxia_106_36.3_09_13312_2048.png,train/lbl/ningxia_106_36.3_09_13312_2048.png
+train,train/img/ningxia_106_36.3_09_14848_20480.png,train/lbl/ningxia_106_36.3_09_14848_20480.png
+train,train/img/ningxia_106_36.3_09_1024_3584.png,train/lbl/ningxia_106_36.3_09_1024_3584.png
+train,train/img/ningxia_106_36_09_5632_10752.png,train/lbl/ningxia_106_36_09_5632_10752.png
+train,train/img/ningxia_106_36_09_9216_12800.png,train/lbl/ningxia_106_36_09_9216_12800.png
+train,train/img/ningxia_106_36.2_09_3072_16896.png,train/lbl/ningxia_106_36.2_09_3072_16896.png
+train,train/img/ningxia_106_36_09_11264_22528.png,train/lbl/ningxia_106_36_09_11264_22528.png
+train,train/img/ningxia_106_36.3_09_11776_19968.png,train/lbl/ningxia_106_36.3_09_11776_19968.png
+train,train/img/ningxia_106_36.2_09_5120_4096.png,train/lbl/ningxia_106_36.2_09_5120_4096.png
+train,train/img/ningxia_106_36.3_09_12288_17920.png,train/lbl/ningxia_106_36.3_09_12288_17920.png
+train,train/img/ningxia_106_36.2_09_9728_2560.png,train/lbl/ningxia_106_36.2_09_9728_2560.png
+train,train/img/ningxia_106_36_09_8192_11776.png,train/lbl/ningxia_106_36_09_8192_11776.png
+train,train/img/ningxia_106_36.2_09_13312_8192.png,train/lbl/ningxia_106_36.2_09_13312_8192.png
+train,train/img/ningxia_106_36.3_09_13312_17920.png,train/lbl/ningxia_106_36.3_09_13312_17920.png
+train,train/img/ningxia_106_36_09_6656_23040.png,train/lbl/ningxia_106_36_09_6656_23040.png
+train,train/img/ningxia_106_36_09_2560_13824.png,train/lbl/ningxia_106_36_09_2560_13824.png
+train,train/img/ningxia_106_36.2_09_8192_9216.png,train/lbl/ningxia_106_36.2_09_8192_9216.png
+train,train/img/ningxia_106_36.3_09_2048_3584.png,train/lbl/ningxia_106_36.3_09_2048_3584.png
+train,train/img/ningxia_106_36.3_09_14848_11264.png,train/lbl/ningxia_106_36.3_09_14848_11264.png
+train,train/img/ningxia_106_36.2_09_10240_5120.png,train/lbl/ningxia_106_36.2_09_10240_5120.png
+train,train/img/ningxia_106_36.2_09_5632_22528.png,train/lbl/ningxia_106_36.2_09_5632_22528.png
+train,train/img/ningxia_106_36.2_09_14336_12800.png,train/lbl/ningxia_106_36.2_09_14336_12800.png
+train,train/img/ningxia_106_36.2_09_2560_5632.png,train/lbl/ningxia_106_36.2_09_2560_5632.png
+train,train/img/ningxia_106_36.2_09_4096_17408.png,train/lbl/ningxia_106_36.2_09_4096_17408.png
+train,train/img/ningxia_106_36.2_09_5120_9728.png,train/lbl/ningxia_106_36.2_09_5120_9728.png
+train,train/img/ningxia_106_36.2_09_5120_12288.png,train/lbl/ningxia_106_36.2_09_5120_12288.png
+train,train/img/ningxia_106_36.2_09_8192_4096.png,train/lbl/ningxia_106_36.2_09_8192_4096.png
+train,train/img/ningxia_106_36_09_0_11776.png,train/lbl/ningxia_106_36_09_0_11776.png
+train,train/img/ningxia_106_36.2_09_7680_14848.png,train/lbl/ningxia_106_36.2_09_7680_14848.png
+train,train/img/ningxia_106_36.3_09_9216_9728.png,train/lbl/ningxia_106_36.3_09_9216_9728.png
+train,train/img/ningxia_106_36_09_2560_14848.png,train/lbl/ningxia_106_36_09_2560_14848.png
+train,train/img/ningxia_106_36.3_09_8192_1536.png,train/lbl/ningxia_106_36.3_09_8192_1536.png
+train,train/img/ningxia_106_36.3_09_10752_14848.png,train/lbl/ningxia_106_36.3_09_10752_14848.png
+train,train/img/ningxia_106_36.2_09_9216_19456.png,train/lbl/ningxia_106_36.2_09_9216_19456.png
+train,train/img/ningxia_106_36_09_2048_8192.png,train/lbl/ningxia_106_36_09_2048_8192.png
+train,train/img/ningxia_106_36.3_09_12800_10752.png,train/lbl/ningxia_106_36.3_09_12800_10752.png
+train,train/img/ningxia_106_36.2_09_11264_16384.png,train/lbl/ningxia_106_36.2_09_11264_16384.png
+train,train/img/ningxia_106_36.2_09_7680_7168.png,train/lbl/ningxia_106_36.2_09_7680_7168.png
+train,train/img/ningxia_106_36_09_6144_2048.png,train/lbl/ningxia_106_36_09_6144_2048.png
+train,train/img/ningxia_106_36_09_5120_6656.png,train/lbl/ningxia_106_36_09_5120_6656.png
+train,train/img/ningxia_106_36_09_9216_2048.png,train/lbl/ningxia_106_36_09_9216_2048.png
+train,train/img/ningxia_106_36.2_09_3072_10240.png,train/lbl/ningxia_106_36.2_09_3072_10240.png
+train,train/img/ningxia_106_36_09_0_17920.png,train/lbl/ningxia_106_36_09_0_17920.png
+train,train/img/ningxia_106_36.2_09_4096_21504.png,train/lbl/ningxia_106_36.2_09_4096_21504.png
+train,train/img/ningxia_106_36.2_09_8192_17408.png,train/lbl/ningxia_106_36.2_09_8192_17408.png
+train,train/img/ningxia_106_36.2_09_2048_13312.png,train/lbl/ningxia_106_36.2_09_2048_13312.png
+train,train/img/ningxia_106_36.2_09_2560_13824.png,train/lbl/ningxia_106_36.2_09_2560_13824.png
+train,train/img/ningxia_106_36_09_0_16384.png,train/lbl/ningxia_106_36_09_0_16384.png
+train,train/img/ningxia_106_36.3_09_13824_2560.png,train/lbl/ningxia_106_36.3_09_13824_2560.png
+train,train/img/ningxia_106_36.2_09_4096_13824.png,train/lbl/ningxia_106_36.2_09_4096_13824.png
+train,train/img/ningxia_106_36_09_6144_10752.png,train/lbl/ningxia_106_36_09_6144_10752.png
+train,train/img/ningxia_106_36.3_09_12288_7680.png,train/lbl/ningxia_106_36.3_09_12288_7680.png
+train,train/img/ningxia_106_36_09_2048_17408.png,train/lbl/ningxia_106_36_09_2048_17408.png
+train,train/img/ningxia_106_36_09_7168_23040.png,train/lbl/ningxia_106_36_09_7168_23040.png
+train,train/img/ningxia_106_36.2_09_2560_6144.png,train/lbl/ningxia_106_36.2_09_2560_6144.png
+train,train/img/ningxia_106_36_09_2560_13312.png,train/lbl/ningxia_106_36_09_2560_13312.png
+train,train/img/ningxia_106_36.3_09_7680_2048.png,train/lbl/ningxia_106_36.3_09_7680_2048.png
+train,train/img/ningxia_106_36.2_09_11264_2560.png,train/lbl/ningxia_106_36.2_09_11264_2560.png
+train,train/img/ningxia_106_36.2_09_12288_12288.png,train/lbl/ningxia_106_36.2_09_12288_12288.png
+train,train/img/ningxia_106_36.2_09_9216_8704.png,train/lbl/ningxia_106_36.2_09_9216_8704.png
+train,train/img/ningxia_106_36.2_09_10240_7680.png,train/lbl/ningxia_106_36.2_09_10240_7680.png
+train,train/img/ningxia_106_36.3_09_5632_4608.png,train/lbl/ningxia_106_36.3_09_5632_4608.png
+train,train/img/ningxia_106_36.3_09_12800_17408.png,train/lbl/ningxia_106_36.3_09_12800_17408.png
+train,train/img/ningxia_106_36.2_09_3072_13312.png,train/lbl/ningxia_106_36.2_09_3072_13312.png
+train,train/img/ningxia_106_36.2_09_1536_15872.png,train/lbl/ningxia_106_36.2_09_1536_15872.png
+train,train/img/ningxia_106_36.3_09_0_7168.png,train/lbl/ningxia_106_36.3_09_0_7168.png
+train,train/img/ningxia_106_36.3_09_4096_7168.png,train/lbl/ningxia_106_36.3_09_4096_7168.png
+train,train/img/ningxia_106_36.3_09_4608_512.png,train/lbl/ningxia_106_36.3_09_4608_512.png
+train,train/img/ningxia_106_36.2_09_5632_19968.png,train/lbl/ningxia_106_36.2_09_5632_19968.png
+train,train/img/ningxia_106_36.2_09_11264_9728.png,train/lbl/ningxia_106_36.2_09_11264_9728.png
+train,train/img/ningxia_106_36.2_09_11776_17408.png,train/lbl/ningxia_106_36.2_09_11776_17408.png
+train,train/img/ningxia_106_36_09_4608_6144.png,train/lbl/ningxia_106_36_09_4608_6144.png
+train,train/img/ningxia_106_36.2_09_11776_16384.png,train/lbl/ningxia_106_36.2_09_11776_16384.png
+train,train/img/ningxia_106_36_09_9728_6144.png,train/lbl/ningxia_106_36_09_9728_6144.png
+train,train/img/ningxia_106_36.3_09_10752_9216.png,train/lbl/ningxia_106_36.3_09_10752_9216.png
+train,train/img/ningxia_106_36.3_09_3072_3584.png,train/lbl/ningxia_106_36.3_09_3072_3584.png
+train,train/img/ningxia_106_36.3_09_13824_6144.png,train/lbl/ningxia_106_36.3_09_13824_6144.png
+train,train/img/ningxia_106_36.3_09_10240_17408.png,train/lbl/ningxia_106_36.3_09_10240_17408.png
+train,train/img/ningxia_106_36.2_09_9728_17920.png,train/lbl/ningxia_106_36.2_09_9728_17920.png
+train,train/img/ningxia_106_36.3_09_11264_4096.png,train/lbl/ningxia_106_36.3_09_11264_4096.png
+train,train/img/ningxia_106_36.2_09_512_17920.png,train/lbl/ningxia_106_36.2_09_512_17920.png
+train,train/img/ningxia_106_36.3_09_13312_7168.png,train/lbl/ningxia_106_36.3_09_13312_7168.png
+train,train/img/ningxia_106_36.2_09_0_3072.png,train/lbl/ningxia_106_36.2_09_0_3072.png
+train,train/img/ningxia_106_36.2_09_4096_2048.png,train/lbl/ningxia_106_36.2_09_4096_2048.png
+train,train/img/ningxia_106_36.2_09_6656_3072.png,train/lbl/ningxia_106_36.2_09_6656_3072.png
+train,train/img/ningxia_106_36_09_2048_7168.png,train/lbl/ningxia_106_36_09_2048_7168.png
+train,train/img/ningxia_106_36.3_09_11776_19456.png,train/lbl/ningxia_106_36.3_09_11776_19456.png
+train,train/img/ningxia_106_36.2_09_12288_22528.png,train/lbl/ningxia_106_36.2_09_12288_22528.png
+train,train/img/ningxia_106_36.2_09_12288_18432.png,train/lbl/ningxia_106_36.2_09_12288_18432.png
+train,train/img/ningxia_106_36_09_9216_11264.png,train/lbl/ningxia_106_36_09_9216_11264.png
+train,train/img/ningxia_106_36_09_10240_14336.png,train/lbl/ningxia_106_36_09_10240_14336.png
+train,train/img/ningxia_106_36_09_1536_7680.png,train/lbl/ningxia_106_36_09_1536_7680.png
+train,train/img/ningxia_106_36.2_09_4096_5120.png,train/lbl/ningxia_106_36.2_09_4096_5120.png
+train,train/img/ningxia_106_36.3_09_10752_4096.png,train/lbl/ningxia_106_36.3_09_10752_4096.png
+train,train/img/ningxia_106_36.3_09_10752_17408.png,train/lbl/ningxia_106_36.3_09_10752_17408.png
+train,train/img/ningxia_106_36.2_09_11264_10240.png,train/lbl/ningxia_106_36.2_09_11264_10240.png
+train,train/img/ningxia_106_36.2_09_3584_10240.png,train/lbl/ningxia_106_36.2_09_3584_10240.png
+train,train/img/ningxia_106_36.3_09_5120_1024.png,train/lbl/ningxia_106_36.3_09_5120_1024.png
+train,train/img/ningxia_106_36.2_09_3072_2048.png,train/lbl/ningxia_106_36.2_09_3072_2048.png
+train,train/img/ningxia_106_36.3_09_14336_10240.png,train/lbl/ningxia_106_36.3_09_14336_10240.png
+train,train/img/ningxia_106_36.2_09_2560_19968.png,train/lbl/ningxia_106_36.2_09_2560_19968.png
+train,train/img/ningxia_106_36_09_11264_14336.png,train/lbl/ningxia_106_36_09_11264_14336.png
+train,train/img/ningxia_106_36.2_09_13824_12800.png,train/lbl/ningxia_106_36.2_09_13824_12800.png
+train,train/img/ningxia_106_36_09_7168_10752.png,train/lbl/ningxia_106_36_09_7168_10752.png
+train,train/img/ningxia_106_36_09_8192_10752.png,train/lbl/ningxia_106_36_09_8192_10752.png
+train,train/img/ningxia_106_36.3_09_6656_7680.png,train/lbl/ningxia_106_36.3_09_6656_7680.png
+train,train/img/ningxia_106_36.2_09_12800_5120.png,train/lbl/ningxia_106_36.2_09_12800_5120.png
+train,train/img/ningxia_106_36.3_09_2560_512.png,train/lbl/ningxia_106_36.3_09_2560_512.png
+train,train/img/ningxia_106_36.3_09_8192_6656.png,train/lbl/ningxia_106_36.3_09_8192_6656.png
+train,train/img/ningxia_106_36.2_09_2560_7168.png,train/lbl/ningxia_106_36.2_09_2560_7168.png
+train,train/img/ningxia_106_36_09_8192_15360.png,train/lbl/ningxia_106_36_09_8192_15360.png
+train,train/img/ningxia_106_36.2_09_3584_12288.png,train/lbl/ningxia_106_36.2_09_3584_12288.png
+train,train/img/ningxia_106_36.2_09_4096_20992.png,train/lbl/ningxia_106_36.2_09_4096_20992.png
+train,train/img/ningxia_106_36.2_09_0_8192.png,train/lbl/ningxia_106_36.2_09_0_8192.png
+train,train/img/ningxia_106_36.2_09_8192_15872.png,train/lbl/ningxia_106_36.2_09_8192_15872.png
+train,train/img/ningxia_106_36.3_09_10240_15360.png,train/lbl/ningxia_106_36.3_09_10240_15360.png
+train,train/img/ningxia_106_36.2_09_4096_10752.png,train/lbl/ningxia_106_36.2_09_4096_10752.png
+train,train/img/ningxia_106_36.2_09_14848_22528.png,train/lbl/ningxia_106_36.2_09_14848_22528.png
+train,train/img/ningxia_106_36.3_09_7680_8704.png,train/lbl/ningxia_106_36.3_09_7680_8704.png
+train,train/img/ningxia_106_36.2_09_5632_5120.png,train/lbl/ningxia_106_36.2_09_5632_5120.png
+train,train/img/ningxia_106_36.2_09_11776_12288.png,train/lbl/ningxia_106_36.2_09_11776_12288.png
+train,train/img/ningxia_106_36.2_09_6144_7680.png,train/lbl/ningxia_106_36.2_09_6144_7680.png
+train,train/img/ningxia_106_36.3_09_13312_22528.png,train/lbl/ningxia_106_36.3_09_13312_22528.png
+train,train/img/ningxia_106_36_09_4608_19456.png,train/lbl/ningxia_106_36_09_4608_19456.png
+train,train/img/ningxia_106_36.3_09_7680_4096.png,train/lbl/ningxia_106_36.3_09_7680_4096.png
+train,train/img/ningxia_106_36.3_09_11776_8192.png,train/lbl/ningxia_106_36.3_09_11776_8192.png
+train,train/img/ningxia_106_36.3_09_14848_9728.png,train/lbl/ningxia_106_36.3_09_14848_9728.png
+train,train/img/ningxia_106_36.2_09_2560_2048.png,train/lbl/ningxia_106_36.2_09_2560_2048.png
+train,train/img/ningxia_106_36.2_09_9216_4608.png,train/lbl/ningxia_106_36.2_09_9216_4608.png
+train,train/img/ningxia_106_36.2_09_8704_13312.png,train/lbl/ningxia_106_36.2_09_8704_13312.png
+train,train/img/ningxia_106_36.2_09_1536_4608.png,train/lbl/ningxia_106_36.2_09_1536_4608.png
+train,train/img/ningxia_106_36.3_09_2048_2048.png,train/lbl/ningxia_106_36.3_09_2048_2048.png
+train,train/img/ningxia_106_36_09_1536_12800.png,train/lbl/ningxia_106_36_09_1536_12800.png
+train,train/img/ningxia_106_36.2_09_13824_11776.png,train/lbl/ningxia_106_36.2_09_13824_11776.png
+train,train/img/ningxia_106_36_09_7680_12288.png,train/lbl/ningxia_106_36_09_7680_12288.png
+train,train/img/ningxia_106_36_09_4096_15872.png,train/lbl/ningxia_106_36_09_4096_15872.png
+train,train/img/ningxia_106_36_09_1536_7168.png,train/lbl/ningxia_106_36_09_1536_7168.png
+train,train/img/ningxia_106_36.2_09_2048_22016.png,train/lbl/ningxia_106_36.2_09_2048_22016.png
+train,train/img/ningxia_106_36_09_5632_8192.png,train/lbl/ningxia_106_36_09_5632_8192.png
+train,train/img/ningxia_106_36.3_09_13824_6656.png,train/lbl/ningxia_106_36.3_09_13824_6656.png
+train,train/img/ningxia_106_36.3_09_1024_1024.png,train/lbl/ningxia_106_36.3_09_1024_1024.png
+train,train/img/ningxia_106_36.2_09_10240_4096.png,train/lbl/ningxia_106_36.2_09_10240_4096.png
+train,train/img/ningxia_106_36.2_09_14336_3584.png,train/lbl/ningxia_106_36.2_09_14336_3584.png
+train,train/img/ningxia_106_36_09_8704_11264.png,train/lbl/ningxia_106_36_09_8704_11264.png
+train,train/img/ningxia_106_36_09_10240_11264.png,train/lbl/ningxia_106_36_09_10240_11264.png
+train,train/img/ningxia_106_36.2_09_13312_7168.png,train/lbl/ningxia_106_36.2_09_13312_7168.png
+train,train/img/ningxia_106_36.3_09_12800_5120.png,train/lbl/ningxia_106_36.3_09_12800_5120.png
+train,train/img/ningxia_106_36.2_09_14336_11264.png,train/lbl/ningxia_106_36.2_09_14336_11264.png
+train,train/img/ningxia_106_36.3_09_10240_3584.png,train/lbl/ningxia_106_36.3_09_10240_3584.png
+train,train/img/ningxia_106_36_09_9728_21504.png,train/lbl/ningxia_106_36_09_9728_21504.png
+train,train/img/ningxia_106_36.2_09_0_4608.png,train/lbl/ningxia_106_36.2_09_0_4608.png
+train,train/img/ningxia_106_36.3_09_14848_6656.png,train/lbl/ningxia_106_36.3_09_14848_6656.png
+train,train/img/ningxia_106_36.2_09_13824_4096.png,train/lbl/ningxia_106_36.2_09_13824_4096.png
+train,train/img/ningxia_106_36.3_09_512_1024.png,train/lbl/ningxia_106_36.3_09_512_1024.png
+train,train/img/ningxia_106_36.3_09_8704_4608.png,train/lbl/ningxia_106_36.3_09_8704_4608.png
+train,train/img/ningxia_106_36.2_09_512_8192.png,train/lbl/ningxia_106_36.2_09_512_8192.png
+train,train/img/ningxia_106_36.3_09_10240_8704.png,train/lbl/ningxia_106_36.3_09_10240_8704.png
+train,train/img/ningxia_106_36.3_09_14848_22528.png,train/lbl/ningxia_106_36.3_09_14848_22528.png
+train,train/img/ningxia_106_36.2_09_2048_16896.png,train/lbl/ningxia_106_36.2_09_2048_16896.png
+train,train/img/ningxia_106_36.2_09_4608_6656.png,train/lbl/ningxia_106_36.2_09_4608_6656.png
+train,train/img/ningxia_106_36.3_09_12800_9216.png,train/lbl/ningxia_106_36.3_09_12800_9216.png
+train,train/img/ningxia_106_36.2_09_8704_10752.png,train/lbl/ningxia_106_36.2_09_8704_10752.png
+train,train/img/ningxia_106_36.3_09_4096_3584.png,train/lbl/ningxia_106_36.3_09_4096_3584.png
+train,train/img/ningxia_106_36.3_09_4608_3072.png,train/lbl/ningxia_106_36.3_09_4608_3072.png
+train,train/img/ningxia_106_36.3_09_11776_1024.png,train/lbl/ningxia_106_36.3_09_11776_1024.png
+train,train/img/ningxia_106_36_09_4096_20992.png,train/lbl/ningxia_106_36_09_4096_20992.png
+train,train/img/ningxia_106_36_09_3072_7168.png,train/lbl/ningxia_106_36_09_3072_7168.png
+train,train/img/ningxia_106_36.3_09_3072_5120.png,train/lbl/ningxia_106_36.3_09_3072_5120.png
+train,train/img/ningxia_106_36.3_09_7168_2048.png,train/lbl/ningxia_106_36.3_09_7168_2048.png
+train,train/img/ningxia_106_36.3_09_512_1536.png,train/lbl/ningxia_106_36.3_09_512_1536.png
+train,train/img/ningxia_106_36.3_09_10752_14336.png,train/lbl/ningxia_106_36.3_09_10752_14336.png
+train,train/img/ningxia_106_36.3_09_4608_2560.png,train/lbl/ningxia_106_36.3_09_4608_2560.png
+train,train/img/ningxia_106_36.3_09_3072_7680.png,train/lbl/ningxia_106_36.3_09_3072_7680.png
+train,train/img/ningxia_106_36_09_8704_2560.png,train/lbl/ningxia_106_36_09_8704_2560.png
+train,train/img/ningxia_106_36.3_09_3072_6144.png,train/lbl/ningxia_106_36.3_09_3072_6144.png
+train,train/img/ningxia_106_36_09_7680_11776.png,train/lbl/ningxia_106_36_09_7680_11776.png
+train,train/img/ningxia_106_36.2_09_7680_8192.png,train/lbl/ningxia_106_36.2_09_7680_8192.png
+train,train/img/ningxia_106_36_09_0_18944.png,train/lbl/ningxia_106_36_09_0_18944.png
+train,train/img/ningxia_106_36.2_09_2048_4608.png,train/lbl/ningxia_106_36.2_09_2048_4608.png
+train,train/img/ningxia_106_36_09_2048_12288.png,train/lbl/ningxia_106_36_09_2048_12288.png
+train,train/img/ningxia_106_36.2_09_1536_5120.png,train/lbl/ningxia_106_36.2_09_1536_5120.png
+train,train/img/ningxia_106_36.2_09_11776_11264.png,train/lbl/ningxia_106_36.2_09_11776_11264.png
+train,train/img/ningxia_106_36.2_09_13824_18432.png,train/lbl/ningxia_106_36.2_09_13824_18432.png
+train,train/img/ningxia_106_36.3_09_1024_1536.png,train/lbl/ningxia_106_36.3_09_1024_1536.png
+train,train/img/ningxia_106_36.3_09_10240_9728.png,train/lbl/ningxia_106_36.3_09_10240_9728.png
+train,train/img/ningxia_106_36.2_09_13312_3584.png,train/lbl/ningxia_106_36.2_09_13312_3584.png
+train,train/img/ningxia_106_36.3_09_1536_512.png,train/lbl/ningxia_106_36.3_09_1536_512.png
+train,train/img/ningxia_106_36.2_09_6656_9216.png,train/lbl/ningxia_106_36.2_09_6656_9216.png
+train,train/img/ningxia_106_36.3_09_12288_20480.png,train/lbl/ningxia_106_36.3_09_12288_20480.png
+train,train/img/ningxia_106_36.2_09_9728_6144.png,train/lbl/ningxia_106_36.2_09_9728_6144.png
+train,train/img/ningxia_106_36_09_0_12800.png,train/lbl/ningxia_106_36_09_0_12800.png
+train,train/img/ningxia_106_36.2_09_9728_4096.png,train/lbl/ningxia_106_36.2_09_9728_4096.png
+train,train/img/ningxia_106_36_09_1536_22016.png,train/lbl/ningxia_106_36_09_1536_22016.png
+train,train/img/ningxia_106_36.2_09_512_10240.png,train/lbl/ningxia_106_36.2_09_512_10240.png
+train,train/img/ningxia_106_36_09_2560_20480.png,train/lbl/ningxia_106_36_09_2560_20480.png
+train,train/img/ningxia_106_36.2_09_0_10240.png,train/lbl/ningxia_106_36.2_09_0_10240.png
+train,train/img/ningxia_106_36.2_09_5632_10752.png,train/lbl/ningxia_106_36.2_09_5632_10752.png
+train,train/img/ningxia_106_36_09_4096_19456.png,train/lbl/ningxia_106_36_09_4096_19456.png
+train,train/img/ningxia_106_36.2_09_9216_13824.png,train/lbl/ningxia_106_36.2_09_9216_13824.png
+train,train/img/ningxia_106_36.3_09_1536_2048.png,train/lbl/ningxia_106_36.3_09_1536_2048.png
+train,train/img/ningxia_106_36.3_09_14336_6144.png,train/lbl/ningxia_106_36.3_09_14336_6144.png
+train,train/img/ningxia_106_36.2_09_14336_19456.png,train/lbl/ningxia_106_36.2_09_14336_19456.png
+train,train/img/ningxia_106_36.2_09_8192_16384.png,train/lbl/ningxia_106_36.2_09_8192_16384.png
+train,train/img/ningxia_106_36.2_09_13312_11776.png,train/lbl/ningxia_106_36.2_09_13312_11776.png
+train,train/img/ningxia_106_36.3_09_11264_9216.png,train/lbl/ningxia_106_36.3_09_11264_9216.png
+train,train/img/ningxia_106_36.3_09_10240_16896.png,train/lbl/ningxia_106_36.3_09_10240_16896.png
+train,train/img/ningxia_106_36.2_09_11776_5120.png,train/lbl/ningxia_106_36.2_09_11776_5120.png
+train,train/img/ningxia_106_36_09_8704_12800.png,train/lbl/ningxia_106_36_09_8704_12800.png
+train,train/img/ningxia_106_36.2_09_14336_8704.png,train/lbl/ningxia_106_36.2_09_14336_8704.png
+train,train/img/ningxia_106_36_09_1536_6656.png,train/lbl/ningxia_106_36_09_1536_6656.png
+train,train/img/ningxia_106_36_09_10752_17408.png,train/lbl/ningxia_106_36_09_10752_17408.png
+train,train/img/ningxia_106_36.2_09_2560_8704.png,train/lbl/ningxia_106_36.2_09_2560_8704.png
+train,train/img/ningxia_106_36.2_09_11264_20992.png,train/lbl/ningxia_106_36.2_09_11264_20992.png
+train,train/img/ningxia_106_36.2_09_13312_22528.png,train/lbl/ningxia_106_36.2_09_13312_22528.png
+train,train/img/ningxia_106_36.2_09_3584_8704.png,train/lbl/ningxia_106_36.2_09_3584_8704.png
+train,train/img/ningxia_106_36.3_09_12288_18432.png,train/lbl/ningxia_106_36.3_09_12288_18432.png
+train,train/img/ningxia_106_36.2_09_4608_16896.png,train/lbl/ningxia_106_36.2_09_4608_16896.png
+train,train/img/ningxia_106_36_09_11264_18432.png,train/lbl/ningxia_106_36_09_11264_18432.png
+train,train/img/ningxia_106_36.2_09_9728_19456.png,train/lbl/ningxia_106_36.2_09_9728_19456.png
+train,train/img/ningxia_106_36.3_09_11776_9216.png,train/lbl/ningxia_106_36.3_09_11776_9216.png
+train,train/img/ningxia_106_36_09_8704_14848.png,train/lbl/ningxia_106_36_09_8704_14848.png
+train,train/img/ningxia_106_36.2_09_9728_13312.png,train/lbl/ningxia_106_36.2_09_9728_13312.png
+train,train/img/ningxia_106_36.2_09_5120_18944.png,train/lbl/ningxia_106_36.2_09_5120_18944.png
+train,train/img/ningxia_106_36_09_0_9728.png,train/lbl/ningxia_106_36_09_0_9728.png
+train,train/img/ningxia_106_36.2_09_14336_12288.png,train/lbl/ningxia_106_36.2_09_14336_12288.png
+train,train/img/ningxia_106_36.2_09_10240_4608.png,train/lbl/ningxia_106_36.2_09_10240_4608.png
+train,train/img/ningxia_106_36.3_09_0_2560.png,train/lbl/ningxia_106_36.3_09_0_2560.png
+train,train/img/ningxia_106_36.2_09_14848_2048.png,train/lbl/ningxia_106_36.2_09_14848_2048.png
+train,train/img/ningxia_106_36.3_09_1536_3584.png,train/lbl/ningxia_106_36.3_09_1536_3584.png
+train,train/img/ningxia_106_36.2_09_14336_15872.png,train/lbl/ningxia_106_36.2_09_14336_15872.png
+train,train/img/ningxia_106_36.3_09_4096_4096.png,train/lbl/ningxia_106_36.3_09_4096_4096.png
+train,train/img/ningxia_106_36.2_09_14336_19968.png,train/lbl/ningxia_106_36.2_09_14336_19968.png
+train,train/img/ningxia_106_36.3_09_0_3584.png,train/lbl/ningxia_106_36.3_09_0_3584.png
+train,train/img/ningxia_106_36.3_09_8192_9216.png,train/lbl/ningxia_106_36.3_09_8192_9216.png
+train,train/img/ningxia_106_36_09_6144_14848.png,train/lbl/ningxia_106_36_09_6144_14848.png
+train,train/img/ningxia_106_36.2_09_9728_10752.png,train/lbl/ningxia_106_36.2_09_9728_10752.png
+train,train/img/ningxia_106_36.2_09_11264_4096.png,train/lbl/ningxia_106_36.2_09_11264_4096.png
+train,train/img/ningxia_106_36_09_10240_6144.png,train/lbl/ningxia_106_36_09_10240_6144.png
+train,train/img/ningxia_106_36.2_09_2560_12800.png,train/lbl/ningxia_106_36.2_09_2560_12800.png
+train,train/img/ningxia_106_36.2_09_1536_7168.png,train/lbl/ningxia_106_36.2_09_1536_7168.png
+train,train/img/ningxia_106_36.3_09_9728_8704.png,train/lbl/ningxia_106_36.3_09_9728_8704.png
+train,train/img/ningxia_106_36.2_09_13312_2560.png,train/lbl/ningxia_106_36.2_09_13312_2560.png
+train,train/img/ningxia_106_36.3_09_13824_3072.png,train/lbl/ningxia_106_36.3_09_13824_3072.png
+train,train/img/ningxia_106_36.3_09_9728_3584.png,train/lbl/ningxia_106_36.3_09_9728_3584.png
+train,train/img/ningxia_106_36.2_09_14848_12288.png,train/lbl/ningxia_106_36.2_09_14848_12288.png
+train,train/img/ningxia_106_36.2_09_1024_2048.png,train/lbl/ningxia_106_36.2_09_1024_2048.png
+train,train/img/ningxia_106_36.2_09_12288_6656.png,train/lbl/ningxia_106_36.2_09_12288_6656.png
+train,train/img/ningxia_106_36_09_8192_14848.png,train/lbl/ningxia_106_36_09_8192_14848.png
+train,train/img/ningxia_106_36.3_09_11264_0.png,train/lbl/ningxia_106_36.3_09_11264_0.png
+train,train/img/ningxia_106_36.3_09_14848_5120.png,train/lbl/ningxia_106_36.3_09_14848_5120.png
+train,train/img/ningxia_106_36_09_10752_17920.png,train/lbl/ningxia_106_36_09_10752_17920.png
+train,train/img/ningxia_106_36_09_8192_14336.png,train/lbl/ningxia_106_36_09_8192_14336.png
+train,train/img/ningxia_106_36.2_09_9216_5120.png,train/lbl/ningxia_106_36.2_09_9216_5120.png
+train,train/img/ningxia_106_36.2_09_8704_8192.png,train/lbl/ningxia_106_36.2_09_8704_8192.png
+train,train/img/ningxia_106_36.2_09_10240_19968.png,train/lbl/ningxia_106_36.2_09_10240_19968.png
+train,train/img/ningxia_106_36_09_10752_10240.png,train/lbl/ningxia_106_36_09_10752_10240.png
+train,train/img/ningxia_106_36.3_09_12288_4096.png,train/lbl/ningxia_106_36.3_09_12288_4096.png
+train,train/img/ningxia_106_36.3_09_14336_5632.png,train/lbl/ningxia_106_36.3_09_14336_5632.png
+train,train/img/ningxia_106_36_09_1024_20992.png,train/lbl/ningxia_106_36_09_1024_20992.png
+train,train/img/ningxia_106_36.2_09_5632_2048.png,train/lbl/ningxia_106_36.2_09_5632_2048.png
+train,train/img/ningxia_106_36_09_9728_12288.png,train/lbl/ningxia_106_36_09_9728_12288.png
+train,train/img/ningxia_106_36_09_3072_14848.png,train/lbl/ningxia_106_36_09_3072_14848.png
+train,train/img/ningxia_106_36.2_09_6144_20480.png,train/lbl/ningxia_106_36.2_09_6144_20480.png
+train,train/img/ningxia_106_36.2_09_8192_5120.png,train/lbl/ningxia_106_36.2_09_8192_5120.png
+train,train/img/ningxia_106_36.2_09_3072_19456.png,train/lbl/ningxia_106_36.2_09_3072_19456.png
+train,train/img/ningxia_106_36.3_09_6656_1024.png,train/lbl/ningxia_106_36.3_09_6656_1024.png
+train,train/img/ningxia_106_36_09_10240_5632.png,train/lbl/ningxia_106_36_09_10240_5632.png
+train,train/img/ningxia_106_36.2_09_8192_11264.png,train/lbl/ningxia_106_36.2_09_8192_11264.png
+train,train/img/ningxia_106_36.2_09_6656_11776.png,train/lbl/ningxia_106_36.2_09_6656_11776.png
+train,train/img/ningxia_106_36.2_09_14336_23040.png,train/lbl/ningxia_106_36.2_09_14336_23040.png
+train,train/img/ningxia_106_36.2_09_10240_16384.png,train/lbl/ningxia_106_36.2_09_10240_16384.png
+train,train/img/ningxia_106_36_09_10240_9216.png,train/lbl/ningxia_106_36_09_10240_9216.png
+train,train/img/ningxia_106_36_09_9216_20992.png,train/lbl/ningxia_106_36_09_9216_20992.png
+train,train/img/ningxia_106_36.3_09_11776_16896.png,train/lbl/ningxia_106_36.3_09_11776_16896.png
+train,train/img/ningxia_106_36.2_09_10752_6656.png,train/lbl/ningxia_106_36.2_09_10752_6656.png
+train,train/img/ningxia_106_36.2_09_3072_5120.png,train/lbl/ningxia_106_36.2_09_3072_5120.png
+train,train/img/ningxia_106_36_09_6656_22528.png,train/lbl/ningxia_106_36_09_6656_22528.png
+train,train/img/ningxia_106_36.2_09_3072_8704.png,train/lbl/ningxia_106_36.2_09_3072_8704.png
+train,train/img/ningxia_106_36_09_11264_8192.png,train/lbl/ningxia_106_36_09_11264_8192.png
+train,train/img/ningxia_106_36.2_09_5632_2560.png,train/lbl/ningxia_106_36.2_09_5632_2560.png
+train,train/img/ningxia_106_36.3_09_6656_7168.png,train/lbl/ningxia_106_36.3_09_6656_7168.png
+train,train/img/ningxia_106_36.3_09_4096_2048.png,train/lbl/ningxia_106_36.3_09_4096_2048.png
+train,train/img/ningxia_106_36.3_09_14848_8704.png,train/lbl/ningxia_106_36.3_09_14848_8704.png
+train,train/img/ningxia_106_36.3_09_1024_5120.png,train/lbl/ningxia_106_36.3_09_1024_5120.png
+train,train/img/ningxia_106_36.3_09_6656_2048.png,train/lbl/ningxia_106_36.3_09_6656_2048.png
+train,train/img/ningxia_106_36.3_09_7680_1536.png,train/lbl/ningxia_106_36.3_09_7680_1536.png
+train,train/img/ningxia_106_36.2_09_8192_7680.png,train/lbl/ningxia_106_36.2_09_8192_7680.png
+train,train/img/ningxia_106_36.2_09_6656_10752.png,train/lbl/ningxia_106_36.2_09_6656_10752.png
+train,train/img/ningxia_106_36.3_09_7680_9728.png,train/lbl/ningxia_106_36.3_09_7680_9728.png
+train,train/img/ningxia_106_36_09_1024_17408.png,train/lbl/ningxia_106_36_09_1024_17408.png
+train,train/img/ningxia_106_36.2_09_5632_9728.png,train/lbl/ningxia_106_36.2_09_5632_9728.png
+train,train/img/ningxia_106_36.2_09_7168_14336.png,train/lbl/ningxia_106_36.2_09_7168_14336.png
+train,train/img/ningxia_106_36.2_09_11264_4608.png,train/lbl/ningxia_106_36.2_09_11264_4608.png
+train,train/img/ningxia_106_36_09_6144_3072.png,train/lbl/ningxia_106_36_09_6144_3072.png
+train,train/img/ningxia_106_36.3_09_5632_5120.png,train/lbl/ningxia_106_36.3_09_5632_5120.png
+train,train/img/ningxia_106_36.2_09_9728_19968.png,train/lbl/ningxia_106_36.2_09_9728_19968.png
+train,train/img/ningxia_106_36.3_09_6144_2560.png,train/lbl/ningxia_106_36.3_09_6144_2560.png
+train,train/img/ningxia_106_36.3_09_12288_16896.png,train/lbl/ningxia_106_36.3_09_12288_16896.png
+train,train/img/ningxia_106_36.2_09_12800_18944.png,train/lbl/ningxia_106_36.2_09_12800_18944.png
+train,train/img/ningxia_106_36.2_09_7168_3072.png,train/lbl/ningxia_106_36.2_09_7168_3072.png
+train,train/img/ningxia_106_36.3_09_11776_20480.png,train/lbl/ningxia_106_36.3_09_11776_20480.png
+train,train/img/ningxia_106_36.3_09_11776_22528.png,train/lbl/ningxia_106_36.3_09_11776_22528.png
+train,train/img/ningxia_106_36.2_09_11776_3584.png,train/lbl/ningxia_106_36.2_09_11776_3584.png
+train,train/img/ningxia_106_36_09_7680_15360.png,train/lbl/ningxia_106_36_09_7680_15360.png
+train,train/img/ningxia_106_36.2_09_9728_18432.png,train/lbl/ningxia_106_36.2_09_9728_18432.png
+train,train/img/ningxia_106_36.3_09_6144_7168.png,train/lbl/ningxia_106_36.3_09_6144_7168.png
+train,train/img/ningxia_106_36_09_2560_8192.png,train/lbl/ningxia_106_36_09_2560_8192.png
+train,train/img/ningxia_106_36_09_5632_10240.png,train/lbl/ningxia_106_36_09_5632_10240.png
+train,train/img/ningxia_106_36.2_09_0_9728.png,train/lbl/ningxia_106_36.2_09_0_9728.png
+train,train/img/ningxia_106_36.2_09_6656_12288.png,train/lbl/ningxia_106_36.2_09_6656_12288.png
+train,train/img/ningxia_106_36.3_09_14336_6656.png,train/lbl/ningxia_106_36.3_09_14336_6656.png
+train,train/img/ningxia_106_36.3_09_10752_15872.png,train/lbl/ningxia_106_36.3_09_10752_15872.png
+train,train/img/ningxia_106_36.2_09_1024_3072.png,train/lbl/ningxia_106_36.2_09_1024_3072.png
+train,train/img/ningxia_106_36.2_09_14336_13824.png,train/lbl/ningxia_106_36.2_09_14336_13824.png
+train,train/img/ningxia_106_36.2_09_7168_2560.png,train/lbl/ningxia_106_36.2_09_7168_2560.png
+train,train/img/ningxia_106_36.3_09_11264_19968.png,train/lbl/ningxia_106_36.3_09_11264_19968.png
+train,train/img/ningxia_106_36_09_3072_14336.png,train/lbl/ningxia_106_36_09_3072_14336.png
+train,train/img/ningxia_106_36.3_09_3072_4608.png,train/lbl/ningxia_106_36.3_09_3072_4608.png
+train,train/img/ningxia_106_36.2_09_7680_10752.png,train/lbl/ningxia_106_36.2_09_7680_10752.png
+train,train/img/ningxia_106_36.3_09_1024_2048.png,train/lbl/ningxia_106_36.3_09_1024_2048.png
+train,train/img/ningxia_106_36_09_6144_3584.png,train/lbl/ningxia_106_36_09_6144_3584.png
+train,train/img/ningxia_106_36_09_9216_18432.png,train/lbl/ningxia_106_36_09_9216_18432.png
+train,train/img/ningxia_106_36_09_1024_11776.png,train/lbl/ningxia_106_36_09_1024_11776.png
+train,train/img/ningxia_106_36.3_09_6656_5120.png,train/lbl/ningxia_106_36.3_09_6656_5120.png
+train,train/img/ningxia_106_36.2_09_3072_11776.png,train/lbl/ningxia_106_36.2_09_3072_11776.png
+train,train/img/ningxia_106_36.2_09_5120_12800.png,train/lbl/ningxia_106_36.2_09_5120_12800.png
+train,train/img/ningxia_106_36.2_09_10240_14848.png,train/lbl/ningxia_106_36.2_09_10240_14848.png
+train,train/img/ningxia_106_36.3_09_7680_2560.png,train/lbl/ningxia_106_36.3_09_7680_2560.png
+train,train/img/ningxia_106_36.2_09_4608_13824.png,train/lbl/ningxia_106_36.2_09_4608_13824.png
+train,train/img/ningxia_106_36_09_3072_22016.png,train/lbl/ningxia_106_36_09_3072_22016.png
+train,train/img/ningxia_106_36_09_3072_15360.png,train/lbl/ningxia_106_36_09_3072_15360.png
+train,train/img/ningxia_106_36_09_512_18432.png,train/lbl/ningxia_106_36_09_512_18432.png
+train,train/img/ningxia_106_36.2_09_2048_16384.png,train/lbl/ningxia_106_36.2_09_2048_16384.png
+train,train/img/ningxia_106_36.2_09_14336_7168.png,train/lbl/ningxia_106_36.2_09_14336_7168.png
+train,train/img/ningxia_106_36.2_09_12288_2048.png,train/lbl/ningxia_106_36.2_09_12288_2048.png
+train,train/img/ningxia_106_36.3_09_0_512.png,train/lbl/ningxia_106_36.3_09_0_512.png
+train,train/img/ningxia_106_36.2_09_10240_18944.png,train/lbl/ningxia_106_36.2_09_10240_18944.png
+train,train/img/ningxia_106_36.2_09_512_7680.png,train/lbl/ningxia_106_36.2_09_512_7680.png
+train,train/img/ningxia_106_36_09_0_19456.png,train/lbl/ningxia_106_36_09_0_19456.png
+train,train/img/ningxia_106_36_09_6144_11776.png,train/lbl/ningxia_106_36_09_6144_11776.png
+train,train/img/ningxia_106_36.3_09_11776_6144.png,train/lbl/ningxia_106_36.3_09_11776_6144.png
+train,train/img/ningxia_106_36_09_10752_9216.png,train/lbl/ningxia_106_36_09_10752_9216.png
+train,train/img/ningxia_106_36.2_09_5120_5632.png,train/lbl/ningxia_106_36.2_09_5120_5632.png
+train,train/img/ningxia_106_36.2_09_7680_15872.png,train/lbl/ningxia_106_36.2_09_7680_15872.png
+train,train/img/ningxia_106_36.3_09_9728_8192.png,train/lbl/ningxia_106_36.3_09_9728_8192.png
+train,train/img/ningxia_106_36.2_09_1536_9216.png,train/lbl/ningxia_106_36.2_09_1536_9216.png
+train,train/img/ningxia_106_36.2_09_1536_15360.png,train/lbl/ningxia_106_36.2_09_1536_15360.png
+train,train/img/ningxia_106_36.3_09_7680_4608.png,train/lbl/ningxia_106_36.3_09_7680_4608.png
+train,train/img/ningxia_106_36.2_09_12288_11264.png,train/lbl/ningxia_106_36.2_09_12288_11264.png
+train,train/img/ningxia_106_36.3_09_2048_6656.png,train/lbl/ningxia_106_36.3_09_2048_6656.png
+train,train/img/ningxia_106_36.2_09_11264_2048.png,train/lbl/ningxia_106_36.2_09_11264_2048.png
+train,train/img/ningxia_106_36_09_3584_20992.png,train/lbl/ningxia_106_36_09_3584_20992.png
+train,train/img/ningxia_106_36.2_09_3584_11776.png,train/lbl/ningxia_106_36.2_09_3584_11776.png
+train,train/img/ningxia_106_36.2_09_11776_18432.png,train/lbl/ningxia_106_36.2_09_11776_18432.png
+train,train/img/ningxia_106_36.2_09_7680_2048.png,train/lbl/ningxia_106_36.2_09_7680_2048.png
+train,train/img/ningxia_106_36.3_09_2048_5632.png,train/lbl/ningxia_106_36.3_09_2048_5632.png
+train,train/img/ningxia_106_36.2_09_13824_21504.png,train/lbl/ningxia_106_36.2_09_13824_21504.png
+train,train/img/ningxia_106_36.2_09_11264_5120.png,train/lbl/ningxia_106_36.2_09_11264_5120.png
+train,train/img/ningxia_106_36_09_2048_14848.png,train/lbl/ningxia_106_36_09_2048_14848.png
+train,train/img/ningxia_106_36.3_09_11264_2560.png,train/lbl/ningxia_106_36.3_09_11264_2560.png
+train,train/img/ningxia_106_36.2_09_8192_14336.png,train/lbl/ningxia_106_36.2_09_8192_14336.png
+train,train/img/ningxia_106_36.2_09_14848_14336.png,train/lbl/ningxia_106_36.2_09_14848_14336.png
+train,train/img/ningxia_106_36.2_09_3072_4608.png,train/lbl/ningxia_106_36.2_09_3072_4608.png
+train,train/img/ningxia_106_36.2_09_2560_16384.png,train/lbl/ningxia_106_36.2_09_2560_16384.png
+train,train/img/ningxia_106_36.2_09_9216_7168.png,train/lbl/ningxia_106_36.2_09_9216_7168.png
+train,train/img/ningxia_106_36_09_8704_11776.png,train/lbl/ningxia_106_36_09_8704_11776.png
+train,train/img/ningxia_106_36.3_09_10752_3072.png,train/lbl/ningxia_106_36.3_09_10752_3072.png
+train,train/img/ningxia_106_36.2_09_12800_3584.png,train/lbl/ningxia_106_36.2_09_12800_3584.png
+train,train/img/ningxia_106_36_09_2048_6144.png,train/lbl/ningxia_106_36_09_2048_6144.png
+train,train/img/ningxia_106_36_09_4608_8192.png,train/lbl/ningxia_106_36_09_4608_8192.png
+train,train/img/ningxia_106_36.2_09_9728_9728.png,train/lbl/ningxia_106_36.2_09_9728_9728.png
+train,train/img/ningxia_106_36.3_09_12288_9216.png,train/lbl/ningxia_106_36.3_09_12288_9216.png
+train,train/img/ningxia_106_36.3_09_1536_7168.png,train/lbl/ningxia_106_36.3_09_1536_7168.png
+train,train/img/ningxia_106_36_09_10752_22016.png,train/lbl/ningxia_106_36_09_10752_22016.png
+train,train/img/ningxia_106_36_09_5632_21504.png,train/lbl/ningxia_106_36_09_5632_21504.png
+train,train/img/ningxia_106_36.2_09_13312_12288.png,train/lbl/ningxia_106_36.2_09_13312_12288.png
+train,train/img/ningxia_106_36.2_09_12800_22528.png,train/lbl/ningxia_106_36.2_09_12800_22528.png
+train,train/img/ningxia_106_36.2_09_9216_12288.png,train/lbl/ningxia_106_36.2_09_9216_12288.png
+train,train/img/ningxia_106_36_09_1024_19456.png,train/lbl/ningxia_106_36_09_1024_19456.png
+train,train/img/ningxia_106_36.2_09_10752_3584.png,train/lbl/ningxia_106_36.2_09_10752_3584.png
+train,train/img/ningxia_106_36.3_09_11776_22016.png,train/lbl/ningxia_106_36.3_09_11776_22016.png
+train,train/img/ningxia_106_36_09_10240_17408.png,train/lbl/ningxia_106_36_09_10240_17408.png
+train,train/img/ningxia_106_36.3_09_13312_22016.png,train/lbl/ningxia_106_36.3_09_13312_22016.png
+train,train/img/ningxia_106_36_09_3072_7680.png,train/lbl/ningxia_106_36_09_3072_7680.png
+train,train/img/ningxia_106_36.3_09_8704_1024.png,train/lbl/ningxia_106_36.3_09_8704_1024.png
+train,train/img/ningxia_106_36.2_09_12288_3584.png,train/lbl/ningxia_106_36.2_09_12288_3584.png
+train,train/img/ningxia_106_36.3_09_12800_15872.png,train/lbl/ningxia_106_36.3_09_12800_15872.png
+train,train/img/ningxia_106_36.2_09_5632_4608.png,train/lbl/ningxia_106_36.2_09_5632_4608.png
+train,train/img/ningxia_106_36.2_09_3072_21504.png,train/lbl/ningxia_106_36.2_09_3072_21504.png
+train,train/img/ningxia_106_36.3_09_13312_20992.png,train/lbl/ningxia_106_36.3_09_13312_20992.png
+train,train/img/ningxia_106_36.2_09_1024_7168.png,train/lbl/ningxia_106_36.2_09_1024_7168.png
+train,train/img/ningxia_106_36.2_09_512_11776.png,train/lbl/ningxia_106_36.2_09_512_11776.png
+train,train/img/ningxia_106_36.2_09_14848_22016.png,train/lbl/ningxia_106_36.2_09_14848_22016.png
+train,train/img/ningxia_106_36.2_09_12288_21504.png,train/lbl/ningxia_106_36.2_09_12288_21504.png
+train,train/img/ningxia_106_36.2_09_0_2560.png,train/lbl/ningxia_106_36.2_09_0_2560.png
+train,train/img/ningxia_106_36.3_09_12288_19456.png,train/lbl/ningxia_106_36.3_09_12288_19456.png
+train,train/img/ningxia_106_36_09_1024_17920.png,train/lbl/ningxia_106_36_09_1024_17920.png
+train,train/img/ningxia_106_36_09_2048_20992.png,train/lbl/ningxia_106_36_09_2048_20992.png
+train,train/img/ningxia_106_36.2_09_3072_18944.png,train/lbl/ningxia_106_36.2_09_3072_18944.png
+train,train/img/ningxia_106_36_09_2560_17920.png,train/lbl/ningxia_106_36_09_2560_17920.png
+train,train/img/ningxia_106_36.2_09_8192_10240.png,train/lbl/ningxia_106_36.2_09_8192_10240.png
+train,train/img/ningxia_106_36_09_10240_18432.png,train/lbl/ningxia_106_36_09_10240_18432.png
+train,train/img/ningxia_106_36.3_09_512_2560.png,train/lbl/ningxia_106_36.3_09_512_2560.png
+train,train/img/ningxia_106_36_09_3072_19968.png,train/lbl/ningxia_106_36_09_3072_19968.png
+train,train/img/ningxia_106_36.2_09_4096_12288.png,train/lbl/ningxia_106_36.2_09_4096_12288.png
+train,train/img/ningxia_106_36.2_09_5120_6144.png,train/lbl/ningxia_106_36.2_09_5120_6144.png
+train,train/img/ningxia_106_36.3_09_5632_7680.png,train/lbl/ningxia_106_36.3_09_5632_7680.png
+train,train/img/ningxia_106_36.2_09_4096_22528.png,train/lbl/ningxia_106_36.2_09_4096_22528.png
+train,train/img/ningxia_106_36.2_09_13824_18944.png,train/lbl/ningxia_106_36.2_09_13824_18944.png
+train,train/img/ningxia_106_36.2_09_13312_10752.png,train/lbl/ningxia_106_36.2_09_13312_10752.png
+train,train/img/ningxia_106_36_09_4608_15360.png,train/lbl/ningxia_106_36_09_4608_15360.png
+train,train/img/ningxia_106_36.3_09_11264_18944.png,train/lbl/ningxia_106_36.3_09_11264_18944.png
+train,train/img/ningxia_106_36.3_09_14336_8192.png,train/lbl/ningxia_106_36.3_09_14336_8192.png
+train,train/img/ningxia_106_36.3_09_13312_6656.png,train/lbl/ningxia_106_36.3_09_13312_6656.png
+train,train/img/ningxia_106_36.2_09_10752_16384.png,train/lbl/ningxia_106_36.2_09_10752_16384.png
+train,train/img/ningxia_106_36.3_09_2048_3072.png,train/lbl/ningxia_106_36.3_09_2048_3072.png
+train,train/img/ningxia_106_36.2_09_512_19968.png,train/lbl/ningxia_106_36.2_09_512_19968.png
+train,train/img/ningxia_106_36_09_8192_13312.png,train/lbl/ningxia_106_36_09_8192_13312.png
+train,train/img/ningxia_106_36.2_09_13824_10752.png,train/lbl/ningxia_106_36.2_09_13824_10752.png
+train,train/img/ningxia_106_36.2_09_9216_10240.png,train/lbl/ningxia_106_36.2_09_9216_10240.png
+train,train/img/ningxia_106_36.3_09_13312_19968.png,train/lbl/ningxia_106_36.3_09_13312_19968.png
+train,train/img/ningxia_106_36.2_09_6656_15360.png,train/lbl/ningxia_106_36.2_09_6656_15360.png
+train,train/img/ningxia_106_36_09_0_10240.png,train/lbl/ningxia_106_36_09_0_10240.png
+train,train/img/ningxia_106_36.2_09_4608_10240.png,train/lbl/ningxia_106_36.2_09_4608_10240.png
+train,train/img/ningxia_106_36.2_09_10240_16896.png,train/lbl/ningxia_106_36.2_09_10240_16896.png
+train,train/img/ningxia_106_36.3_09_14336_19456.png,train/lbl/ningxia_106_36.3_09_14336_19456.png
+train,train/img/ningxia_106_36.2_09_10240_8704.png,train/lbl/ningxia_106_36.2_09_10240_8704.png
+train,train/img/ningxia_106_36.2_09_9728_4608.png,train/lbl/ningxia_106_36.2_09_9728_4608.png
+train,train/img/ningxia_106_36_09_4608_5632.png,train/lbl/ningxia_106_36_09_4608_5632.png
+train,train/img/ningxia_106_36.2_09_6656_8192.png,train/lbl/ningxia_106_36.2_09_6656_8192.png
+train,train/img/ningxia_106_36.3_09_10240_7168.png,train/lbl/ningxia_106_36.3_09_10240_7168.png
+train,train/img/ningxia_106_36.3_09_4096_8192.png,train/lbl/ningxia_106_36.3_09_4096_8192.png
+train,train/img/ningxia_106_36_09_4608_21504.png,train/lbl/ningxia_106_36_09_4608_21504.png
+train,train/img/ningxia_106_36.3_09_7168_512.png,train/lbl/ningxia_106_36.3_09_7168_512.png
+train,train/img/ningxia_106_36.2_09_1024_10752.png,train/lbl/ningxia_106_36.2_09_1024_10752.png
+train,train/img/ningxia_106_36.2_09_14336_22528.png,train/lbl/ningxia_106_36.2_09_14336_22528.png
+train,train/img/ningxia_106_36.2_09_2560_3072.png,train/lbl/ningxia_106_36.2_09_2560_3072.png
+train,train/img/ningxia_106_36_09_9728_2560.png,train/lbl/ningxia_106_36_09_9728_2560.png
+train,train/img/ningxia_106_36_09_7168_11264.png,train/lbl/ningxia_106_36_09_7168_11264.png
+train,train/img/ningxia_106_36_09_2560_20992.png,train/lbl/ningxia_106_36_09_2560_20992.png
+train,train/img/ningxia_106_36.2_09_9216_8192.png,train/lbl/ningxia_106_36.2_09_9216_8192.png
+train,train/img/ningxia_106_36.2_09_13824_22016.png,train/lbl/ningxia_106_36.2_09_13824_22016.png
+train,train/img/ningxia_106_36.3_09_12800_19968.png,train/lbl/ningxia_106_36.3_09_12800_19968.png
+train,train/img/ningxia_106_36.3_09_13312_4096.png,train/lbl/ningxia_106_36.3_09_13312_4096.png
+train,train/img/ningxia_106_36.2_09_3584_13824.png,train/lbl/ningxia_106_36.2_09_3584_13824.png
+train,train/img/ningxia_106_36.3_09_12288_3584.png,train/lbl/ningxia_106_36.3_09_12288_3584.png
+train,train/img/ningxia_106_36.3_09_14336_20480.png,train/lbl/ningxia_106_36.3_09_14336_20480.png
+train,train/img/ningxia_106_36.3_09_6144_4096.png,train/lbl/ningxia_106_36.3_09_6144_4096.png
+train,train/img/ningxia_106_36.3_09_11264_15360.png,train/lbl/ningxia_106_36.3_09_11264_15360.png
+train,train/img/ningxia_106_36_09_2560_10240.png,train/lbl/ningxia_106_36_09_2560_10240.png
+train,train/img/ningxia_106_36.3_09_2560_3584.png,train/lbl/ningxia_106_36.3_09_2560_3584.png
+train,train/img/ningxia_106_36.3_09_6144_2048.png,train/lbl/ningxia_106_36.3_09_6144_2048.png
+train,train/img/ningxia_106_36.2_09_10240_15872.png,train/lbl/ningxia_106_36.2_09_10240_15872.png
+train,train/img/ningxia_106_36.2_09_13312_18432.png,train/lbl/ningxia_106_36.2_09_13312_18432.png
+train,train/img/ningxia_106_36.2_09_4608_11776.png,train/lbl/ningxia_106_36.2_09_4608_11776.png
+train,train/img/ningxia_106_36.2_09_3072_10752.png,train/lbl/ningxia_106_36.2_09_3072_10752.png
+train,train/img/ningxia_106_36.3_09_9728_7168.png,train/lbl/ningxia_106_36.3_09_9728_7168.png
+train,train/img/ningxia_106_36_09_9216_2560.png,train/lbl/ningxia_106_36_09_9216_2560.png
+train,train/img/ningxia_106_36.2_09_14848_17920.png,train/lbl/ningxia_106_36.2_09_14848_17920.png
+train,train/img/ningxia_106_36.2_09_12800_22016.png,train/lbl/ningxia_106_36.2_09_12800_22016.png
+train,train/img/ningxia_106_36_09_9216_13824.png,train/lbl/ningxia_106_36_09_9216_13824.png
+train,train/img/ningxia_106_36.3_09_6656_8192.png,train/lbl/ningxia_106_36.3_09_6656_8192.png
+train,train/img/ningxia_106_36.3_09_11776_2560.png,train/lbl/ningxia_106_36.3_09_11776_2560.png
+train,train/img/ningxia_106_36.2_09_14336_7680.png,train/lbl/ningxia_106_36.2_09_14336_7680.png
+train,train/img/ningxia_106_36.2_09_4096_10240.png,train/lbl/ningxia_106_36.2_09_4096_10240.png
+train,train/img/ningxia_106_36_09_3072_17408.png,train/lbl/ningxia_106_36_09_3072_17408.png
+train,train/img/ningxia_106_36_09_11264_9216.png,train/lbl/ningxia_106_36_09_11264_9216.png
+train,train/img/ningxia_106_36_09_1536_8192.png,train/lbl/ningxia_106_36_09_1536_8192.png
+train,train/img/ningxia_106_36_09_8192_13824.png,train/lbl/ningxia_106_36_09_8192_13824.png
+train,train/img/ningxia_106_36_09_4096_21504.png,train/lbl/ningxia_106_36_09_4096_21504.png
+train,train/img/ningxia_106_36_09_10752_512.png,train/lbl/ningxia_106_36_09_10752_512.png
+train,train/img/ningxia_106_36.3_09_0_3072.png,train/lbl/ningxia_106_36.3_09_0_3072.png
+train,train/img/ningxia_106_36.2_09_5632_6656.png,train/lbl/ningxia_106_36.2_09_5632_6656.png
+train,train/img/ningxia_106_36.2_09_1024_6656.png,train/lbl/ningxia_106_36.2_09_1024_6656.png
+train,train/img/ningxia_106_36.2_09_9216_14848.png,train/lbl/ningxia_106_36.2_09_9216_14848.png
+train,train/img/ningxia_106_36.2_09_13824_7168.png,train/lbl/ningxia_106_36.2_09_13824_7168.png
+train,train/img/ningxia_106_36_09_3072_8192.png,train/lbl/ningxia_106_36_09_3072_8192.png
+train,train/img/ningxia_106_36.2_09_14336_18944.png,train/lbl/ningxia_106_36.2_09_14336_18944.png
+train,train/img/ningxia_106_36.2_09_10240_15360.png,train/lbl/ningxia_106_36.2_09_10240_15360.png
+train,train/img/ningxia_106_36.2_09_9728_9216.png,train/lbl/ningxia_106_36.2_09_9728_9216.png
+train,train/img/ningxia_106_36.2_09_1024_9216.png,train/lbl/ningxia_106_36.2_09_1024_9216.png
+train,train/img/ningxia_106_36.2_09_14848_18432.png,train/lbl/ningxia_106_36.2_09_14848_18432.png
+train,train/img/ningxia_106_36.3_09_1024_4608.png,train/lbl/ningxia_106_36.3_09_1024_4608.png
+train,train/img/ningxia_106_36.3_09_0_2048.png,train/lbl/ningxia_106_36.3_09_0_2048.png
+train,train/img/ningxia_106_36_09_10240_22016.png,train/lbl/ningxia_106_36_09_10240_22016.png
+train,train/img/ningxia_106_36.3_09_9728_2560.png,train/lbl/ningxia_106_36.3_09_9728_2560.png
+train,train/img/ningxia_106_36_09_10240_8192.png,train/lbl/ningxia_106_36_09_10240_8192.png
+train,train/img/ningxia_106_36.2_09_9216_3584.png,train/lbl/ningxia_106_36.2_09_9216_3584.png
+train,train/img/ningxia_106_36.2_09_3584_11264.png,train/lbl/ningxia_106_36.2_09_3584_11264.png
+train,train/img/ningxia_106_36_09_1536_14848.png,train/lbl/ningxia_106_36_09_1536_14848.png
+train,train/img/ningxia_106_36.3_09_6144_512.png,train/lbl/ningxia_106_36.3_09_6144_512.png
+train,train/img/ningxia_106_36.3_09_9728_3072.png,train/lbl/ningxia_106_36.3_09_9728_3072.png
+train,train/img/ningxia_106_36.2_09_2048_20992.png,train/lbl/ningxia_106_36.2_09_2048_20992.png
+train,train/img/ningxia_106_36.2_09_10240_3584.png,train/lbl/ningxia_106_36.2_09_10240_3584.png
+train,train/img/ningxia_106_36_09_4608_8704.png,train/lbl/ningxia_106_36_09_4608_8704.png
+train,train/img/ningxia_106_36_09_8192_10240.png,train/lbl/ningxia_106_36_09_8192_10240.png
+train,train/img/ningxia_106_36.2_09_7680_6144.png,train/lbl/ningxia_106_36.2_09_7680_6144.png
+train,train/img/ningxia_106_36_09_8704_7680.png,train/lbl/ningxia_106_36_09_8704_7680.png
+train,train/img/ningxia_106_36.2_09_5632_15360.png,train/lbl/ningxia_106_36.2_09_5632_15360.png
+train,train/img/ningxia_106_36.2_09_2048_6144.png,train/lbl/ningxia_106_36.2_09_2048_6144.png
+train,train/img/ningxia_106_36.2_09_1024_10240.png,train/lbl/ningxia_106_36.2_09_1024_10240.png
+train,train/img/ningxia_106_36.3_09_13824_20480.png,train/lbl/ningxia_106_36.3_09_13824_20480.png
+train,train/img/ningxia_106_36.3_09_3584_7168.png,train/lbl/ningxia_106_36.3_09_3584_7168.png
+train,train/img/ningxia_106_36_09_9216_6656.png,train/lbl/ningxia_106_36_09_9216_6656.png
+train,train/img/ningxia_106_36.2_09_5632_9216.png,train/lbl/ningxia_106_36.2_09_5632_9216.png
+train,train/img/ningxia_106_36.2_09_8704_9728.png,train/lbl/ningxia_106_36.2_09_8704_9728.png
+train,train/img/ningxia_106_36_09_9216_7168.png,train/lbl/ningxia_106_36_09_9216_7168.png
+train,train/img/ningxia_106_36.3_09_14336_22528.png,train/lbl/ningxia_106_36.3_09_14336_22528.png
+train,train/img/ningxia_106_36.2_09_10240_7168.png,train/lbl/ningxia_106_36.2_09_10240_7168.png
+train,train/img/ningxia_106_36_09_10752_9728.png,train/lbl/ningxia_106_36_09_10752_9728.png
+train,train/img/ningxia_106_36_09_2048_10240.png,train/lbl/ningxia_106_36_09_2048_10240.png
+train,train/img/ningxia_106_36.2_09_14848_20480.png,train/lbl/ningxia_106_36.2_09_14848_20480.png
+train,train/img/ningxia_106_36_09_6144_2560.png,train/lbl/ningxia_106_36_09_6144_2560.png
+train,train/img/ningxia_106_36_09_6144_12800.png,train/lbl/ningxia_106_36_09_6144_12800.png
+train,train/img/ningxia_106_36.2_09_9728_3584.png,train/lbl/ningxia_106_36.2_09_9728_3584.png
+train,train/img/ningxia_106_36_09_5120_20992.png,train/lbl/ningxia_106_36_09_5120_20992.png
+train,train/img/ningxia_106_36_09_9216_7680.png,train/lbl/ningxia_106_36_09_9216_7680.png
+train,train/img/ningxia_106_36_09_512_10752.png,train/lbl/ningxia_106_36_09_512_10752.png
+train,train/img/ningxia_106_36.3_09_6144_7680.png,train/lbl/ningxia_106_36.3_09_6144_7680.png
+train,train/img/ningxia_106_36.3_09_11264_21504.png,train/lbl/ningxia_106_36.3_09_11264_21504.png
+train,train/img/ningxia_106_36.2_09_13824_9216.png,train/lbl/ningxia_106_36.2_09_13824_9216.png
+train,train/img/ningxia_106_36.3_09_13824_7168.png,train/lbl/ningxia_106_36.3_09_13824_7168.png
+train,train/img/ningxia_106_36_09_7168_12288.png,train/lbl/ningxia_106_36_09_7168_12288.png
+train,train/img/ningxia_106_36.2_09_14336_10240.png,train/lbl/ningxia_106_36.2_09_14336_10240.png
+train,train/img/ningxia_106_36.3_09_7168_9216.png,train/lbl/ningxia_106_36.3_09_7168_9216.png
+train,train/img/ningxia_106_36.3_09_14848_3072.png,train/lbl/ningxia_106_36.3_09_14848_3072.png
+train,train/img/ningxia_106_36_09_10752_6656.png,train/lbl/ningxia_106_36_09_10752_6656.png
+train,train/img/ningxia_106_36_09_9728_8192.png,train/lbl/ningxia_106_36_09_9728_8192.png
+train,train/img/ningxia_106_36.2_09_13824_20992.png,train/lbl/ningxia_106_36.2_09_13824_20992.png
+train,train/img/ningxia_106_36_09_10240_2560.png,train/lbl/ningxia_106_36_09_10240_2560.png
+train,train/img/ningxia_106_36_09_10752_18432.png,train/lbl/ningxia_106_36_09_10752_18432.png
+train,train/img/ningxia_106_36_09_3072_13312.png,train/lbl/ningxia_106_36_09_3072_13312.png
+train,train/img/ningxia_106_36.2_09_12800_10752.png,train/lbl/ningxia_106_36.2_09_12800_10752.png
+train,train/img/ningxia_106_36.2_09_2048_21504.png,train/lbl/ningxia_106_36.2_09_2048_21504.png
+train,train/img/ningxia_106_36_09_1024_10240.png,train/lbl/ningxia_106_36_09_1024_10240.png
+train,train/img/ningxia_106_36.3_09_8704_7680.png,train/lbl/ningxia_106_36.3_09_8704_7680.png
+train,train/img/ningxia_106_36.2_09_12288_22016.png,train/lbl/ningxia_106_36.2_09_12288_22016.png
+train,train/img/ningxia_106_36.2_09_7168_7680.png,train/lbl/ningxia_106_36.2_09_7168_7680.png
+train,train/img/ningxia_106_36.2_09_7168_4608.png,train/lbl/ningxia_106_36.2_09_7168_4608.png
+train,train/img/ningxia_106_36_09_2560_17408.png,train/lbl/ningxia_106_36_09_2560_17408.png
+train,train/img/ningxia_106_36.3_09_11264_5120.png,train/lbl/ningxia_106_36.3_09_11264_5120.png
+train,train/img/ningxia_106_36_09_5632_9728.png,train/lbl/ningxia_106_36_09_5632_9728.png
+train,train/img/ningxia_106_36.3_09_13824_22016.png,train/lbl/ningxia_106_36.3_09_13824_22016.png
+train,train/img/ningxia_106_36.2_09_12800_6656.png,train/lbl/ningxia_106_36.2_09_12800_6656.png
+train,train/img/ningxia_106_36.2_09_10752_17920.png,train/lbl/ningxia_106_36.2_09_10752_17920.png
+train,train/img/ningxia_106_36.2_09_13824_2048.png,train/lbl/ningxia_106_36.2_09_13824_2048.png
+train,train/img/ningxia_106_36.2_09_6656_2560.png,train/lbl/ningxia_106_36.2_09_6656_2560.png
+train,train/img/ningxia_106_36_09_9728_13312.png,train/lbl/ningxia_106_36_09_9728_13312.png
+train,train/img/ningxia_106_36.2_09_1536_18432.png,train/lbl/ningxia_106_36.2_09_1536_18432.png
+train,train/img/ningxia_106_36_09_7168_14848.png,train/lbl/ningxia_106_36_09_7168_14848.png
+train,train/img/ningxia_106_36.3_09_13312_23040.png,train/lbl/ningxia_106_36.3_09_13312_23040.png
+train,train/img/ningxia_106_36_09_5632_14848.png,train/lbl/ningxia_106_36_09_5632_14848.png
+train,train/img/ningxia_106_36_09_7168_15872.png,train/lbl/ningxia_106_36_09_7168_15872.png
+train,train/img/ningxia_106_36.2_09_0_5120.png,train/lbl/ningxia_106_36.2_09_0_5120.png
+train,train/img/ningxia_106_36.2_09_13824_8192.png,train/lbl/ningxia_106_36.2_09_13824_8192.png
+train,train/img/ningxia_106_36.2_09_10240_9728.png,train/lbl/ningxia_106_36.2_09_10240_9728.png
+train,train/img/ningxia_106_36.2_09_8192_2560.png,train/lbl/ningxia_106_36.2_09_8192_2560.png
+train,train/img/ningxia_106_36.3_09_13312_16384.png,train/lbl/ningxia_106_36.3_09_13312_16384.png
+train,train/img/ningxia_106_36.2_09_2560_9728.png,train/lbl/ningxia_106_36.2_09_2560_9728.png
+train,train/img/ningxia_106_36.2_09_4096_11264.png,train/lbl/ningxia_106_36.2_09_4096_11264.png
+train,train/img/ningxia_106_36_09_10240_6656.png,train/lbl/ningxia_106_36_09_10240_6656.png
+train,train/img/ningxia_106_36_09_2560_11776.png,train/lbl/ningxia_106_36_09_2560_11776.png
+train,train/img/ningxia_106_36_09_10240_10240.png,train/lbl/ningxia_106_36_09_10240_10240.png
+train,train/img/ningxia_106_36.3_09_11264_17408.png,train/lbl/ningxia_106_36.3_09_11264_17408.png
+train,train/img/ningxia_106_36.3_09_12288_22016.png,train/lbl/ningxia_106_36.3_09_12288_22016.png
+train,train/img/ningxia_106_36_09_5632_16896.png,train/lbl/ningxia_106_36_09_5632_16896.png
+train,train/img/ningxia_106_36_09_1536_20480.png,train/lbl/ningxia_106_36_09_1536_20480.png
+train,train/img/ningxia_106_36_09_11264_7168.png,train/lbl/ningxia_106_36_09_11264_7168.png
+train,train/img/ningxia_106_36.2_09_3072_17920.png,train/lbl/ningxia_106_36.2_09_3072_17920.png
+train,train/img/ningxia_106_36.3_09_11776_5632.png,train/lbl/ningxia_106_36.3_09_11776_5632.png
+train,train/img/ningxia_106_36.2_09_3584_4608.png,train/lbl/ningxia_106_36.2_09_3584_4608.png
+train,train/img/ningxia_106_36.2_09_7168_16896.png,train/lbl/ningxia_106_36.2_09_7168_16896.png
+train,train/img/ningxia_106_36.2_09_13824_19456.png,train/lbl/ningxia_106_36.2_09_13824_19456.png
+train,train/img/ningxia_106_36.2_09_9216_11776.png,train/lbl/ningxia_106_36.2_09_9216_11776.png
+train,train/img/ningxia_106_36.3_09_512_6144.png,train/lbl/ningxia_106_36.3_09_512_6144.png
+train,train/img/ningxia_106_36.3_09_12800_21504.png,train/lbl/ningxia_106_36.3_09_12800_21504.png
+train,train/img/ningxia_106_36_09_9728_13824.png,train/lbl/ningxia_106_36_09_9728_13824.png
+train,train/img/ningxia_106_36_09_7168_11776.png,train/lbl/ningxia_106_36_09_7168_11776.png
+train,train/img/ningxia_106_36.3_09_1024_7168.png,train/lbl/ningxia_106_36.3_09_1024_7168.png
+train,train/img/ningxia_106_36.3_09_12800_2048.png,train/lbl/ningxia_106_36.3_09_12800_2048.png
+train,train/img/ningxia_106_36.2_09_9216_7680.png,train/lbl/ningxia_106_36.2_09_9216_7680.png
+train,train/img/ningxia_106_36.3_09_7168_7680.png,train/lbl/ningxia_106_36.3_09_7168_7680.png
+train,train/img/ningxia_106_36.3_09_14848_8192.png,train/lbl/ningxia_106_36.3_09_14848_8192.png
+train,train/img/ningxia_106_36_09_5120_20480.png,train/lbl/ningxia_106_36_09_5120_20480.png
+train,train/img/ningxia_106_36.2_09_13824_16384.png,train/lbl/ningxia_106_36.2_09_13824_16384.png
+train,train/img/ningxia_106_36.2_09_13824_13824.png,train/lbl/ningxia_106_36.2_09_13824_13824.png
+train,train/img/ningxia_106_36_09_1536_21504.png,train/lbl/ningxia_106_36_09_1536_21504.png
+train,train/img/ningxia_106_36.2_09_5120_9216.png,train/lbl/ningxia_106_36.2_09_5120_9216.png
+train,train/img/ningxia_106_36_09_2048_6656.png,train/lbl/ningxia_106_36_09_2048_6656.png
+train,train/img/ningxia_106_36_09_11264_6656.png,train/lbl/ningxia_106_36_09_11264_6656.png
+train,train/img/ningxia_106_36_09_9728_6656.png,train/lbl/ningxia_106_36_09_9728_6656.png
+train,train/img/ningxia_106_36.3_09_13312_2560.png,train/lbl/ningxia_106_36.3_09_13312_2560.png
+train,train/img/ningxia_106_36.3_09_5120_6144.png,train/lbl/ningxia_106_36.3_09_5120_6144.png
+train,train/img/ningxia_106_36.2_09_512_10752.png,train/lbl/ningxia_106_36.2_09_512_10752.png
+train,train/img/ningxia_106_36.2_09_8704_14848.png,train/lbl/ningxia_106_36.2_09_8704_14848.png
+train,train/img/ningxia_106_36.2_09_4608_15872.png,train/lbl/ningxia_106_36.2_09_4608_15872.png
+train,train/img/ningxia_106_36.2_09_14848_12800.png,train/lbl/ningxia_106_36.2_09_14848_12800.png
+train,train/img/ningxia_106_36.2_09_12800_9728.png,train/lbl/ningxia_106_36.2_09_12800_9728.png
+train,train/img/ningxia_106_36_09_5632_22016.png,train/lbl/ningxia_106_36_09_5632_22016.png
+train,train/img/ningxia_106_36.3_09_11776_4608.png,train/lbl/ningxia_106_36.3_09_11776_4608.png
+train,train/img/ningxia_106_36.2_09_13824_11264.png,train/lbl/ningxia_106_36.2_09_13824_11264.png
+train,train/img/ningxia_106_36.3_09_3584_8192.png,train/lbl/ningxia_106_36.3_09_3584_8192.png
+train,train/img/ningxia_106_36_09_9216_14336.png,train/lbl/ningxia_106_36_09_9216_14336.png
+train,train/img/ningxia_106_36_09_1024_18944.png,train/lbl/ningxia_106_36_09_1024_18944.png
+train,train/img/ningxia_106_36.2_09_14848_512.png,train/lbl/ningxia_106_36.2_09_14848_512.png
+train,train/img/ningxia_106_36.3_09_11776_5120.png,train/lbl/ningxia_106_36.3_09_11776_5120.png
+train,train/img/ningxia_106_36_09_10240_12288.png,train/lbl/ningxia_106_36_09_10240_12288.png
+train,train/img/ningxia_106_36.3_09_8192_3072.png,train/lbl/ningxia_106_36.3_09_8192_3072.png
+train,train/img/ningxia_106_36.2_09_3072_9216.png,train/lbl/ningxia_106_36.2_09_3072_9216.png
+train,train/img/ningxia_106_36.2_09_3584_21504.png,train/lbl/ningxia_106_36.2_09_3584_21504.png
+train,train/img/ningxia_106_36_09_512_11264.png,train/lbl/ningxia_106_36_09_512_11264.png
+train,train/img/ningxia_106_36.2_09_6656_15872.png,train/lbl/ningxia_106_36.2_09_6656_15872.png
+train,train/img/ningxia_106_36.2_09_12800_9216.png,train/lbl/ningxia_106_36.2_09_12800_9216.png
+train,train/img/ningxia_106_36.2_09_14848_10752.png,train/lbl/ningxia_106_36.2_09_14848_10752.png
+train,train/img/ningxia_106_36.2_09_1536_12800.png,train/lbl/ningxia_106_36.2_09_1536_12800.png
+train,train/img/ningxia_106_36.2_09_7680_6656.png,train/lbl/ningxia_106_36.2_09_7680_6656.png
+train,train/img/ningxia_106_36.3_09_8192_2560.png,train/lbl/ningxia_106_36.3_09_8192_2560.png
+train,train/img/ningxia_106_36.2_09_2560_4096.png,train/lbl/ningxia_106_36.2_09_2560_4096.png
+train,train/img/ningxia_106_36.2_09_7168_2048.png,train/lbl/ningxia_106_36.2_09_7168_2048.png
+train,train/img/ningxia_106_36_09_4608_19968.png,train/lbl/ningxia_106_36_09_4608_19968.png
+train,train/img/ningxia_106_36_09_3072_6656.png,train/lbl/ningxia_106_36_09_3072_6656.png
+train,train/img/ningxia_106_36_09_7168_9216.png,train/lbl/ningxia_106_36_09_7168_9216.png
+train,train/img/ningxia_106_36_09_3584_19968.png,train/lbl/ningxia_106_36_09_3584_19968.png
+train,train/img/ningxia_106_36.2_09_10752_17408.png,train/lbl/ningxia_106_36.2_09_10752_17408.png
+train,train/img/ningxia_106_36.2_09_13312_19456.png,train/lbl/ningxia_106_36.2_09_13312_19456.png
+train,train/img/ningxia_106_36.3_09_12800_17920.png,train/lbl/ningxia_106_36.3_09_12800_17920.png
+train,train/img/ningxia_106_36.2_09_6656_2048.png,train/lbl/ningxia_106_36.2_09_6656_2048.png
+train,train/img/ningxia_106_36_09_4608_10240.png,train/lbl/ningxia_106_36_09_4608_10240.png
+train,train/img/ningxia_106_36_09_3584_22016.png,train/lbl/ningxia_106_36_09_3584_22016.png
+train,train/img/ningxia_106_36.3_09_2560_4608.png,train/lbl/ningxia_106_36.3_09_2560_4608.png
+train,train/img/ningxia_106_36.3_09_9216_7680.png,train/lbl/ningxia_106_36.3_09_9216_7680.png
+train,train/img/ningxia_106_36_09_7680_12800.png,train/lbl/ningxia_106_36_09_7680_12800.png
+train,train/img/ningxia_106_36.2_09_2048_11264.png,train/lbl/ningxia_106_36.2_09_2048_11264.png
+train,train/img/ningxia_106_36.3_09_12800_22016.png,train/lbl/ningxia_106_36.3_09_12800_22016.png
+train,train/img/ningxia_106_36.2_09_0_11776.png,train/lbl/ningxia_106_36.2_09_0_11776.png
+train,train/img/ningxia_106_36_09_2560_18432.png,train/lbl/ningxia_106_36_09_2560_18432.png
+train,train/img/ningxia_106_36.3_09_14336_9216.png,train/lbl/ningxia_106_36.3_09_14336_9216.png
+train,train/img/ningxia_106_36.2_09_11776_11776.png,train/lbl/ningxia_106_36.2_09_11776_11776.png
+train,train/img/ningxia_106_36_09_1536_8704.png,train/lbl/ningxia_106_36_09_1536_8704.png
+train,train/img/ningxia_106_36.3_09_12288_23040.png,train/lbl/ningxia_106_36.3_09_12288_23040.png
+train,train/img/ningxia_106_36_09_512_13312.png,train/lbl/ningxia_106_36_09_512_13312.png
+train,train/img/ningxia_106_36_09_3072_19456.png,train/lbl/ningxia_106_36_09_3072_19456.png
+train,train/img/ningxia_106_36.2_09_6144_23040.png,train/lbl/ningxia_106_36.2_09_6144_23040.png
+train,train/img/ningxia_106_36_09_9216_9728.png,train/lbl/ningxia_106_36_09_9216_9728.png
+train,train/img/ningxia_106_36.3_09_6656_4608.png,train/lbl/ningxia_106_36.3_09_6656_4608.png
+train,train/img/ningxia_106_36.2_09_9728_8192.png,train/lbl/ningxia_106_36.2_09_9728_8192.png
+train,train/img/ningxia_106_36.2_09_3072_20992.png,train/lbl/ningxia_106_36.2_09_3072_20992.png
+train,train/img/ningxia_106_36_09_5120_6144.png,train/lbl/ningxia_106_36_09_5120_6144.png
+train,train/img/ningxia_106_36.2_09_7680_8704.png,train/lbl/ningxia_106_36.2_09_7680_8704.png
+train,train/img/ningxia_106_36.2_09_9728_17408.png,train/lbl/ningxia_106_36.2_09_9728_17408.png
+train,train/img/ningxia_106_36.3_09_7680_512.png,train/lbl/ningxia_106_36.3_09_7680_512.png
+train,train/img/ningxia_106_36.2_09_12800_11776.png,train/lbl/ningxia_106_36.2_09_12800_11776.png
+train,train/img/ningxia_106_36.3_09_14336_5120.png,train/lbl/ningxia_106_36.3_09_14336_5120.png
+train,train/img/ningxia_106_36.2_09_2048_8704.png,train/lbl/ningxia_106_36.2_09_2048_8704.png
+train,train/img/ningxia_106_36.2_09_9216_10752.png,train/lbl/ningxia_106_36.2_09_9216_10752.png
+train,train/img/ningxia_106_36.3_09_11776_3584.png,train/lbl/ningxia_106_36.3_09_11776_3584.png
+train,train/img/ningxia_106_36.3_09_13824_21504.png,train/lbl/ningxia_106_36.3_09_13824_21504.png
+train,train/img/ningxia_106_36.2_09_5632_8704.png,train/lbl/ningxia_106_36.2_09_5632_8704.png
+train,train/img/ningxia_106_36.3_09_7680_3584.png,train/lbl/ningxia_106_36.3_09_7680_3584.png
+train,train/img/ningxia_106_36_09_2560_10752.png,train/lbl/ningxia_106_36_09_2560_10752.png
+train,train/img/ningxia_106_36.3_09_13312_6144.png,train/lbl/ningxia_106_36.3_09_13312_6144.png
+train,train/img/ningxia_106_36_09_512_19456.png,train/lbl/ningxia_106_36_09_512_19456.png
+train,train/img/ningxia_106_36.2_09_2560_10752.png,train/lbl/ningxia_106_36.2_09_2560_10752.png
+train,train/img/ningxia_106_36.3_09_7168_7168.png,train/lbl/ningxia_106_36.3_09_7168_7168.png
+train,train/img/ningxia_106_36_09_4608_14848.png,train/lbl/ningxia_106_36_09_4608_14848.png
+train,train/img/ningxia_106_36.3_09_13824_5120.png,train/lbl/ningxia_106_36.3_09_13824_5120.png
+train,train/img/ningxia_106_36.2_09_4096_6656.png,train/lbl/ningxia_106_36.2_09_4096_6656.png
+train,train/img/ningxia_106_36.3_09_12800_8192.png,train/lbl/ningxia_106_36.3_09_12800_8192.png
+train,train/img/ningxia_106_36.2_09_7168_10752.png,train/lbl/ningxia_106_36.2_09_7168_10752.png
+train,train/img/ningxia_106_36_09_7168_13824.png,train/lbl/ningxia_106_36_09_7168_13824.png
+train,train/img/ningxia_106_36.3_09_14848_7680.png,train/lbl/ningxia_106_36.3_09_14848_7680.png
+train,train/img/ningxia_106_36.2_09_512_8704.png,train/lbl/ningxia_106_36.2_09_512_8704.png
+train,train/img/ningxia_106_36.2_09_3072_12800.png,train/lbl/ningxia_106_36.2_09_3072_12800.png
+train,train/img/ningxia_106_36.3_09_3072_5632.png,train/lbl/ningxia_106_36.3_09_3072_5632.png
+train,train/img/ningxia_106_36_09_2048_9216.png,train/lbl/ningxia_106_36_09_2048_9216.png
+train,train/img/ningxia_106_36.3_09_12288_5120.png,train/lbl/ningxia_106_36.3_09_12288_5120.png
+train,train/img/ningxia_106_36.3_09_12288_8704.png,train/lbl/ningxia_106_36.3_09_12288_8704.png
+train,train/img/ningxia_106_36_09_9728_14336.png,train/lbl/ningxia_106_36_09_9728_14336.png
+train,train/img/ningxia_106_36.2_09_3584_10752.png,train/lbl/ningxia_106_36.2_09_3584_10752.png
+train,train/img/ningxia_106_36.2_09_6144_10240.png,train/lbl/ningxia_106_36.2_09_6144_10240.png
+train,train/img/ningxia_106_36.2_09_6144_22016.png,train/lbl/ningxia_106_36.2_09_6144_22016.png
+train,train/img/ningxia_106_36.2_09_2048_20480.png,train/lbl/ningxia_106_36.2_09_2048_20480.png
+train,train/img/ningxia_106_36_09_9728_9728.png,train/lbl/ningxia_106_36_09_9728_9728.png
+train,train/img/ningxia_106_36.3_09_6144_3584.png,train/lbl/ningxia_106_36.3_09_6144_3584.png
+train,train/img/ningxia_106_36.3_09_12800_5632.png,train/lbl/ningxia_106_36.3_09_12800_5632.png
+train,train/img/ningxia_106_36_09_4096_19968.png,train/lbl/ningxia_106_36_09_4096_19968.png
+train,train/img/ningxia_106_36.3_09_10752_16896.png,train/lbl/ningxia_106_36.3_09_10752_16896.png
+train,train/img/ningxia_106_36.3_09_13824_8704.png,train/lbl/ningxia_106_36.3_09_13824_8704.png
+train,train/img/ningxia_106_36.3_09_11264_2048.png,train/lbl/ningxia_106_36.3_09_11264_2048.png
+train,train/img/ningxia_106_36.3_09_0_6656.png,train/lbl/ningxia_106_36.3_09_0_6656.png
+train,train/img/ningxia_106_36.3_09_10240_9216.png,train/lbl/ningxia_106_36.3_09_10240_9216.png
+train,train/img/ningxia_106_36.3_09_3584_3072.png,train/lbl/ningxia_106_36.3_09_3584_3072.png
+train,train/img/ningxia_106_36_09_6144_10240.png,train/lbl/ningxia_106_36_09_6144_10240.png
+train,train/img/ningxia_106_36.2_09_9216_5632.png,train/lbl/ningxia_106_36.2_09_9216_5632.png
+train,train/img/ningxia_106_36.2_09_12288_16384.png,train/lbl/ningxia_106_36.2_09_12288_16384.png
+train,train/img/ningxia_106_36_09_4096_8704.png,train/lbl/ningxia_106_36_09_4096_8704.png
+train,train/img/ningxia_106_36.3_09_10752_512.png,train/lbl/ningxia_106_36.3_09_10752_512.png
+train,train/img/ningxia_106_36.3_09_3072_512.png,train/lbl/ningxia_106_36.3_09_3072_512.png
+train,train/img/ningxia_106_36.3_09_9728_7680.png,train/lbl/ningxia_106_36.3_09_9728_7680.png
+train,train/img/ningxia_106_36_09_10240_21504.png,train/lbl/ningxia_106_36_09_10240_21504.png
+train,train/img/ningxia_106_36_09_5120_10240.png,train/lbl/ningxia_106_36_09_5120_10240.png
+train,train/img/ningxia_106_36.2_09_1536_17408.png,train/lbl/ningxia_106_36.2_09_1536_17408.png
+train,train/img/ningxia_106_36.2_09_6144_9728.png,train/lbl/ningxia_106_36.2_09_6144_9728.png
+train,train/img/ningxia_106_36.3_09_6144_3072.png,train/lbl/ningxia_106_36.3_09_6144_3072.png
+train,train/img/ningxia_106_36_09_0_14848.png,train/lbl/ningxia_106_36_09_0_14848.png
+train,train/img/ningxia_106_36.2_09_6656_14336.png,train/lbl/ningxia_106_36.2_09_6656_14336.png
+train,train/img/ningxia_106_36.3_09_4608_8192.png,train/lbl/ningxia_106_36.3_09_4608_8192.png
+train,train/img/ningxia_106_36_09_5632_14336.png,train/lbl/ningxia_106_36_09_5632_14336.png
+train,train/img/ningxia_106_36_09_4608_20480.png,train/lbl/ningxia_106_36_09_4608_20480.png
+train,train/img/ningxia_106_36.3_09_12800_3072.png,train/lbl/ningxia_106_36.3_09_12800_3072.png
+train,train/img/ningxia_106_36.3_09_11776_7680.png,train/lbl/ningxia_106_36.3_09_11776_7680.png
+train,train/img/ningxia_106_36_09_2048_16896.png,train/lbl/ningxia_106_36_09_2048_16896.png
+train,train/img/ningxia_106_36.3_09_2048_2560.png,train/lbl/ningxia_106_36.3_09_2048_2560.png
+train,train/img/ningxia_106_36.3_09_14336_10752.png,train/lbl/ningxia_106_36.3_09_14336_10752.png
+train,train/img/ningxia_106_36.2_09_12288_19968.png,train/lbl/ningxia_106_36.2_09_12288_19968.png
+train,train/img/ningxia_106_36.3_09_6656_2560.png,train/lbl/ningxia_106_36.3_09_6656_2560.png
+train,train/img/ningxia_106_36.2_09_6656_4096.png,train/lbl/ningxia_106_36.2_09_6656_4096.png
+train,train/img/ningxia_106_36.2_09_9728_3072.png,train/lbl/ningxia_106_36.2_09_9728_3072.png
+train,train/img/ningxia_106_36_09_512_9728.png,train/lbl/ningxia_106_36_09_512_9728.png
+train,train/img/ningxia_106_36_09_11264_20992.png,train/lbl/ningxia_106_36_09_11264_20992.png
+train,train/img/ningxia_106_36.3_09_512_6656.png,train/lbl/ningxia_106_36.3_09_512_6656.png
+train,train/img/ningxia_106_36.2_09_1536_11776.png,train/lbl/ningxia_106_36.2_09_1536_11776.png
+train,train/img/ningxia_106_36.2_09_13312_6656.png,train/lbl/ningxia_106_36.2_09_13312_6656.png
+train,train/img/ningxia_106_36_09_512_12800.png,train/lbl/ningxia_106_36_09_512_12800.png
+train,train/img/ningxia_106_36.2_09_1024_19456.png,train/lbl/ningxia_106_36.2_09_1024_19456.png
+train,train/img/ningxia_106_36_09_4096_6656.png,train/lbl/ningxia_106_36_09_4096_6656.png
+train,train/img/ningxia_106_36.2_09_2048_7680.png,train/lbl/ningxia_106_36.2_09_2048_7680.png
+train,train/img/ningxia_106_36.2_09_6144_11264.png,train/lbl/ningxia_106_36.2_09_6144_11264.png
+train,train/img/ningxia_106_36.2_09_3584_17920.png,train/lbl/ningxia_106_36.2_09_3584_17920.png
+train,train/img/ningxia_106_36.2_09_7168_4096.png,train/lbl/ningxia_106_36.2_09_7168_4096.png
+train,train/img/ningxia_106_36.2_09_6144_8704.png,train/lbl/ningxia_106_36.2_09_6144_8704.png
+train,train/img/ningxia_106_36.3_09_11776_15360.png,train/lbl/ningxia_106_36.3_09_11776_15360.png
+train,train/img/ningxia_106_36.3_09_12800_7680.png,train/lbl/ningxia_106_36.3_09_12800_7680.png
+train,train/img/ningxia_106_36.3_09_0_4608.png,train/lbl/ningxia_106_36.3_09_0_4608.png
+train,train/img/ningxia_106_36.2_09_11264_15872.png,train/lbl/ningxia_106_36.2_09_11264_15872.png
+train,train/img/ningxia_106_36.2_09_10240_13312.png,train/lbl/ningxia_106_36.2_09_10240_13312.png
+train,train/img/ningxia_106_36_09_5632_6656.png,train/lbl/ningxia_106_36_09_5632_6656.png
+train,train/img/ningxia_106_36.2_09_9728_11776.png,train/lbl/ningxia_106_36.2_09_9728_11776.png
+train,train/img/ningxia_106_36.2_09_6144_12288.png,train/lbl/ningxia_106_36.2_09_6144_12288.png
+train,train/img/ningxia_106_36.2_09_14848_13824.png,train/lbl/ningxia_106_36.2_09_14848_13824.png
+train,train/img/ningxia_106_36.3_09_4608_4608.png,train/lbl/ningxia_106_36.3_09_4608_4608.png
+train,train/img/ningxia_106_36.2_09_1536_8192.png,train/lbl/ningxia_106_36.2_09_1536_8192.png
+train,train/img/ningxia_106_36.3_09_6144_1536.png,train/lbl/ningxia_106_36.3_09_6144_1536.png
+train,train/img/ningxia_106_36_09_6144_21504.png,train/lbl/ningxia_106_36_09_6144_21504.png
+train,train/img/ningxia_106_36_09_0_9216.png,train/lbl/ningxia_106_36_09_0_9216.png
+train,train/img/ningxia_106_36.2_09_5120_18432.png,train/lbl/ningxia_106_36.2_09_5120_18432.png
+train,train/img/ningxia_106_36.3_09_1536_5120.png,train/lbl/ningxia_106_36.3_09_1536_5120.png
+train,train/img/ningxia_106_36.2_09_3584_2560.png,train/lbl/ningxia_106_36.2_09_3584_2560.png
+train,train/img/ningxia_106_36_09_4096_22016.png,train/lbl/ningxia_106_36_09_4096_22016.png
+train,train/img/ningxia_106_36.2_09_8192_7168.png,train/lbl/ningxia_106_36.2_09_8192_7168.png
+train,train/img/ningxia_106_36.3_09_7168_3072.png,train/lbl/ningxia_106_36.3_09_7168_3072.png
+train,train/img/ningxia_106_36.2_09_3072_22528.png,train/lbl/ningxia_106_36.2_09_3072_22528.png
+train,train/img/ningxia_106_36_09_3072_20480.png,train/lbl/ningxia_106_36_09_3072_20480.png
+train,train/img/ningxia_106_36.2_09_1536_12288.png,train/lbl/ningxia_106_36.2_09_1536_12288.png
+train,train/img/ningxia_106_36.2_09_13824_9728.png,train/lbl/ningxia_106_36.2_09_13824_9728.png
+train,train/img/ningxia_106_36.3_09_2048_512.png,train/lbl/ningxia_106_36.3_09_2048_512.png
+train,train/img/ningxia_106_36.2_09_6656_16384.png,train/lbl/ningxia_106_36.2_09_6656_16384.png
+train,train/img/ningxia_106_36.3_09_14848_20992.png,train/lbl/ningxia_106_36.3_09_14848_20992.png
+train,train/img/ningxia_106_36.3_09_10752_8192.png,train/lbl/ningxia_106_36.3_09_10752_8192.png
+train,train/img/ningxia_106_36_09_4096_9216.png,train/lbl/ningxia_106_36_09_4096_9216.png
+train,train/img/ningxia_106_36_09_4608_18944.png,train/lbl/ningxia_106_36_09_4608_18944.png
+train,train/img/ningxia_106_36.2_09_1536_16384.png,train/lbl/ningxia_106_36.2_09_1536_16384.png
+train,train/img/ningxia_106_36.2_09_10240_8192.png,train/lbl/ningxia_106_36.2_09_10240_8192.png
+train,train/img/ningxia_106_36.3_09_512_4096.png,train/lbl/ningxia_106_36.3_09_512_4096.png
+train,train/img/ningxia_106_36.2_09_9728_7168.png,train/lbl/ningxia_106_36.2_09_9728_7168.png
+train,train/img/ningxia_106_36_09_9216_9216.png,train/lbl/ningxia_106_36_09_9216_9216.png
+train,train/img/ningxia_106_36.2_09_11776_9216.png,train/lbl/ningxia_106_36.2_09_11776_9216.png
+train,train/img/ningxia_106_36_09_10240_7680.png,train/lbl/ningxia_106_36_09_10240_7680.png
+train,train/img/ningxia_106_36.3_09_10752_5120.png,train/lbl/ningxia_106_36.3_09_10752_5120.png
+train,train/img/ningxia_106_36.3_09_512_4608.png,train/lbl/ningxia_106_36.3_09_512_4608.png
+train,train/img/ningxia_106_36.2_09_2560_20992.png,train/lbl/ningxia_106_36.2_09_2560_20992.png
+train,train/img/ningxia_106_36.2_09_10240_12288.png,train/lbl/ningxia_106_36.2_09_10240_12288.png
+train,train/img/ningxia_106_36.2_09_4096_5632.png,train/lbl/ningxia_106_36.2_09_4096_5632.png
+train,train/img/ningxia_106_36.3_09_11776_2048.png,train/lbl/ningxia_106_36.3_09_11776_2048.png
+train,train/img/ningxia_106_36.2_09_6144_4096.png,train/lbl/ningxia_106_36.2_09_6144_4096.png
+train,train/img/ningxia_106_36.2_09_14336_13312.png,train/lbl/ningxia_106_36.2_09_14336_13312.png
+train,train/img/ningxia_106_36.3_09_8192_8704.png,train/lbl/ningxia_106_36.3_09_8192_8704.png
+train,train/img/ningxia_106_36.2_09_10240_17408.png,train/lbl/ningxia_106_36.2_09_10240_17408.png
+train,train/img/ningxia_106_36.3_09_12800_6656.png,train/lbl/ningxia_106_36.3_09_12800_6656.png
+train,train/img/ningxia_106_36.3_09_7680_7680.png,train/lbl/ningxia_106_36.3_09_7680_7680.png
+train,train/img/ningxia_106_36.3_09_10752_4608.png,train/lbl/ningxia_106_36.3_09_10752_4608.png
+train,train/img/ningxia_106_36_09_9216_11776.png,train/lbl/ningxia_106_36_09_9216_11776.png
+train,train/img/ningxia_106_36.3_09_14336_21504.png,train/lbl/ningxia_106_36.3_09_14336_21504.png
+train,train/img/ningxia_106_36_09_2048_12800.png,train/lbl/ningxia_106_36_09_2048_12800.png
+train,train/img/ningxia_106_36.2_09_14848_15872.png,train/lbl/ningxia_106_36.2_09_14848_15872.png
+train,train/img/ningxia_106_36_09_2560_11264.png,train/lbl/ningxia_106_36_09_2560_11264.png
+train,train/img/ningxia_106_36.3_09_14336_9728.png,train/lbl/ningxia_106_36.3_09_14336_9728.png
+train,train/img/ningxia_106_36.2_09_9728_8704.png,train/lbl/ningxia_106_36.2_09_9728_8704.png
+train,train/img/ningxia_106_36_09_6656_22016.png,train/lbl/ningxia_106_36_09_6656_22016.png
+train,train/img/ningxia_106_36.2_09_9216_13312.png,train/lbl/ningxia_106_36.2_09_9216_13312.png
+train,train/img/ningxia_106_36.3_09_9728_1536.png,train/lbl/ningxia_106_36.3_09_9728_1536.png
+train,train/img/ningxia_106_36.3_09_3584_2560.png,train/lbl/ningxia_106_36.3_09_3584_2560.png
+train,train/img/ningxia_106_36.2_09_2560_9216.png,train/lbl/ningxia_106_36.2_09_2560_9216.png
+train,train/img/ningxia_106_36.2_09_10240_18432.png,train/lbl/ningxia_106_36.2_09_10240_18432.png
+train,train/img/ningxia_106_36.2_09_8704_12800.png,train/lbl/ningxia_106_36.2_09_8704_12800.png
+train,train/img/ningxia_106_36.2_09_3072_7680.png,train/lbl/ningxia_106_36.2_09_3072_7680.png
+train,train/img/ningxia_106_36_09_2048_11776.png,train/lbl/ningxia_106_36_09_2048_11776.png
+train,train/img/ningxia_106_36.2_09_6144_22528.png,train/lbl/ningxia_106_36.2_09_6144_22528.png
+train,train/img/ningxia_106_36.3_09_6656_3072.png,train/lbl/ningxia_106_36.3_09_6656_3072.png
+train,train/img/ningxia_106_36.2_09_5120_8192.png,train/lbl/ningxia_106_36.2_09_5120_8192.png
+train,train/img/ningxia_106_36.3_09_5120_3072.png,train/lbl/ningxia_106_36.3_09_5120_3072.png
+train,train/img/ningxia_106_36.2_09_13312_2048.png,train/lbl/ningxia_106_36.2_09_13312_2048.png
+train,train/img/ningxia_106_36_09_0_15360.png,train/lbl/ningxia_106_36_09_0_15360.png
+train,train/img/ningxia_106_36_09_8704_8192.png,train/lbl/ningxia_106_36_09_8704_8192.png
+train,train/img/ningxia_106_36.2_09_11776_2048.png,train/lbl/ningxia_106_36.2_09_11776_2048.png
+train,train/img/ningxia_106_36.2_09_4608_7680.png,train/lbl/ningxia_106_36.2_09_4608_7680.png
+train,train/img/ningxia_106_36.2_09_8704_4608.png,train/lbl/ningxia_106_36.2_09_8704_4608.png
+train,train/img/ningxia_106_36.2_09_12800_8704.png,train/lbl/ningxia_106_36.2_09_12800_8704.png
+train,train/img/ningxia_106_36_09_5120_7168.png,train/lbl/ningxia_106_36_09_5120_7168.png
+train,train/img/ningxia_106_36_09_7168_22528.png,train/lbl/ningxia_106_36_09_7168_22528.png
+train,train/img/ningxia_106_36_09_9216_17920.png,train/lbl/ningxia_106_36_09_9216_17920.png
+train,train/img/ningxia_106_36.3_09_9728_4096.png,train/lbl/ningxia_106_36.3_09_9728_4096.png
+train,train/img/ningxia_106_36_09_9216_12288.png,train/lbl/ningxia_106_36_09_9216_12288.png
+val,train/img/ningxia_106_36_09_2048_20480.png,train/lbl/ningxia_106_36_09_2048_20480.png
+val,train/img/ningxia_106_36.2_09_3072_19968.png,train/lbl/ningxia_106_36.2_09_3072_19968.png
+val,train/img/ningxia_106_36.2_09_12288_7168.png,train/lbl/ningxia_106_36.2_09_12288_7168.png
+val,train/img/ningxia_106_36.2_09_3584_8192.png,train/lbl/ningxia_106_36.2_09_3584_8192.png
+val,train/img/ningxia_106_36.3_09_8704_2048.png,train/lbl/ningxia_106_36.3_09_8704_2048.png
+val,train/img/ningxia_106_36.2_09_14336_16384.png,train/lbl/ningxia_106_36.2_09_14336_16384.png
+val,train/img/ningxia_106_36_09_10240_10752.png,train/lbl/ningxia_106_36_09_10240_10752.png
+val,train/img/ningxia_106_36.3_09_1024_6656.png,train/lbl/ningxia_106_36.3_09_1024_6656.png
+val,train/img/ningxia_106_36_09_1536_10752.png,train/lbl/ningxia_106_36_09_1536_10752.png
+val,train/img/ningxia_106_36.3_09_11776_18944.png,train/lbl/ningxia_106_36.3_09_11776_18944.png
+val,train/img/ningxia_106_36.2_09_512_9728.png,train/lbl/ningxia_106_36.2_09_512_9728.png
+val,train/img/ningxia_106_36.2_09_4096_7680.png,train/lbl/ningxia_106_36.2_09_4096_7680.png
+val,train/img/ningxia_106_36.2_09_13312_9728.png,train/lbl/ningxia_106_36.2_09_13312_9728.png
+val,train/img/ningxia_106_36_09_10752_1024.png,train/lbl/ningxia_106_36_09_10752_1024.png
+val,train/img/ningxia_106_36.2_09_13312_18944.png,train/lbl/ningxia_106_36.2_09_13312_18944.png
+val,train/img/ningxia_106_36_09_7168_15360.png,train/lbl/ningxia_106_36_09_7168_15360.png
+val,train/img/ningxia_106_36.3_09_4608_4096.png,train/lbl/ningxia_106_36.3_09_4608_4096.png
+val,train/img/ningxia_106_36_09_3072_18944.png,train/lbl/ningxia_106_36_09_3072_18944.png
+val,train/img/ningxia_106_36_09_2048_7680.png,train/lbl/ningxia_106_36_09_2048_7680.png
+val,train/img/ningxia_106_36.3_09_13824_10240.png,train/lbl/ningxia_106_36.3_09_13824_10240.png
+val,train/img/ningxia_106_36_09_2048_11264.png,train/lbl/ningxia_106_36_09_2048_11264.png
+val,train/img/ningxia_106_36_09_1536_12288.png,train/lbl/ningxia_106_36_09_1536_12288.png
+val,train/img/ningxia_106_36.2_09_11264_21504.png,train/lbl/ningxia_106_36.2_09_11264_21504.png
+val,train/img/ningxia_106_36.3_09_1024_5632.png,train/lbl/ningxia_106_36.3_09_1024_5632.png
+val,train/img/ningxia_106_36_09_1536_20992.png,train/lbl/ningxia_106_36_09_1536_20992.png
+val,train/img/ningxia_106_36.3_09_11264_20480.png,train/lbl/ningxia_106_36.3_09_11264_20480.png
+val,train/img/ningxia_106_36.2_09_7168_9728.png,train/lbl/ningxia_106_36.2_09_7168_9728.png
+val,train/img/ningxia_106_36.2_09_8704_13824.png,train/lbl/ningxia_106_36.2_09_8704_13824.png
+val,train/img/ningxia_106_36.2_09_4096_16896.png,train/lbl/ningxia_106_36.2_09_4096_16896.png
+val,train/img/ningxia_106_36_09_6656_21504.png,train/lbl/ningxia_106_36_09_6656_21504.png
+val,train/img/ningxia_106_36.2_09_9728_12800.png,train/lbl/ningxia_106_36.2_09_9728_12800.png
+val,train/img/ningxia_106_36.2_09_8704_7680.png,train/lbl/ningxia_106_36.2_09_8704_7680.png
+val,train/img/ningxia_106_36.2_09_10752_12288.png,train/lbl/ningxia_106_36.2_09_10752_12288.png
+val,train/img/ningxia_106_36.2_09_5120_7680.png,train/lbl/ningxia_106_36.2_09_5120_7680.png
+val,train/img/ningxia_106_36_09_7680_14336.png,train/lbl/ningxia_106_36_09_7680_14336.png
+val,train/img/ningxia_106_36.2_09_13824_6656.png,train/lbl/ningxia_106_36.2_09_13824_6656.png
+val,train/img/ningxia_106_36_09_9728_19968.png,train/lbl/ningxia_106_36_09_9728_19968.png
+val,train/img/ningxia_106_36_09_8704_12288.png,train/lbl/ningxia_106_36_09_8704_12288.png
+val,train/img/ningxia_106_36.3_09_7168_5632.png,train/lbl/ningxia_106_36.3_09_7168_5632.png
+val,train/img/ningxia_106_36.2_09_3072_6144.png,train/lbl/ningxia_106_36.2_09_3072_6144.png
+val,train/img/ningxia_106_36_09_11264_9728.png,train/lbl/ningxia_106_36_09_11264_9728.png
+val,train/img/ningxia_106_36_09_7168_12800.png,train/lbl/ningxia_106_36_09_7168_12800.png
+val,train/img/ningxia_106_36_09_3584_20480.png,train/lbl/ningxia_106_36_09_3584_20480.png
+val,train/img/ningxia_106_36.3_09_12800_4608.png,train/lbl/ningxia_106_36.3_09_12800_4608.png
+val,train/img/ningxia_106_36.2_09_14336_22016.png,train/lbl/ningxia_106_36.2_09_14336_22016.png
+val,train/img/ningxia_106_36.2_09_8704_14336.png,train/lbl/ningxia_106_36.2_09_8704_14336.png
+val,train/img/ningxia_106_36_09_512_10240.png,train/lbl/ningxia_106_36_09_512_10240.png
+val,train/img/ningxia_106_36_09_1024_12288.png,train/lbl/ningxia_106_36_09_1024_12288.png
+val,train/img/ningxia_106_36.2_09_3584_6656.png,train/lbl/ningxia_106_36.2_09_3584_6656.png
+val,train/img/ningxia_106_36.3_09_14336_7680.png,train/lbl/ningxia_106_36.3_09_14336_7680.png
+val,train/img/ningxia_106_36.3_09_6144_8192.png,train/lbl/ningxia_106_36.3_09_6144_8192.png
+val,train/img/ningxia_106_36.3_09_14336_3584.png,train/lbl/ningxia_106_36.3_09_14336_3584.png
+val,train/img/ningxia_106_36.3_09_10240_14336.png,train/lbl/ningxia_106_36.3_09_10240_14336.png
+val,train/img/ningxia_106_36.2_09_11776_18944.png,train/lbl/ningxia_106_36.2_09_11776_18944.png
+val,train/img/ningxia_106_36.2_09_2560_4608.png,train/lbl/ningxia_106_36.2_09_2560_4608.png
+val,train/img/ningxia_106_36.3_09_4608_7680.png,train/lbl/ningxia_106_36.3_09_4608_7680.png
+val,train/img/ningxia_106_36.2_09_7168_5120.png,train/lbl/ningxia_106_36.2_09_7168_5120.png
+val,train/img/ningxia_106_36.2_09_8192_14848.png,train/lbl/ningxia_106_36.2_09_8192_14848.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_0_19456.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_0_19456.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_0_22016.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_0_22016.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_10240_11776.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_10240_11776.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1024_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1024_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1024_18432.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1024_18432.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1024_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1024_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1024_7680.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1024_7680.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1024_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1024_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_11264_11776.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_11264_11776.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_11264_15360.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_11264_15360.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_11264_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_11264_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_11264_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_11264_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_11264_18944.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_11264_18944.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_12288_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_12288_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_12800_10240.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_12800_10240.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_12800_11264.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_12800_11264.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_12800_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_12800_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13312_11264.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13312_11264.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13312_3072.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13312_3072.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13312_4096.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13312_4096.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13824_13312.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13824_13312.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13824_22528.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13824_22528.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13824_2560.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13824_2560.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13824_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13824_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_13824_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_13824_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_16896.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_16896.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_18432.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_18432.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_20480.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_20480.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_21504.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_21504.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14336_9728.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14336_9728.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14848_10240.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14848_10240.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_14848_16384.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_14848_16384.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1536_11264.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1536_11264.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1536_16896.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1536_16896.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1536_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1536_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_1536_19968.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_1536_19968.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_2048_12288.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_2048_12288.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_2048_15872.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_2048_15872.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_2048_9216.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_2048_9216.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_2560_11264.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_2560_11264.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_2560_22016.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_2560_22016.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_3072_12288.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_3072_12288.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_3584_16896.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_3584_16896.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_3584_20480.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_3584_20480.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_3584_9728.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_3584_9728.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4096_14336.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4096_14336.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4096_19456.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4096_19456.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4096_2560.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4096_2560.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4608_14336.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4608_14336.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4608_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4608_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_4608_5632.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_4608_5632.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5120_10752.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5120_10752.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5120_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5120_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5120_2048.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5120_2048.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5120_6656.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5120_6656.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_512_11264.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_512_11264.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_512_20480.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_512_20480.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_512_5120.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_512_5120.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5632_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5632_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_5632_4096.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_5632_4096.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6144_11776.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6144_11776.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6144_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6144_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6144_5120.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6144_5120.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6144_5632.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6144_5632.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6656_10240.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6656_10240.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6656_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6656_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_6656_9728.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_6656_9728.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_7680_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_7680_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_7680_5120.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_7680_5120.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8192_13312.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8192_13312.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8192_13824.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8192_13824.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8192_16896.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8192_16896.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8192_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8192_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8704_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8704_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8704_5120.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8704_5120.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_8704_9216.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_8704_9216.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_9216_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_9216_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_9216_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_9216_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_9216_2560.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_9216_2560.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_9728_14336.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_9728_14336.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.2_09_9728_18944.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.2_09_9728_18944.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_10240_13824.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_10240_13824.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_10240_16384.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_10240_16384.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_1024_2560.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_1024_2560.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_1024_4096.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_1024_4096.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_10752_1024.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_10752_1024.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_10752_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_10752_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_10752_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_10752_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11264_16384.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11264_16384.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11264_16896.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11264_16896.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11264_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11264_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11776_1536.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11776_1536.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11776_17920.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11776_17920.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11776_21504.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11776_21504.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_11776_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_11776_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12288_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12288_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12288_22528.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12288_22528.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12288_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12288_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12288_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12288_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12800_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12800_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12800_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12800_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_12800_4096.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_12800_4096.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_13824_19968.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_13824_19968.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_13824_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_13824_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14336_22016.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14336_22016.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14336_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14336_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14848_22016.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14848_22016.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14848_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14848_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14848_4096.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14848_4096.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_14848_6144.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_14848_6144.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_1536_3072.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_1536_3072.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_1536_5632.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_1536_5632.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_2048_7680.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_2048_7680.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_3584_512.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_3584_512.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4096_1024.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4096_1024.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4096_3072.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4096_3072.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4608_1024.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4608_1024.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4608_2048.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4608_2048.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4608_3584.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4608_3584.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_4608_7168.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_4608_7168.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_5120_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_5120_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_5120_7680.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_5120_7680.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_512_9216.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_512_9216.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_5632_7168.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_5632_7168.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_6144_4608.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_6144_4608.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_6144_5120.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_6144_5120.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_6144_6144.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_6144_6144.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_6656_1536.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_6656_1536.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_7168_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_7168_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_8192_1024.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_8192_1024.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_8192_512.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_8192_512.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_9216_1024.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_9216_1024.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36.3_09_9216_7168.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36.3_09_9216_7168.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_0_12288.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_0_12288.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_0_13312.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_0_13312.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_0_18432.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_0_18432.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_1024_10752.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_1024_10752.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_11264_13312.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_11264_13312.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_11264_2048.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_11264_2048.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_11264_2560.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_11264_2560.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_2048_9728.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_2048_9728.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_2560_12800.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_2560_12800.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_2560_19968.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_2560_19968.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_2560_7680.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_2560_7680.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_2560_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_2560_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_3072_10240.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_3072_10240.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_3072_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_3072_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_3584_19456.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_3584_19456.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_4096_9728.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_4096_9728.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_4608_15872.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_4608_15872.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_4608_16384.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_4608_16384.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_5120_21504.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_5120_21504.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_5120_8192.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_5120_8192.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_5120_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_5120_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_512_19968.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_512_19968.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_512_20480.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_512_20480.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_5632_6144.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_5632_6144.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_5632_7680.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_5632_7680.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_6144_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_6144_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_6144_20992.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_6144_20992.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_7168_10240.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_7168_10240.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_9216_17408.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_9216_17408.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_9216_8704.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_9216_8704.png
+test,test/Northern Arid and Semi-arid Region/img/ningxia_106_36_09_9728_12800.png,test/Northern Arid and Semi-arid Region/lbl/ningxia_106_36_09_9728_12800.png
