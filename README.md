@@ -7,9 +7,7 @@ This repository provides the model and a **validation-selected rerun protocol**
 for FGFD and the five provincial subsets of FarmSeg-VL used in the manuscript
 (called FIT in the submitted draft). The experiment runner uses DINOv3 ViT-L/16,
 ordinary QKV LoRA, weighted multi-layer aggregation (WLMA), and a weighted-sum
-cascade decoder (WSCD) with DySample. It uses the zero-based block indices
-`[4, 8, 16, 23]`. The earlier `DinoFarmer()` Python API still defaults to
-the ViT-B/16 M6 model; it is not the paper model.
+cascade decoder (WSCD) with DySample.
 
 
 ## 1. Set up the environment
