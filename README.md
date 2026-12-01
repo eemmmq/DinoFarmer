@@ -14,10 +14,6 @@ the ViT-B/16 M6 model; it is not the paper model.
 
 ## 1. Set up the environment
 
-The smoke checks used Python 3.10, PyTorch 2.8.0, torchvision 0.23.0, CUDA 12.8,
-and an RTX 5060 Ti 16 GB on Ubuntu/WSL. Use a BF16-capable NVIDIA GPU and a
-compatible NVIDIA driver. Examples below use Bash from the repository root.
-
 ```bash
 git clone https://github.com/eemmmq/DinoFarmer.git
 cd DinoFarmer
